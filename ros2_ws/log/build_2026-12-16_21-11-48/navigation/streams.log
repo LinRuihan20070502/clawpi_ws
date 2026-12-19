@@ -1,0 +1,41 @@
+[2.499s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/build --no-deps symlink_data
+[2.779s] running develop
+[2.945s] running egg_info
+[2.945s] creating navigation.egg-info
+[2.945s] writing navigation.egg-info/PKG-INFO
+[2.945s] writing dependency_links to navigation.egg-info/dependency_links.txt
+[2.945s] writing entry points to navigation.egg-info/entry_points.txt
+[2.946s] writing requirements to navigation.egg-info/requires.txt
+[2.946s] writing top-level names to navigation.egg-info/top_level.txt
+[2.946s] writing manifest file 'navigation.egg-info/SOURCES.txt'
+[2.947s] reading manifest file 'navigation.egg-info/SOURCES.txt'
+[2.947s] writing manifest file 'navigation.egg-info/SOURCES.txt'
+[2.949s] running build_ext
+[2.949s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib/python3.10/site-packages/navigation.egg-link (link to .)
+[2.950s] 
+[2.950s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation
+[2.950s] running symlink_data
+[2.950s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/ament_index
+[2.951s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/ament_index/resource_index
+[2.951s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/ament_index/resource_index/packages
+[2.951s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/resource/navigation -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/ament_index/resource_index/packages
+[2.951s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation
+[2.951s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/launch
+[2.951s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/launch/navigation.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/launch
+[2.951s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/launch/rtabmapviz.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/launch
+[2.951s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/launch/rtabmap_navigation.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/launch
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/launch/rviz_navigation.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/launch
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/launch/rviz_rtabmap_navigation.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/launch
+[2.952s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/config
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/config/nav2_controller_dwb.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/config
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/config/nav2_controller_teb.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/config
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/config/nav2_controller_teb1.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/config
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/config/nav2_params.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/config
+[2.952s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/rviz
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/rviz/navigation.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/rviz
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/rviz/navigation_controller.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/rviz
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/rviz/navigation_desktop.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/rviz
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/rviz/navigation_transport.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/rviz
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/rviz/rtabmap.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/rviz
+[2.952s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/rviz/rtabmap01.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/rviz
+[2.981s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/build --no-deps symlink_data

@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces/rosidl_generator_cpp/interfaces/srv/detail/set_pose2_d__type_support.hpp

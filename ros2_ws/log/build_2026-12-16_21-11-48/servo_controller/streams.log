@@ -1,0 +1,28 @@
+[0.603s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/build --no-deps symlink_data
+[0.771s] running develop
+[0.874s] running egg_info
+[0.874s] creating servo_controller.egg-info
+[0.874s] writing servo_controller.egg-info/PKG-INFO
+[0.874s] writing dependency_links to servo_controller.egg-info/dependency_links.txt
+[0.874s] writing entry points to servo_controller.egg-info/entry_points.txt
+[0.874s] writing requirements to servo_controller.egg-info/requires.txt
+[0.874s] writing top-level names to servo_controller.egg-info/top_level.txt
+[0.874s] writing manifest file 'servo_controller.egg-info/SOURCES.txt'
+[0.875s] reading manifest file 'servo_controller.egg-info/SOURCES.txt'
+[0.876s] writing manifest file 'servo_controller.egg-info/SOURCES.txt'
+[0.876s] running build_ext
+[0.876s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/python3.10/site-packages/servo-controller.egg-link (link to .)
+[0.877s] Installing servo_controller script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/servo_controller
+[0.877s] 
+[0.877s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller
+[0.877s] running symlink_data
+[0.877s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/ament_index
+[0.877s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/ament_index/resource_index
+[0.877s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/ament_index/resource_index/packages
+[0.877s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/resource/servo_controller -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/ament_index/resource_index/packages
+[0.878s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller
+[0.878s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/launch
+[0.879s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/launch/servo_controller.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/launch
+[0.879s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/config
+[0.879s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/config/servo_controller.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/config
+[0.899s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller' returned '0': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/build --no-deps symlink_data

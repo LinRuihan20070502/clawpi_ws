@@ -1,0 +1,57 @@
+[2.710s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/build --no-deps symlink_data
+[2.976s] running develop
+[3.134s] running egg_info
+[3.135s] creating peripherals.egg-info
+[3.135s] writing peripherals.egg-info/PKG-INFO
+[3.141s] writing dependency_links to peripherals.egg-info/dependency_links.txt
+[3.141s] writing entry points to peripherals.egg-info/entry_points.txt
+[3.141s] writing requirements to peripherals.egg-info/requires.txt
+[3.141s] writing top-level names to peripherals.egg-info/top_level.txt
+[3.141s] writing manifest file 'peripherals.egg-info/SOURCES.txt'
+[3.141s] reading manifest file 'peripherals.egg-info/SOURCES.txt'
+[3.141s] writing manifest file 'peripherals.egg-info/SOURCES.txt'
+[3.142s] running build_ext
+[3.142s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages/peripherals.egg-link (link to .)
+[3.142s] Installing image_to_lcd script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[3.142s] Installing joystick_control script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[3.142s] Installing teleop_key_control script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[3.142s] Installing tf_broadcaster_imu script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[3.142s] 
+[3.142s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals
+[3.143s] running symlink_data
+[3.143s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/ament_index
+[3.143s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/ament_index/resource_index
+[3.143s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/ament_index/resource_index/packages
+[3.143s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/resource/peripherals -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/ament_index/resource_index/packages
+[3.143s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals
+[3.143s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.143s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/depth_camera.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.143s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/imu_filter.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.143s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/imu_view.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.143s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/joystick_control.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/lidar.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/lidar_view.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/teleop_key_control.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/usb_cam.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch
+[3.144s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/ascamera.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/aurora930.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/hp60c.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/hp60c_cp.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/ldlidar_LD19.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/ms200_scan.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/sclidar.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/sllidar_a1.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.144s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/ydlidar_g4.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+[3.145s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/camera_info.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/lidar_filters_config_a1.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/lidar_filters_config_g4.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/lidar_filters_config_ld14p.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/lidar_filters_config_ld19.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/lidar_filters_config_ms200.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/usb_cam_param.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config
+[3.145s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/rviz
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/rviz/imu_view.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/rviz
+[3.145s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/rviz/lidar_view.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/rviz
+[3.185s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/build --no-deps symlink_data

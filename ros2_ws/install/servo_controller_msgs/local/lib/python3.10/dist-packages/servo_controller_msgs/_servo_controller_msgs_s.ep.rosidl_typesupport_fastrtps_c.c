@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs/rosidl_generator_py/servo_controller_msgs/_servo_controller_msgs_s.ep.rosidl_typesupport_fastrtps_c.c

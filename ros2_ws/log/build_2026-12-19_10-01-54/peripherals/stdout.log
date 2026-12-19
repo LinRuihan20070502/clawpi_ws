@@ -1,0 +1,20 @@
+running develop
+running egg_info
+writing peripherals.egg-info/PKG-INFO
+writing dependency_links to peripherals.egg-info/dependency_links.txt
+writing entry points to peripherals.egg-info/entry_points.txt
+writing requirements to peripherals.egg-info/requires.txt
+writing top-level names to peripherals.egg-info/top_level.txt
+reading manifest file 'peripherals.egg-info/SOURCES.txt'
+writing manifest file 'peripherals.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages/peripherals.egg-link (link to .)
+Installing image_to_lcd script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+Installing joystick_control script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+Installing teleop_key_control script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+Installing tf_broadcaster_imu script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+
+Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals
+running symlink_data
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/launch/include/ydlidar_x3pro.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/launch/include
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/config/lidar_filters_config_x3pro.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/config

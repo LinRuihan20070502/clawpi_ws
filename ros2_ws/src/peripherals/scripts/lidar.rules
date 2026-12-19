@@ -1,0 +1,22 @@
+# YDLidar (X3 Pro 等) -> /dev/lidar
+#
+# 官方原规则按 USB 拓扑写死（KERNELS=="1-2.3.4:1.0" / "1-2.1.4:1.0"），换 USB 口、
+# 换机器（x86 -> 树莓派）后就不会生效。这里改为按 VID/PID 识别。
+#
+# 已知的 YDLidar 转接板 USB 转串口芯片（可按需增删）：
+#   10c4:ea60  CP2102
+#   10c4:ea70  CP2105 双串口
+#   1a86:7523  CH340
+#   067b:2303  PL2303
+#
+# 注意：不要在这里加 1a86:55d4（CH9102），那是 ClawPi 主控板，已在 99-ttyACM0.rules
+# 中映射为 /dev/rrc，两者会互相抢占。
+#
+# 查看你这条 Type-C 线的实际 VID/PID：
+#   udevadm info -a -n /dev/ttyUSB0 | grep -E "idVendor|idProduct"
+# 查到不在上表中的组合时，照下面格式自己加一行即可。
+
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", MODE="0777", GROUP="dialout", SYMLINK+="lidar"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea70", MODE="0777", GROUP="dialout", SYMLINK+="lidar"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", MODE="0777", GROUP="dialout", SYMLINK+="lidar"
+SUBSYSTEM=="tty", ATTRS{idVendor}=="067b", ATTRS{idProduct}=="2303", MODE="0777", GROUP="dialout", SYMLINK+="lidar"

@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating ros_robot_controller.egg-info
+writing ros_robot_controller.egg-info/PKG-INFO
+writing dependency_links to ros_robot_controller.egg-info/dependency_links.txt
+writing entry points to ros_robot_controller.egg-info/entry_points.txt
+writing requirements to ros_robot_controller.egg-info/requires.txt
+writing top-level names to ros_robot_controller.egg-info/top_level.txt
+writing manifest file 'ros_robot_controller.egg-info/SOURCES.txt'
+reading manifest file 'ros_robot_controller.egg-info/SOURCES.txt'
+writing manifest file 'ros_robot_controller.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages/ros-robot-controller.egg-link (link to .)
+Installing ros_robot_controller script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/ros_robot_controller
+
+Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller
+running symlink_data
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ament_index
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ament_index/resource_index
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ament_index/resource_index/packages
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/resource/ros_robot_controller -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ament_index/resource_index/packages
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/launch/ros_robot_controller.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/launch

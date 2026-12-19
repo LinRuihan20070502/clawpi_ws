@@ -1,0 +1,14 @@
+/**:
+  ros__parameters:
+    base_frame: ''
+
+    # Camera pan-tilt servos only (this robot has no arm and no gripper).
+    # PWM channel numbers follow the convention used by the upstream
+    # face_track example (example/example/face_track/face_track_node.py):
+    #   SERVO_PITCH = 1, init 1800, range 1000..2000
+    #   SERVO_YAW   = 2, init 1500, range  800..1900
+    # If your board wires the gimbal to other channels, change `id` here and
+    # in controller/config/init_pose.yaml.
+    joints:
+      servo_pitch: { id: 1, init: 1800, min: 1000, max: 2000, angle_range: 180 }
+      servo_yaw:   { id: 2, init: 1500, min: 800,  max: 1900, angle_range: 180 }

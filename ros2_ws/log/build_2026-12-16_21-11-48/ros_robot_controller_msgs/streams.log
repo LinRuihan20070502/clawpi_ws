@@ -1,0 +1,690 @@
+[0.031s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs
+[1.710s] -- The C compiler identification is GNU 11.4.0
+[1.710s] -- The CXX compiler identification is GNU 11.4.0
+[1.710s] -- Detecting C compiler ABI info
+[1.710s] -- Detecting C compiler ABI info - done
+[1.710s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.710s] -- Detecting C compile features
+[1.710s] -- Detecting C compile features - done
+[1.710s] -- Detecting CXX compiler ABI info
+[1.710s] -- Detecting CXX compiler ABI info - done
+[1.710s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.710s] -- Detecting CXX compile features
+[1.710s] -- Detecting CXX compile features - done
+[1.710s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.710s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.710s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.710s] -- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+[1.710s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.710s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.710s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.710s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.710s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.710s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.710s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.710s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.710s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.710s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.710s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.710s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.710s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.710s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.710s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.710s] -- Found PythonExtra: .so  
+[1.710s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.710s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.710s] -- Added test 'lint_cmake' to check CMake code style
+[1.711s] -- Added test 'xmllint' to check XML markup files
+[1.711s] -- Configuring done
+[1.711s] -- Generating done
+[1.711s] -- Build files have been written to: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs
+[1.713s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs
+[1.713s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs -- -j24 -l24
+[1.761s] [  0%] Generating C code for ROS interfaces
+[1.767s] [  1%] Generating Rust code for ROS interfaces
+[1.777s] [  1%] Generating C++ code for ROS interfaces
+[1.783s] [  1%] Built target ament_cmake_python_symlink_ros_robot_controller_msgs
+[2.157s] running egg_info
+[2.158s] creating ros_robot_controller_msgs.egg-info
+[2.158s] writing ros_robot_controller_msgs.egg-info/PKG-INFO
+[2.159s] writing dependency_links to ros_robot_controller_msgs.egg-info/dependency_links.txt
+[2.159s] writing top-level names to ros_robot_controller_msgs.egg-info/top_level.txt
+[2.159s] writing manifest file 'ros_robot_controller_msgs.egg-info/SOURCES.txt'
+[2.161s] reading manifest file 'ros_robot_controller_msgs.egg-info/SOURCES.txt'
+[2.161s] writing manifest file 'ros_robot_controller_msgs.egg-info/SOURCES.txt'
+[2.203s] [  1%] Built target ament_cmake_python_build_ros_robot_controller_msgs_egg
+[2.468s] [  1%] Built target ros_robot_controller_msgs__rs
+[3.283s] [  2%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motor_state__functions.c.o
+[3.283s] [  4%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/buzzer_state__functions.c.o
+[3.283s] [  4%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__functions.c.o
+[3.283s] [  3%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__functions.c.o
+[3.283s] [  4%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/oled_state__functions.c.o
+[3.284s] [  5%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__functions.c.o
+[3.284s] [  5%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/led_state__functions.c.o
+[3.284s] [  3%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/button_state__functions.c.o
+[3.284s] [  6%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/motors_state__functions.c.o
+[3.286s] [  7%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/sbus__functions.c.o
+[3.287s] [  7%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_states__functions.c.o
+[3.287s] [  8%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servo_position__functions.c.o
+[3.287s] [  8%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/servos_position__functions.c.o
+[3.289s] [  8%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__functions.c.o
+[3.289s] [  9%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/rgb_state__functions.c.o
+[3.294s] [ 10%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__functions.c.o
+[3.294s] [ 10%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__functions.c.o
+[3.295s] [ 11%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__functions.c.o
+[3.300s] [ 12%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_c.dir/rosidl_generator_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__functions.c.o
+[3.406s] [ 13%] Linking C shared library libros_robot_controller_msgs__rosidl_generator_c.so
+[3.476s] [ 13%] Built target ros_robot_controller_msgs__rosidl_generator_c
+[3.485s] [ 14%] Generating C type support for eProsima Fast-RTPS
+[3.486s] [ 15%] Generating C type support dispatch for ROS interfaces
+[3.486s] [ 16%] Generating C introspection for ROS interfaces
+[3.871s] [ 16%] Built target ros_robot_controller_msgs__cpp
+[3.888s] [ 17%] Generating C++ type support dispatch for ROS interfaces
+[3.888s] [ 18%] Generating C++ type support for eProsima Fast-RTPS
+[3.889s] [ 19%] Generating C++ introspection for ROS interfaces
+[4.122s] [ 20%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/button_state__type_support.cpp.o
+[4.126s] [ 21%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/oled_state__type_support.cpp.o
+[4.126s] [ 21%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/bus_servo_state__type_support.cpp.o
+[4.126s] [ 21%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/buzzer_state__type_support.cpp.o
+[4.126s] [ 22%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/led_state__type_support.cpp.o
+[4.126s] [ 22%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/motor_state__type_support.cpp.o
+[4.127s] [ 22%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/pwm_servo_state__type_support.cpp.o
+[4.127s] [ 23%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/sbus__type_support.cpp.o
+[4.128s] [ 24%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/motors_state__type_support.cpp.o
+[4.134s] [ 25%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/servo_position__type_support.cpp.o
+[4.134s] [ 25%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/set_bus_servo_state__type_support.cpp.o
+[4.140s] [ 26%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/rgb_states__type_support.cpp.o
+[4.140s] [ 26%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/rgb_state__type_support.cpp.o
+[4.142s] [ 26%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/servos_position__type_support.cpp.o
+[4.144s] [ 27%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/get_bus_servo_cmd__type_support.cpp.o
+[4.154s] [ 27%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/get_pwm_servo_cmd__type_support.cpp.o
+[4.159s] [ 28%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/msg/set_pwm_servo_state__type_support.cpp.o
+[4.164s] [ 28%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/srv/get_pwm_servo_state__type_support.cpp.o
+[4.164s] [ 29%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/ros_robot_controller_msgs/srv/get_bus_servo_state__type_support.cpp.o
+[4.229s] [ 30%] Linking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_c.so
+[4.298s] [ 30%] Built target ros_robot_controller_msgs__rosidl_typesupport_c
+[4.362s] [ 31%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/button_state__type_support.c.o
+[4.365s] [ 31%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.c.o
+[4.373s] [ 32%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/oled_state__type_support.c.o
+[4.378s] [ 32%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.c.o
+[4.378s] [ 32%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.c.o
+[4.379s] [ 33%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/led_state__type_support.c.o
+[4.382s] [ 34%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.c.o
+[4.382s] [ 35%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/motors_state__type_support.c.o
+[4.382s] [ 36%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/sbus__type_support.c.o
+[4.382s] [ 36%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.c.o
+[4.386s] [ 36%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/motor_state__type_support.c.o
+[4.395s] [ 36%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.c.o
+[4.396s] [ 37%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/servo_position__type_support.c.o
+[4.427s] [ 37%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/servos_position__type_support.c.o
+[4.431s] [ 38%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.c.o
+[4.432s] [ 39%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.c.o
+[4.435s] [ 39%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.c.o
+[4.437s] [ 40%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.c.o
+[4.440s] [ 40%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.c.o
+[4.486s] [ 40%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support_c.cpp.o
+[4.486s] [ 40%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support_c.cpp.o
+[4.486s] [ 41%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support_c.cpp.o
+[4.486s] [ 41%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/led_state__type_support_c.cpp.o
+[4.493s] [ 42%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/button_state__type_support_c.cpp.o
+[4.493s] [ 42%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/motor_state__type_support_c.cpp.o
+[4.493s] [ 43%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/motors_state__type_support_c.cpp.o
+[4.493s] [ 44%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/rgb_states__type_support_c.cpp.o
+[4.495s] [ 45%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support_c.cpp.o
+[4.496s] [ 46%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/oled_state__type_support_c.cpp.o
+[4.501s] [ 47%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support_c.cpp.o
+[4.502s] [ 47%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support_c.cpp.o
+[4.502s] [ 47%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/rgb_state__type_support_c.cpp.o
+[4.502s] [ 47%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/servos_position__type_support_c.cpp.o
+[4.502s] [ 48%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/sbus__type_support_c.cpp.o
+[4.516s] [ 49%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/servo_position__type_support_c.cpp.o
+[4.536s] [ 50%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support_c.cpp.o
+[4.536s] [ 50%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support_c.cpp.o
+[4.543s] [ 50%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support_c.cpp.o
+[4.543s] [ 51%] Linking C shared library libros_robot_controller_msgs__rosidl_typesupport_introspection_c.so
+[4.658s] [ 51%] Built target ros_robot_controller_msgs__rosidl_typesupport_introspection_c
+[5.289s] [ 52%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/button_state__type_support.cpp.o
+[5.289s] [ 52%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/bus_servo_state__type_support.cpp.o
+[5.293s] [ 53%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/led_state__type_support.cpp.o
+[5.295s] [ 53%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/buzzer_state__type_support.cpp.o
+[5.307s] [ 54%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/motors_state__type_support.cpp.o
+[5.308s] [ 55%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/motor_state__type_support.cpp.o
+[5.308s] [ 55%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/pwm_servo_state__type_support.cpp.o
+[5.316s] [ 55%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/sbus__type_support.cpp.o
+[5.326s] [ 56%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/oled_state__type_support.cpp.o
+[5.344s] [ 56%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/rgb_state__type_support.cpp.o
+[5.349s] [ 56%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/set_bus_servo_state__type_support.cpp.o
+[5.354s] [ 57%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/rgb_states__type_support.cpp.o
+[5.358s] [ 58%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/servos_position__type_support.cpp.o
+[5.366s] [ 59%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/servo_position__type_support.cpp.o
+[5.374s] [ 59%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/get_pwm_servo_cmd__type_support.cpp.o
+[5.380s] [ 60%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/srv/detail/dds_fastrtps/get_bus_servo_state__type_support.cpp.o
+[5.383s] [ 61%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/get_bus_servo_cmd__type_support.cpp.o
+[5.385s] [ 61%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/srv/detail/dds_fastrtps/get_pwm_servo_state__type_support.cpp.o
+[5.392s] [ 61%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/ros_robot_controller_msgs/msg/detail/dds_fastrtps/set_pwm_servo_state__type_support.cpp.o
+[5.453s] [ 61%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/bus_servo_state__type_support.cpp.o
+[5.460s] [ 62%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/button_state__type_support.cpp.o
+[5.470s] [ 62%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/buzzer_state__type_support.cpp.o
+[5.488s] [ 63%] Linking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.so
+[5.712s] [ 63%] Built target ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c
+[6.066s] [ 64%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/led_state__type_support.cpp.o
+[6.088s] [ 64%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/motor_state__type_support.cpp.o
+[6.126s] [ 65%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/motors_state__type_support.cpp.o
+[6.191s] [ 66%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/pwm_servo_state__type_support.cpp.o
+[6.263s] [ 66%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/sbus__type_support.cpp.o
+[6.299s] [ 67%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/oled_state__type_support.cpp.o
+[6.342s] [ 67%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/set_bus_servo_state__type_support.cpp.o
+[6.347s] [ 68%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/rgb_states__type_support.cpp.o
+[6.443s] [ 69%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/servos_position__type_support.cpp.o
+[6.445s] [ 68%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/rgb_state__type_support.cpp.o
+[6.458s] [ 70%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/servo_position__type_support.cpp.o
+[6.513s] [ 70%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.cpp.o
+[6.590s] [ 70%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/set_pwm_servo_state__type_support.cpp.o
+[6.602s] [ 71%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/get_bus_servo_cmd__type_support.cpp.o
+[6.668s] [ 71%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/msg/get_pwm_servo_cmd__type_support.cpp.o
+[6.776s] [ 71%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/srv/get_pwm_servo_state__type_support.cpp.o
+[6.793s] [ 72%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/ros_robot_controller_msgs/srv/get_bus_servo_state__type_support.cpp.o
+[6.800s] [ 73%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/button_state__type_support.cpp.o
+[6.858s] [ 73%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.cpp.o
+[6.963s] [ 74%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/led_state__type_support.cpp.o
+[7.006s] [ 74%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/motor_state__type_support.cpp.o
+[7.078s] [ 75%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/motors_state__type_support.cpp.o
+[7.117s] [ 76%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.cpp.o
+[7.171s] [ 76%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/sbus__type_support.cpp.o
+[7.226s] [ 77%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/oled_state__type_support.cpp.o
+[7.260s] [ 77%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.cpp.o
+[7.280s] [ 78%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.cpp.o
+[7.319s] [ 78%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.cpp.o
+[7.334s] [ 79%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/servo_position__type_support.cpp.o
+[7.391s] [ 80%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/servos_position__type_support.cpp.o
+[7.473s] [ 80%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.cpp.o
+[7.503s] [ 81%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.cpp.o
+[7.615s] [ 81%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.cpp.o
+[7.636s] [ 82%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.cpp.o
+[7.650s] [ 82%] Building CXX object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.cpp.o
+[7.963s] [ 83%] Linking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_cpp.so
+[8.036s] [ 84%] Linking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.so
+[8.294s] [ 84%] Built target ros_robot_controller_msgs__rosidl_typesupport_cpp
+[8.561s] [ 84%] Built target ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp
+[9.603s] [ 85%] Linking CXX shared library libros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.so
+[9.854s] [ 85%] Built target ros_robot_controller_msgs__rosidl_typesupport_introspection_cpp
+[9.897s] [ 85%] Built target ros_robot_controller_msgs
+[9.952s] [ 86%] Generating Python code for ROS interfaces
+[11.472s] [ 86%] Built target ros_robot_controller_msgs__py
+[11.488s] [ 86%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_bus_servo_state_s.c.o
+[11.492s] [ 87%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_led_state_s.c.o
+[11.492s] [ 89%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_pwm_servo_state_s.c.o
+[11.493s] [ 89%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_buzzer_state_s.c.o
+[11.493s] [ 89%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_button_state_s.c.o
+[11.493s] [ 89%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_motor_state_s.c.o
+[11.493s] [ 90%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_oled_state_s.c.o
+[11.493s] [ 90%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_set_bus_servo_state_s.c.o
+[11.493s] [ 91%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_rgb_states_s.c.o
+[11.493s] [ 92%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_motors_state_s.c.o
+[11.493s] [ 92%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_rgb_state_s.c.o
+[11.493s] [ 92%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_sbus_s.c.o
+[11.494s] [ 93%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_get_bus_servo_cmd_s.c.o
+[11.494s] [ 94%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_servo_position_s.c.o
+[11.494s] [ 94%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/srv/_get_pwm_servo_state_s.c.o
+[11.494s] [ 94%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd_s.c.o
+[11.495s] [ 93%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_set_pwm_servo_state_s.c.o
+[11.495s] [ 95%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/srv/_get_bus_servo_state_s.c.o
+[11.496s] [ 96%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_generator_py.dir/rosidl_generator_py/ros_robot_controller_msgs/msg/_servos_position_s.c.o
+[11.675s] [ 97%] Linking C shared library rosidl_generator_py/ros_robot_controller_msgs/libros_robot_controller_msgs__rosidl_generator_py.so
+[11.717s] [ 97%] Built target ros_robot_controller_msgs__rosidl_generator_py
+[11.732s] [ 97%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[11.733s] [ 97%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_c.c.o
+[11.736s] [ 97%] Building C object CMakeFiles/ros_robot_controller_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_introspection_c.c.o
+[11.847s] [ 98%] Linking C shared library rosidl_generator_py/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[11.847s] [ 99%] Linking C shared library rosidl_generator_py/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[11.868s] [100%] Linking C shared library rosidl_generator_py/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[11.885s] [100%] Built target ros_robot_controller_msgs__rosidl_typesupport_c__pyext
+[11.886s] [100%] Built target ros_robot_controller_msgs__rosidl_typesupport_introspection_c__pyext
+[11.887s] [100%] Built target ros_robot_controller_msgs__rosidl_typesupport_fastrtps_c__pyext
+[11.897s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs -- -j24 -l24
+[11.898s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs
+[11.904s] -- Install configuration: ""
+[11.905s] -- Execute custom install script
+[11.905s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ament_index/resource_index/rosidl_interfaces/ros_robot_controller_msgs
+[11.912s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/bus_servo_state.h
+[11.918s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/button_state.h
+[11.923s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/buzzer_state.h
+[11.929s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__functions.h
+[11.939s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__struct.h
+[11.945s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.h
+[11.951s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__functions.h
+[11.958s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__struct.h
+[11.964s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__type_support.h
+[11.971s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__functions.h
+[11.979s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__struct.h
+[11.984s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.h
+[11.994s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__functions.h
+[12.000s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__struct.h
+[12.005s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.h
+[12.011s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__functions.h
+[12.016s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__struct.h
+[12.022s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.h
+[12.027s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__functions.h
+[12.033s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__struct.h
+[12.039s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__type_support.h
+[12.044s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__functions.h
+[12.050s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__struct.h
+[12.056s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__type_support.h
+[12.063s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__functions.h
+[12.070s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__struct.h
+[12.076s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__type_support.h
+[12.082s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__functions.h
+[12.089s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__struct.h
+[12.097s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__type_support.h
+[12.101s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__functions.h
+[12.107s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__struct.h
+[12.115s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.h
+[12.122s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__functions.h
+[12.128s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__struct.h
+[12.134s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.h
+[12.140s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__functions.h
+[12.146s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__struct.h
+[12.152s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.h
+[12.159s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__functions.h
+[12.166s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__struct.h
+[12.172s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__type_support.h
+[12.178s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__functions.h
+[12.184s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__struct.h
+[12.190s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__type_support.h
+[12.197s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__functions.h
+[12.204s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__struct.h
+[12.210s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__type_support.h
+[12.218s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__functions.h
+[12.225s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__struct.h
+[12.234s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.h
+[12.241s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__functions.h
+[12.247s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__struct.h
+[12.255s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.h
+[12.263s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_bus_servo_cmd.h
+[12.269s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_pwm_servo_cmd.h
+[12.274s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/led_state.h
+[12.279s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motor_state.h
+[12.286s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motors_state.h
+[12.291s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/oled_state.h
+[12.296s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/pwm_servo_state.h
+[12.303s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_state.h
+[12.309s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_states.h
+[12.314s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_generator_c__visibility_control.h
+[12.320s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/sbus.h
+[12.327s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servo_position.h
+[12.333s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servos_position.h
+[12.338s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_bus_servo_state.h
+[12.349s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_pwm_servo_state.h
+[12.355s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__functions.h
+[12.362s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__struct.h
+[12.369s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.h
+[12.375s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__functions.h
+[12.380s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__struct.h
+[12.385s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.h
+[12.392s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_bus_servo_state.h
+[12.401s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_pwm_servo_state.h
+[12.413s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/library_path.sh
+[12.417s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/library_path.dsv
+[12.429s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_fastrtps_c.h
+[12.437s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_fastrtps_c.h
+[12.445s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_fastrtps_c.h
+[12.452s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_fastrtps_c.h
+[12.459s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_fastrtps_c.h
+[12.469s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_fastrtps_c.h
+[12.484s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_fastrtps_c.h
+[12.515s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_fastrtps_c.h
+[12.545s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_fastrtps_c.h
+[12.555s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_fastrtps_c.h
+[12.569s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_fastrtps_c.h
+[12.582s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_fastrtps_c.h
+[12.591s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_fastrtps_c.h
+[12.607s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_fastrtps_c.h
+[12.618s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_fastrtps_c.h
+[12.630s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_fastrtps_c.h
+[12.642s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_fastrtps_c.h
+[12.652s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[12.660s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_fastrtps_c.h
+[12.668s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_fastrtps_c.h
+[12.676s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/bus_servo_state.hpp
+[12.682s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/button_state.hpp
+[12.689s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/buzzer_state.hpp
+[12.697s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__builder.hpp
+[12.703s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__struct.hpp
+[12.709s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__traits.hpp
+[12.715s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__type_support.hpp
+[12.720s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__builder.hpp
+[12.727s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__struct.hpp
+[12.734s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__traits.hpp
+[12.740s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__type_support.hpp
+[12.747s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__builder.hpp
+[12.756s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__struct.hpp
+[12.765s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__traits.hpp
+[12.767s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__type_support.hpp
+[12.774s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__builder.hpp
+[12.781s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__struct.hpp
+[12.788s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__traits.hpp
+[12.795s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__type_support.hpp
+[12.803s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__builder.hpp
+[12.811s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__struct.hpp
+[12.817s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__traits.hpp
+[12.825s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__type_support.hpp
+[12.831s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__builder.hpp
+[12.838s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__struct.hpp
+[12.844s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__traits.hpp
+[12.853s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__type_support.hpp
+[12.861s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__builder.hpp
+[12.869s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__struct.hpp
+[12.875s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__traits.hpp
+[12.882s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__type_support.hpp
+[12.888s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__builder.hpp
+[12.894s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__struct.hpp
+[12.903s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__traits.hpp
+[12.908s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__type_support.hpp
+[12.914s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__builder.hpp
+[12.919s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__struct.hpp
+[12.925s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__traits.hpp
+[12.931s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__type_support.hpp
+[12.939s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__builder.hpp
+[12.951s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__struct.hpp
+[12.957s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__traits.hpp
+[12.961s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__type_support.hpp
+[12.971s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__builder.hpp
+[12.979s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__struct.hpp
+[12.984s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__traits.hpp
+[12.990s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__type_support.hpp
+[12.995s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__builder.hpp
+[13.000s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__struct.hpp
+[13.008s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__traits.hpp
+[13.011s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__type_support.hpp
+[13.018s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__builder.hpp
+[13.025s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__struct.hpp
+[13.029s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__traits.hpp
+[13.034s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__type_support.hpp
+[13.040s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__builder.hpp
+[13.045s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__struct.hpp
+[13.051s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__traits.hpp
+[13.056s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__type_support.hpp
+[13.061s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__builder.hpp
+[13.068s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__struct.hpp
+[13.073s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__traits.hpp
+[13.078s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__type_support.hpp
+[13.083s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__builder.hpp
+[13.088s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__struct.hpp
+[13.093s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__traits.hpp
+[13.098s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__type_support.hpp
+[13.104s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__builder.hpp
+[13.109s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__struct.hpp
+[13.114s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__traits.hpp
+[13.120s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__type_support.hpp
+[13.126s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_bus_servo_cmd.hpp
+[13.131s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/get_pwm_servo_cmd.hpp
+[13.138s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/led_state.hpp
+[13.143s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motor_state.hpp
+[13.149s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/motors_state.hpp
+[13.154s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/oled_state.hpp
+[13.160s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/pwm_servo_state.hpp
+[13.166s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_state.hpp
+[13.172s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rgb_states.hpp
+[13.177s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[13.183s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/sbus.hpp
+[13.188s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servo_position.hpp
+[13.193s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/servos_position.hpp
+[13.199s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_bus_servo_state.hpp
+[13.205s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/set_pwm_servo_state.hpp
+[13.210s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__builder.hpp
+[13.215s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__struct.hpp
+[13.221s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__traits.hpp
+[13.227s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__type_support.hpp
+[13.235s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__builder.hpp
+[13.240s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__struct.hpp
+[13.247s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__traits.hpp
+[13.253s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__type_support.hpp
+[13.259s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_bus_servo_state.hpp
+[13.264s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/get_pwm_servo_state.hpp
+[13.274s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.276s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.286s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.289s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[13.293s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[13.299s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.303s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.310s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.315s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.320s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.325s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.332s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_fastrtps_cpp.hpp
+[13.340s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_fastrtps_cpp.hpp
+[13.343s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_fastrtps_cpp.hpp
+[13.350s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_fastrtps_cpp.hpp
+[13.358s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.362s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.368s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[13.375s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.380s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_fastrtps_cpp.hpp
+[13.386s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_introspection_c.h
+[13.391s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_introspection_c.h
+[13.397s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_introspection_c.h
+[13.403s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_introspection_c.h
+[13.409s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_introspection_c.h
+[13.414s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_introspection_c.h
+[13.420s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_introspection_c.h
+[13.425s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_introspection_c.h
+[13.431s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_introspection_c.h
+[13.438s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_introspection_c.h
+[13.447s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_introspection_c.h
+[13.450s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_introspection_c.h
+[13.456s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_introspection_c.h
+[13.462s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_introspection_c.h
+[13.469s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_introspection_c.h
+[13.475s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_introspection_c.h
+[13.480s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_introspection_c.h
+[13.486s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[13.490s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_introspection_c.h
+[13.496s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_introspection_c.h
+[13.505s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/bus_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[13.509s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/button_state__rosidl_typesupport_introspection_cpp.hpp
+[13.514s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/buzzer_state__rosidl_typesupport_introspection_cpp.hpp
+[13.520s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_bus_servo_cmd__rosidl_typesupport_introspection_cpp.hpp
+[13.526s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/get_pwm_servo_cmd__rosidl_typesupport_introspection_cpp.hpp
+[13.532s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/led_state__rosidl_typesupport_introspection_cpp.hpp
+[13.538s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motor_state__rosidl_typesupport_introspection_cpp.hpp
+[13.543s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_introspection_cpp.hpp
+[13.549s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/oled_state__rosidl_typesupport_introspection_cpp.hpp
+[13.554s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/pwm_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[13.560s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_state__rosidl_typesupport_introspection_cpp.hpp
+[13.567s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/rgb_states__rosidl_typesupport_introspection_cpp.hpp
+[13.575s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/sbus__rosidl_typesupport_introspection_cpp.hpp
+[13.580s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servo_position__rosidl_typesupport_introspection_cpp.hpp
+[13.589s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/servos_position__rosidl_typesupport_introspection_cpp.hpp
+[13.596s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_bus_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[13.602s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/msg/detail/set_pwm_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[13.608s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_bus_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[13.613s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/include/ros_robot_controller_msgs/ros_robot_controller_msgs/srv/detail/get_pwm_servo_state__rosidl_typesupport_introspection_cpp.hpp
+[13.622s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/pythonpath.sh
+[13.628s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/pythonpath.dsv
+[13.634s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[13.641s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[13.647s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[13.655s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[13.663s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/__init__.py
+[13.668s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_c.c
+[13.676s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[13.688s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/_ros_robot_controller_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[13.694s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/libros_robot_controller_msgs__rosidl_generator_py.so
+[13.700s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/__init__.py
+[13.705s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_bus_servo_state.py
+[13.711s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_bus_servo_state_s.c
+[13.716s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_button_state.py
+[13.724s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_button_state_s.c
+[13.729s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_buzzer_state.py
+[13.737s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_buzzer_state_s.c
+[13.744s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_get_bus_servo_cmd.py
+[13.750s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_get_bus_servo_cmd_s.c
+[13.756s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd.py
+[13.762s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd_s.c
+[13.769s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_led_state.py
+[13.775s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_led_state_s.c
+[13.782s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_motor_state.py
+[13.788s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_motor_state_s.c
+[13.794s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_motors_state.py
+[13.802s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_motors_state_s.c
+[13.808s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_oled_state.py
+[13.814s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_oled_state_s.c
+[13.820s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_pwm_servo_state.py
+[13.827s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_pwm_servo_state_s.c
+[13.834s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_rgb_state.py
+[13.840s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_rgb_state_s.c
+[13.845s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_rgb_states.py
+[13.851s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_rgb_states_s.c
+[13.857s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_sbus.py
+[13.863s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_sbus_s.c
+[13.869s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_servo_position.py
+[13.876s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_servo_position_s.c
+[13.882s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_servos_position.py
+[13.888s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_servos_position_s.c
+[13.896s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_set_bus_servo_state.py
+[13.904s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_set_bus_servo_state_s.c
+[13.911s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_set_pwm_servo_state.py
+[13.917s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_set_pwm_servo_state_s.c
+[13.924s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[13.930s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[13.937s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[13.943s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/__init__.py
+[13.949s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/_get_bus_servo_state.py
+[13.954s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/_get_bus_servo_state_s.c
+[13.961s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/_get_pwm_servo_state.py
+[13.967s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/_get_pwm_servo_state_s.c
+[13.973s] -- Up-to-date symlink: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[13.973s] -- Up-to-date symlink: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[13.973s] -- Up-to-date symlink: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/ros_robot_controller_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[13.974s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/rust/Cargo.toml
+[13.980s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/rust/build.rs
+[13.987s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/rust/src/lib.rs
+[13.992s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/rust/src/msg.rs
+[13.998s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/rust/src/msg/rmw.rs
+[14.003s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/rust/src/srv.rs
+[14.010s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/rust/src/srv/rmw.rs
+[14.016s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BusServoState.idl
+[14.023s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ButtonState.idl
+[14.029s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BuzzerState.idl
+[14.035s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/LedState.idl
+[14.042s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorState.idl
+[14.049s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsState.idl
+[14.055s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/PWMServoState.idl
+[14.063s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/Sbus.idl
+[14.070s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/OLEDState.idl
+[14.076s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetBusServoState.idl
+[14.082s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBStates.idl
+[14.089s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBState.idl
+[14.096s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServoPosition.idl
+[14.102s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServosPosition.idl
+[14.108s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetPWMServoState.idl
+[14.115s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetBusServoCmd.idl
+[14.121s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetPWMServoCmd.idl
+[14.127s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetBusServoState.idl
+[14.133s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetPWMServoState.idl
+[14.139s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BusServoState.msg
+[14.145s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ButtonState.msg
+[14.151s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/BuzzerState.msg
+[14.158s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/LedState.msg
+[14.163s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorState.msg
+[14.168s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/MotorsState.msg
+[14.175s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/PWMServoState.msg
+[14.181s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/Sbus.msg
+[14.189s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/OLEDState.msg
+[14.197s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetBusServoState.msg
+[14.205s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBStates.msg
+[14.213s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/RGBState.msg
+[14.219s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServoPosition.msg
+[14.225s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/ServosPosition.msg
+[14.232s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/SetPWMServoState.msg
+[14.237s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetBusServoCmd.msg
+[14.243s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/msg/GetPWMServoCmd.msg
+[14.249s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetBusServoState.srv
+[14.255s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetBusServoState_Request.msg
+[14.261s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetBusServoState_Response.msg
+[14.267s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetPWMServoState.srv
+[14.274s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetPWMServoState_Request.msg
+[14.279s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/srv/GetPWMServoState_Response.msg
+[14.285s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ament_index/resource_index/package_run_dependencies/ros_robot_controller_msgs
+[14.291s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ament_index/resource_index/parent_prefix_path/ros_robot_controller_msgs
+[14.297s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/ament_prefix_path.sh
+[14.303s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/ament_prefix_path.dsv
+[14.307s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/path.sh
+[14.313s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/environment/path.dsv
+[14.318s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.bash
+[14.327s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.sh
+[14.330s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.zsh
+[14.335s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/local_setup.dsv
+[14.342s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.dsv
+[14.348s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ament_index/resource_index/packages/ros_robot_controller_msgs
+[14.356s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/rosidl_cmake-extras.cmake
+[14.361s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[14.368s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[14.372s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[14.380s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[14.385s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[14.391s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[14.399s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[14.405s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgsConfig.cmake
+[14.410s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgsConfig-version.cmake
+[14.417s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.xml
+[14.422s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_c.so
+[14.423s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_c.so" to ""
+[14.424s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.so
+[14.424s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[14.424s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.so
+[14.424s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[14.424s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_c.so
+[14.425s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_c.so" to ""
+[14.425s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_c.so
+[14.425s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_c.so" to ""
+[14.425s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.so
+[14.425s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[14.425s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_cpp.so
+[14.425s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_typesupport_cpp.so" to ""
+[14.466s] Listing '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/__init__.py'...
+[14.466s] Listing '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/__init__.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_bus_servo_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_button_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_buzzer_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_get_bus_servo_cmd.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_get_pwm_servo_cmd.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_led_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_motor_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_motors_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_oled_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_pwm_servo_state.py'...
+[14.466s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_rgb_state.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_rgb_states.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_sbus.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_servo_position.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_servos_position.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_set_bus_servo_state.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/msg/_set_pwm_servo_state.py'...
+[14.467s] Listing '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/__init__.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/_get_bus_servo_state.py'...
+[14.467s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages/ros_robot_controller_msgs/srv/_get_pwm_servo_state.py'...
+[14.470s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_py.so
+[14.471s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/libros_robot_controller_msgs__rosidl_generator_py.so" to ""
+[14.471s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_cExport.cmake
+[14.471s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_cExport-noconfig.cmake
+[14.471s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[14.471s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[14.471s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_cppExport.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cExport.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cExport.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[14.472s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cppExport.cmake
+[14.473s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/ros_robot_controller_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[14.473s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_pyExport.cmake
+[14.473s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/cmake/export_ros_robot_controller_msgs__rosidl_generator_pyExport-noconfig.cmake
+[14.477s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs

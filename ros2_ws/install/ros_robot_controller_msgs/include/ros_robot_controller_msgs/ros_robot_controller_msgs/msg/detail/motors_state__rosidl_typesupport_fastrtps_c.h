@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs/rosidl_typesupport_fastrtps_c/ros_robot_controller_msgs/msg/detail/motors_state__rosidl_typesupport_fastrtps_c.h

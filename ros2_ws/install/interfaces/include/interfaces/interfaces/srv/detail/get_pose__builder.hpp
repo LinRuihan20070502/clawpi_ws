@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces/rosidl_generator_cpp/interfaces/srv/detail/get_pose__builder.hpp

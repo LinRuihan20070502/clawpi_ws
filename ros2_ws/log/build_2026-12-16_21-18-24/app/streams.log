@@ -1,0 +1,23 @@
+[2.488s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/build --no-deps symlink_data
+[2.761s] running develop
+[2.923s] running egg_info
+[2.923s] writing app.egg-info/PKG-INFO
+[2.923s] writing dependency_links to app.egg-info/dependency_links.txt
+[2.923s] writing entry points to app.egg-info/entry_points.txt
+[2.923s] writing requirements to app.egg-info/requires.txt
+[2.924s] writing top-level names to app.egg-info/top_level.txt
+[2.924s] reading manifest file 'app.egg-info/SOURCES.txt'
+[2.924s] writing manifest file 'app.egg-info/SOURCES.txt'
+[2.926s] running build_ext
+[2.926s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages/app.egg-link (link to .)
+[2.926s] Installing ar_app script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[2.926s] Installing hand_gesture script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[2.926s] Installing hand_trajectory script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[2.926s] Installing lidar_controller script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[2.927s] Installing line_following script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[2.927s] Installing line_infrared_following script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[2.927s] Installing object_tracking script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[2.927s] 
+[2.927s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app
+[2.927s] running symlink_data
+[2.953s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/build --no-deps symlink_data

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<robot name="clawpi" xmlns:xacro="http://ros.org/wiki/xacro">
+    <xacro:include filename="mecanum.xacro"/>
+    <xacro:include filename="inertial_matrix.xacro" />
+</robot>

@@ -1,0 +1,26 @@
+[2.665s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/build --no-deps symlink_data
+[3.034s] running develop
+[3.231s] running egg_info
+[3.231s] creating bringup.egg-info
+[3.232s] writing bringup.egg-info/PKG-INFO
+[3.232s] writing dependency_links to bringup.egg-info/dependency_links.txt
+[3.232s] writing entry points to bringup.egg-info/entry_points.txt
+[3.232s] writing requirements to bringup.egg-info/requires.txt
+[3.232s] writing top-level names to bringup.egg-info/top_level.txt
+[3.232s] writing manifest file 'bringup.egg-info/SOURCES.txt'
+[3.232s] reading manifest file 'bringup.egg-info/SOURCES.txt'
+[3.232s] writing manifest file 'bringup.egg-info/SOURCES.txt'
+[3.232s] running build_ext
+[3.232s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/python3.10/site-packages/bringup.egg-link (link to .)
+[3.232s] Installing startup_check script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/bringup
+[3.233s] 
+[3.233s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup
+[3.233s] running symlink_data
+[3.234s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/ament_index
+[3.234s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/ament_index/resource_index
+[3.234s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/ament_index/resource_index/packages
+[3.234s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/resource/bringup -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/ament_index/resource_index/packages
+[3.234s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup
+[3.234s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/launch
+[3.235s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/launch/bringup.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/launch
+[3.256s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/build --no-deps symlink_data

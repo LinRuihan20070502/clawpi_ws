@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs/ament_cmake_environment_hooks/local_setup.bash

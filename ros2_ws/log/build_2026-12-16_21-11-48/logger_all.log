@@ -1,0 +1,998 @@
+[0.054s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.054s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x779af925bac0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x779af925b4f0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x779af925b4f0>>, mixin_verb=('build',))
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.130s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.130s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extensions ['ignore', 'ignore_ament_install']
+[0.136s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extension 'ignore'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extension 'ignore_ament_install'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extensions ['colcon_pkg']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extension 'colcon_pkg'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extensions ['colcon_meta']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extension 'colcon_meta'
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extensions ['ros']
+[0.137s] Level 1:colcon.colcon_core.package_identification:_identify(src/app) by extension 'ros'
+[0.143s] DEBUG:colcon.colcon_core.package_identification:Package 'src/app' with type 'ros.ament_python' and name 'app'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src/bringup) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'src/bringup' with type 'ros.ament_python' and name 'bringup'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/calibration) by extension 'ros'
+[0.144s] DEBUG:colcon.colcon_core.package_identification:Package 'src/calibration' with type 'ros.ament_python' and name 'calibration'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'ros'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extensions ['cmake', 'python']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'cmake'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'python'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extensions ['python_setup_py']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver) by extension 'python_setup_py'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/controller) by extension 'ros'
+[0.145s] DEBUG:colcon.colcon_core.package_identification:Package 'src/driver/controller' with type 'ros.ament_python' and name 'controller'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller) by extension 'ros'
+[0.145s] DEBUG:colcon.colcon_core.package_identification:Package 'src/driver/ros_robot_controller' with type 'ros.ament_python' and name 'ros_robot_controller'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extension 'ignore'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extension 'ignore_ament_install'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extensions ['colcon_pkg']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extension 'colcon_pkg'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extensions ['colcon_meta']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extension 'colcon_meta'
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extensions ['ros']
+[0.145s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/ros_robot_controller_msgs) by extension 'ros'
+[0.146s] DEBUG:colcon.colcon_core.package_identification:Package 'src/driver/ros_robot_controller_msgs' with type 'ros.ament_cmake' and name 'ros_robot_controller_msgs'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/sdk) by extension 'ros'
+[0.146s] DEBUG:colcon.colcon_core.package_identification:Package 'src/driver/sdk' with type 'ros.ament_python' and name 'sdk'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller) by extension 'ros'
+[0.147s] DEBUG:colcon.colcon_core.package_identification:Package 'src/driver/servo_controller' with type 'ros.ament_python' and name 'servo_controller'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/driver/servo_controller_msgs) by extension 'ros'
+[0.147s] DEBUG:colcon.colcon_core.package_identification:Package 'src/driver/servo_controller_msgs' with type 'ros.ament_cmake' and name 'servo_controller_msgs'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/interfaces) by extension 'ros'
+[0.148s] DEBUG:colcon.colcon_core.package_identification:Package 'src/interfaces' with type 'ros.ament_cmake' and name 'interfaces'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation) by extension 'ros'
+[0.148s] DEBUG:colcon.colcon_core.package_identification:Package 'src/navigation' with type 'ros.ament_python' and name 'navigation'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/peripherals) by extension 'ros'
+[0.148s] DEBUG:colcon.colcon_core.package_identification:Package 'src/peripherals' with type 'ros.ament_python' and name 'peripherals'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/road_network) by extension 'ros'
+[0.149s] DEBUG:colcon.colcon_core.package_identification:Package 'src/road_network' with type 'ros.ament_python' and name 'road_network'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'ros'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extensions ['cmake', 'python']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'cmake'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'python'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extensions ['python_setup_py']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations) by extension 'python_setup_py'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulations/clawpi_description) by extension 'ros'
+[0.150s] DEBUG:colcon.colcon_core.package_identification:Package 'src/simulations/clawpi_description' with type 'ros.ament_python' and name 'clawpi_description'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/slam) by extension 'ros'
+[0.150s] DEBUG:colcon.colcon_core.package_identification:Package 'src/slam' with type 'ros.ament_python' and name 'slam'
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.161s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.162s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 450 installed packages in /opt/ros/humble
+[0.163s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_args' from command line to 'None'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_target' from command line to 'None'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_clean_cache' from command line to 'False'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_clean_first' from command line to 'False'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'cmake_force_configure' from command line to 'False'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'ament_cmake_args' from command line to 'None'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'catkin_cmake_args' from command line to 'None'
+[0.186s] Level 5:colcon.colcon_core.verb:set package 'app' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.187s] DEBUG:colcon.colcon_core.verb:Building package 'app' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/app', 'symlink_install': True, 'test_result_base': None}
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_target' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.187s] DEBUG:colcon.colcon_core.verb:Building package 'bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/bringup', 'symlink_install': True, 'test_result_base': None}
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'cmake_target' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'cmake_clean_cache' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'cmake_clean_first' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'cmake_force_configure' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'ament_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'catkin_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'calibration' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.187s] DEBUG:colcon.colcon_core.verb:Building package 'calibration' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/calibration', 'symlink_install': True, 'test_result_base': None}
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'cmake_target' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'clawpi_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.187s] DEBUG:colcon.colcon_core.verb:Building package 'clawpi_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/simulations/clawpi_description', 'symlink_install': True, 'test_result_base': None}
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.187s] Level 5:colcon.colcon_core.verb:set package 'controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.187s] DEBUG:colcon.colcon_core.verb:Building package 'controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/controller', 'symlink_install': True, 'test_result_base': None}
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.188s] DEBUG:colcon.colcon_core.verb:Building package 'interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/interfaces', 'symlink_install': True, 'test_result_base': None}
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_target' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.188s] DEBUG:colcon.colcon_core.verb:Building package 'navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/navigation', 'symlink_install': True, 'test_result_base': None}
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_target' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_clean_cache' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_clean_first' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'cmake_force_configure' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'ament_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'catkin_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'peripherals' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.188s] DEBUG:colcon.colcon_core.verb:Building package 'peripherals' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/peripherals', 'symlink_install': True, 'test_result_base': None}
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_target' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.188s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.188s] DEBUG:colcon.colcon_core.verb:Building package 'ros_robot_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller', 'symlink_install': True, 'test_result_base': None}
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_target' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'ros_robot_controller_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.189s] DEBUG:colcon.colcon_core.verb:Building package 'ros_robot_controller_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_target' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_clean_first' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'cmake_force_configure' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'ament_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.189s] DEBUG:colcon.colcon_core.verb:Building package 'sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/sdk', 'symlink_install': True, 'test_result_base': None}
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'cmake_target' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'servo_controller_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.189s] DEBUG:colcon.colcon_core.verb:Building package 'servo_controller_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'cmake_target' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'cmake_clean_first' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'cmake_force_configure' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'ament_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'slam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.189s] DEBUG:colcon.colcon_core.verb:Building package 'slam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/slam', 'symlink_install': True, 'test_result_base': None}
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'cmake_args' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'cmake_target' from command line to 'None'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'cmake_clean_cache' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'cmake_clean_first' from command line to 'False'
+[0.189s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'road_network' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'road_network' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/road_network', 'symlink_install': True, 'test_result_base': None}
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'cmake_target' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.190s] Level 5:colcon.colcon_core.verb:set package 'servo_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.190s] DEBUG:colcon.colcon_core.verb:Building package 'servo_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller', 'merge_install': False, 'path': '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller', 'symlink_install': True, 'test_result_base': None}
+[0.190s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.191s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.191s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/interfaces' with build type 'ament_cmake'
+[0.191s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/interfaces'
+[0.192s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.192s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.192s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.194s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller_msgs' with build type 'ament_cmake'
+[0.194s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller_msgs'
+[0.194s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.194s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.195s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/app' with build type 'ament_python'
+[0.196s] Level 1:colcon.colcon_core.shell:create_environment_hook('app', 'ament_prefix_path')
+[0.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/hook/ament_prefix_path.ps1'
+[0.196s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/hook/ament_prefix_path.dsv'
+[0.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/hook/ament_prefix_path.sh'
+[0.197s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.197s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.198s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/bringup' with build type 'ament_python'
+[0.198s] Level 1:colcon.colcon_core.shell:create_environment_hook('bringup', 'ament_prefix_path')
+[0.198s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/hook/ament_prefix_path.ps1'
+[0.199s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/hook/ament_prefix_path.dsv'
+[0.199s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/hook/ament_prefix_path.sh'
+[0.199s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.199s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.200s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/calibration' with build type 'ament_python'
+[0.200s] Level 1:colcon.colcon_core.shell:create_environment_hook('calibration', 'ament_prefix_path')
+[0.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/hook/ament_prefix_path.ps1'
+[0.201s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/hook/ament_prefix_path.dsv'
+[0.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/hook/ament_prefix_path.sh'
+[0.201s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.201s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.203s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/simulations/clawpi_description' with build type 'ament_python'
+[0.203s] Level 1:colcon.colcon_core.shell:create_environment_hook('clawpi_description', 'ament_prefix_path')
+[0.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/hook/ament_prefix_path.ps1'
+[0.203s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/hook/ament_prefix_path.dsv'
+[0.203s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/hook/ament_prefix_path.sh'
+[0.203s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.204s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.205s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/controller' with build type 'ament_python'
+[0.205s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'ament_prefix_path')
+[0.205s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/hook/ament_prefix_path.ps1'
+[0.206s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/hook/ament_prefix_path.dsv'
+[0.206s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/hook/ament_prefix_path.sh'
+[0.206s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.206s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.207s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/navigation' with build type 'ament_python'
+[0.207s] Level 1:colcon.colcon_core.shell:create_environment_hook('navigation', 'ament_prefix_path')
+[0.208s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/hook/ament_prefix_path.ps1'
+[0.208s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/hook/ament_prefix_path.dsv'
+[0.208s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/hook/ament_prefix_path.sh'
+[0.208s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.208s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.210s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/peripherals' with build type 'ament_python'
+[0.210s] Level 1:colcon.colcon_core.shell:create_environment_hook('peripherals', 'ament_prefix_path')
+[0.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/hook/ament_prefix_path.ps1'
+[0.210s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/hook/ament_prefix_path.dsv'
+[0.210s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/hook/ament_prefix_path.sh'
+[0.210s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.211s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.212s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller' with build type 'ament_python'
+[0.212s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller', 'ament_prefix_path')
+[0.212s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/hook/ament_prefix_path.ps1'
+[0.213s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/hook/ament_prefix_path.dsv'
+[0.213s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/hook/ament_prefix_path.sh'
+[0.213s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.213s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.214s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/sdk' with build type 'ament_python'
+[0.215s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdk', 'ament_prefix_path')
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/hook/ament_prefix_path.ps1'
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/hook/ament_prefix_path.dsv'
+[0.215s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/hook/ament_prefix_path.sh'
+[0.215s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.215s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.217s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller_msgs' with build type 'ament_cmake'
+[0.217s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller_msgs'
+[0.217s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.217s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.218s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/slam' with build type 'ament_python'
+[0.219s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam', 'ament_prefix_path')
+[0.219s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/hook/ament_prefix_path.ps1'
+[0.219s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/hook/ament_prefix_path.dsv'
+[0.219s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/hook/ament_prefix_path.sh'
+[0.219s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.219s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.224s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces
+[0.225s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs
+[0.371s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/app'
+[0.371s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.371s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.561s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/bringup'
+[0.562s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.562s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.730s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/calibration'
+[0.731s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.731s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.896s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/simulations/clawpi_description'
+[0.896s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.896s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.057s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/controller'
+[1.057s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.057s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.235s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/navigation'
+[1.236s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.236s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.403s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/peripherals'
+[1.403s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.403s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.569s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller'
+[1.569s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.569s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.739s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/sdk'
+[1.740s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.740s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.745s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs
+[1.899s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/slam'
+[1.899s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.899s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.906s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces
+[1.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces -- -j24 -l24
+[1.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/ros_robot_controller_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs
+[1.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs -- -j24 -l24
+[2.273s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.281s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.284s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.306s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.361s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.377s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.429s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.497s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.505s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.550s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[2.629s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.632s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/build --no-deps symlink_data
+[2.656s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.662s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/build --no-deps symlink_data
+[2.686s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.693s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/build --no-deps symlink_data
+[2.700s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.707s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/build --no-deps symlink_data
+[2.752s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.758s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/build --no-deps symlink_data
+[2.859s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.864s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.865s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/build --no-deps symlink_data
+[2.872s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/build --no-deps symlink_data
+[2.908s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.920s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/build --no-deps symlink_data
+[2.947s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[2.952s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/build --no-deps symlink_data
+[3.096s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdk', 'pythonpath_develop')
+[3.097s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/share/sdk/hook/pythonpath_develop.ps1'
+[3.098s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/build --no-deps symlink_data
+[3.100s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/share/sdk/hook/pythonpath_develop.dsv'
+[3.100s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/share/sdk/hook/pythonpath_develop.sh'
+[3.106s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk' for CMake module files
+[3.107s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk' for CMake config files
+[3.108s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib'
+[3.108s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/bin'
+[3.108s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib/pkgconfig/sdk.pc'
+[3.109s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib/python3.10/site-packages'
+[3.109s] Level 1:colcon.colcon_core.shell:create_environment_hook('sdk', 'pythonpath')
+[3.110s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/hook/pythonpath.ps1'
+[3.111s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/hook/pythonpath.dsv'
+[3.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/hook/pythonpath.sh'
+[3.113s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/bin'
+[3.113s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sdk)
+[3.114s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/package.ps1'
+[3.116s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/package.dsv'
+[3.117s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/package.sh'
+[3.119s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/package.bash'
+[3.120s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/sdk/package.zsh'
+[3.121s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/share/colcon-core/packages/sdk)
+[3.123s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[3.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/build --no-deps symlink_data
+[3.161s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam', 'pythonpath_develop')
+[3.162s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/share/slam/hook/pythonpath_develop.ps1'
+[3.163s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/share/slam/hook/pythonpath_develop.dsv'
+[3.163s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/build --no-deps symlink_data
+[3.164s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/share/slam/hook/pythonpath_develop.sh'
+[3.165s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam' for CMake module files
+[3.166s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam' for CMake config files
+[3.167s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib'
+[3.167s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/bin'
+[3.167s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/pkgconfig/slam.pc'
+[3.168s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/python3.10/site-packages'
+[3.168s] Level 1:colcon.colcon_core.shell:create_environment_hook('slam', 'pythonpath')
+[3.169s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/hook/pythonpath.ps1'
+[3.170s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/hook/pythonpath.dsv'
+[3.170s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/hook/pythonpath.sh'
+[3.172s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/bin'
+[3.172s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(slam)
+[3.173s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/package.ps1'
+[3.175s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/package.dsv'
+[3.176s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/package.sh'
+[3.176s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/package.bash'
+[3.177s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/package.zsh'
+[3.178s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/colcon-core/packages/slam)
+[3.188s] Level 1:colcon.colcon_core.shell:create_environment_hook('navigation', 'pythonpath_develop')
+[3.189s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/share/navigation/hook/pythonpath_develop.ps1'
+[3.189s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/build --no-deps symlink_data
+[3.190s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/share/navigation/hook/pythonpath_develop.dsv'
+[3.191s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/navigation/share/navigation/hook/pythonpath_develop.sh'
+[3.192s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation' for CMake module files
+[3.192s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation' for CMake config files
+[3.194s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib'
+[3.194s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/bin'
+[3.194s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib/pkgconfig/navigation.pc'
+[3.195s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/lib/python3.10/site-packages'
+[3.195s] Level 1:colcon.colcon_core.shell:create_environment_hook('navigation', 'pythonpath')
+[3.195s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/hook/pythonpath.ps1'
+[3.196s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/hook/pythonpath.dsv'
+[3.196s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/hook/pythonpath.sh'
+[3.198s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/bin'
+[3.198s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(navigation)
+[3.199s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/package.ps1'
+[3.200s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/package.dsv'
+[3.201s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/package.sh'
+[3.201s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/package.bash'
+[3.202s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/navigation/package.zsh'
+[3.203s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/navigation/share/colcon-core/packages/navigation)
+[3.271s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'pythonpath_develop')
+[3.272s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/share/controller/hook/pythonpath_develop.ps1'
+[3.273s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/build --no-deps symlink_data
+[3.274s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/share/controller/hook/pythonpath_develop.dsv'
+[3.274s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/share/controller/hook/pythonpath_develop.sh'
+[3.275s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller' for CMake module files
+[3.276s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller' for CMake config files
+[3.276s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib'
+[3.276s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/bin'
+[3.276s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/pkgconfig/controller.pc'
+[3.277s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages'
+[3.277s] Level 1:colcon.colcon_core.shell:create_environment_hook('controller', 'pythonpath')
+[3.277s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/hook/pythonpath.ps1'
+[3.278s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/hook/pythonpath.dsv'
+[3.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/hook/pythonpath.sh'
+[3.280s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/bin'
+[3.280s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(controller)
+[3.281s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/package.ps1'
+[3.282s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/package.dsv'
+[3.283s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/package.sh'
+[3.283s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/package.bash'
+[3.284s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/package.zsh'
+[3.284s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/colcon-core/packages/controller)
+[3.319s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller', 'pythonpath_develop')
+[3.320s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/share/ros_robot_controller/hook/pythonpath_develop.ps1'
+[3.320s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/build --no-deps symlink_data
+[3.321s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/share/ros_robot_controller/hook/pythonpath_develop.dsv'
+[3.322s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/share/ros_robot_controller/hook/pythonpath_develop.sh'
+[3.323s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller' for CMake module files
+[3.323s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller' for CMake config files
+[3.324s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib'
+[3.324s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/bin'
+[3.324s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/pkgconfig/ros_robot_controller.pc'
+[3.324s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages'
+[3.324s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller', 'pythonpath')
+[3.325s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/hook/pythonpath.ps1'
+[3.326s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/hook/pythonpath.dsv'
+[3.326s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/hook/pythonpath.sh'
+[3.327s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/bin'
+[3.327s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_robot_controller)
+[3.328s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/package.ps1'
+[3.329s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/package.dsv'
+[3.330s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/package.sh'
+[3.330s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/package.bash'
+[3.331s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/ros_robot_controller/package.zsh'
+[3.331s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/share/colcon-core/packages/ros_robot_controller)
+[3.391s] Level 1:colcon.colcon_core.shell:create_environment_hook('peripherals', 'pythonpath_develop')
+[3.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/share/peripherals/hook/pythonpath_develop.ps1'
+[3.395s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/build --no-deps symlink_data
+[3.396s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/share/peripherals/hook/pythonpath_develop.dsv'
+[3.398s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/share/peripherals/hook/pythonpath_develop.sh'
+[3.399s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals' for CMake module files
+[3.399s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals' for CMake config files
+[3.401s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib'
+[3.401s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/bin'
+[3.401s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/pkgconfig/peripherals.pc'
+[3.402s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages'
+[3.402s] Level 1:colcon.colcon_core.shell:create_environment_hook('peripherals', 'pythonpath')
+[3.402s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/hook/pythonpath.ps1'
+[3.403s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/hook/pythonpath.dsv'
+[3.407s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/hook/pythonpath.sh'
+[3.409s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/bin'
+[3.409s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(peripherals)
+[3.412s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/package.ps1'
+[3.416s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/package.dsv'
+[3.417s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/package.sh'
+[3.419s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/package.bash'
+[3.423s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/peripherals/package.zsh'
+[3.423s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/share/colcon-core/packages/peripherals)
+[3.428s] Level 1:colcon.colcon_core.shell:create_environment_hook('app', 'pythonpath_develop')
+[3.429s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/share/app/hook/pythonpath_develop.ps1'
+[3.437s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/share/app/hook/pythonpath_develop.dsv'
+[3.438s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/build --no-deps symlink_data
+[3.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/share/app/hook/pythonpath_develop.sh'
+[3.440s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app' for CMake module files
+[3.440s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app' for CMake config files
+[3.442s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib'
+[3.442s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/bin'
+[3.442s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/pkgconfig/app.pc'
+[3.442s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages'
+[3.442s] Level 1:colcon.colcon_core.shell:create_environment_hook('app', 'pythonpath')
+[3.443s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/hook/pythonpath.ps1'
+[3.444s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/hook/pythonpath.dsv'
+[3.445s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/hook/pythonpath.sh'
+[3.446s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/bin'
+[3.446s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(app)
+[3.447s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/package.ps1'
+[3.448s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/package.dsv'
+[3.449s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/package.sh'
+[3.449s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/package.bash'
+[3.450s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/package.zsh'
+[3.451s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/colcon-core/packages/app)
+[3.452s] Level 1:colcon.colcon_core.shell:create_environment_hook('bringup', 'pythonpath_develop')
+[3.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/share/bringup/hook/pythonpath_develop.ps1'
+[3.454s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/build --no-deps symlink_data
+[3.454s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/share/bringup/hook/pythonpath_develop.dsv'
+[3.455s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/bringup/share/bringup/hook/pythonpath_develop.sh'
+[3.456s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup' for CMake module files
+[3.456s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup' for CMake config files
+[3.457s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib'
+[3.457s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/bin'
+[3.457s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/pkgconfig/bringup.pc'
+[3.457s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/lib/python3.10/site-packages'
+[3.458s] Level 1:colcon.colcon_core.shell:create_environment_hook('bringup', 'pythonpath')
+[3.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/hook/pythonpath.ps1'
+[3.459s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/hook/pythonpath.dsv'
+[3.459s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/hook/pythonpath.sh'
+[3.461s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/bin'
+[3.461s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(bringup)
+[3.461s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/package.ps1'
+[3.462s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/package.dsv'
+[3.463s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/package.sh'
+[3.463s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/package.bash'
+[3.464s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/bringup/package.zsh'
+[3.465s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/bringup/share/colcon-core/packages/bringup)
+[3.620s] Level 1:colcon.colcon_core.shell:create_environment_hook('calibration', 'pythonpath_develop')
+[3.620s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/share/calibration/hook/pythonpath_develop.ps1'
+[3.620s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/build --no-deps symlink_data
+[3.621s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/share/calibration/hook/pythonpath_develop.dsv'
+[3.622s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/share/calibration/hook/pythonpath_develop.sh'
+[3.622s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration' for CMake module files
+[3.623s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration' for CMake config files
+[3.623s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib'
+[3.623s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/bin'
+[3.623s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/pkgconfig/calibration.pc'
+[3.624s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/python3.10/site-packages'
+[3.624s] Level 1:colcon.colcon_core.shell:create_environment_hook('calibration', 'pythonpath')
+[3.624s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/hook/pythonpath.ps1'
+[3.624s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/hook/pythonpath.dsv'
+[3.625s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/hook/pythonpath.sh'
+[3.626s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/bin'
+[3.626s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(calibration)
+[3.626s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/package.ps1'
+[3.627s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/package.dsv'
+[3.627s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/package.sh'
+[3.628s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/package.bash'
+[3.629s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/calibration/package.zsh'
+[3.629s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/share/colcon-core/packages/calibration)
+[3.734s] Level 1:colcon.colcon_core.shell:create_environment_hook('clawpi_description', 'pythonpath_develop')
+[3.735s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/share/clawpi_description/hook/pythonpath_develop.ps1'
+[3.736s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/build --no-deps symlink_data
+[3.736s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/share/clawpi_description/hook/pythonpath_develop.dsv'
+[3.736s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/share/clawpi_description/hook/pythonpath_develop.sh'
+[3.737s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description' for CMake module files
+[3.737s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description' for CMake config files
+[3.738s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib'
+[3.738s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/bin'
+[3.738s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/pkgconfig/clawpi_description.pc'
+[3.738s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages'
+[3.738s] Level 1:colcon.colcon_core.shell:create_environment_hook('clawpi_description', 'pythonpath')
+[3.738s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/hook/pythonpath.ps1'
+[3.742s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/hook/pythonpath.dsv'
+[3.742s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/hook/pythonpath.sh'
+[3.743s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/bin'
+[3.743s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(clawpi_description)
+[3.744s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/package.ps1'
+[3.744s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/package.dsv'
+[3.744s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/package.sh'
+[3.745s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/package.bash'
+[3.745s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/package.zsh'
+[3.745s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/colcon-core/packages/clawpi_description)
+[4.585s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller_msgs -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs
+[4.586s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs -- -j24 -l24
+[11.022s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs -- -j24 -l24
+[11.030s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs
+[12.041s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_controller_msgs)
+[12.041s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs' for CMake module files
+[12.042s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs
+[12.042s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs' for CMake config files
+[12.043s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_controller_msgs', 'cmake_prefix_path')
+[12.043s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/cmake_prefix_path.ps1'
+[12.045s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/cmake_prefix_path.dsv'
+[12.045s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/cmake_prefix_path.sh'
+[12.046s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/lib'
+[12.046s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_controller_msgs', 'ld_library_path_lib')
+[12.046s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/ld_library_path_lib.ps1'
+[12.046s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/ld_library_path_lib.dsv'
+[12.048s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/ld_library_path_lib.sh'
+[12.048s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/bin'
+[12.048s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/lib/pkgconfig/servo_controller_msgs.pc'
+[12.049s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/lib/python3.10/site-packages'
+[12.049s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/bin'
+[12.051s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.ps1'
+[12.052s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.dsv'
+[12.052s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.sh'
+[12.052s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.bash'
+[12.052s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.zsh'
+[12.053s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/colcon-core/packages/servo_controller_msgs)
+[12.053s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_controller_msgs)
+[12.053s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs' for CMake module files
+[12.054s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs' for CMake config files
+[12.055s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_controller_msgs', 'cmake_prefix_path')
+[12.055s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/cmake_prefix_path.ps1'
+[12.055s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/cmake_prefix_path.dsv'
+[12.055s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/cmake_prefix_path.sh'
+[12.056s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/lib'
+[12.056s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_controller_msgs', 'ld_library_path_lib')
+[12.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/ld_library_path_lib.ps1'
+[12.056s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/ld_library_path_lib.dsv'
+[12.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/hook/ld_library_path_lib.sh'
+[12.057s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/bin'
+[12.057s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/lib/pkgconfig/servo_controller_msgs.pc'
+[12.057s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/lib/python3.10/site-packages'
+[12.057s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/bin'
+[12.057s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.ps1'
+[12.058s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.dsv'
+[12.058s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.sh'
+[12.058s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.bash'
+[12.059s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/servo_controller_msgs/package.zsh'
+[12.059s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller_msgs/share/colcon-core/packages/servo_controller_msgs)
+[12.091s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs -- -j24 -l24
+[12.092s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs
+[13.117s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces -- -j24 -l24
+[13.119s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces
+[14.669s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_robot_controller_msgs)
+[14.669s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs' for CMake module files
+[14.670s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs' for CMake config files
+[14.671s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller_msgs
+[14.672s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'cmake_prefix_path')
+[14.672s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.ps1'
+[14.672s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.dsv'
+[14.673s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.sh'
+[14.673s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib'
+[14.673s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'ld_library_path_lib')
+[14.673s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.ps1'
+[14.673s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.dsv'
+[14.674s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.sh'
+[14.674s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/bin'
+[14.674s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/pkgconfig/ros_robot_controller_msgs.pc'
+[14.674s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/python3.10/site-packages'
+[14.674s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/bin'
+[14.674s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.ps1'
+[14.675s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.dsv'
+[14.675s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.sh'
+[14.675s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.bash'
+[14.676s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.zsh'
+[14.676s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/colcon-core/packages/ros_robot_controller_msgs)
+[14.676s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_robot_controller_msgs)
+[14.676s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs' for CMake module files
+[14.677s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs' for CMake config files
+[14.678s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'cmake_prefix_path')
+[14.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.ps1'
+[14.679s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.dsv'
+[14.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/cmake_prefix_path.sh'
+[14.679s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib'
+[14.679s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_robot_controller_msgs', 'ld_library_path_lib')
+[14.679s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.ps1'
+[14.680s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.dsv'
+[14.680s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/hook/ld_library_path_lib.sh'
+[14.680s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/bin'
+[14.680s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/pkgconfig/ros_robot_controller_msgs.pc'
+[14.680s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib/python3.10/site-packages'
+[14.680s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/bin'
+[14.681s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.ps1'
+[14.681s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.dsv'
+[14.682s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.sh'
+[14.682s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.bash'
+[14.682s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/ros_robot_controller_msgs/package.zsh'
+[14.682s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/share/colcon-core/packages/ros_robot_controller_msgs)
+[14.682s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller' with build type 'ament_python'
+[14.682s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_controller', 'ament_prefix_path')
+[14.683s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/hook/ament_prefix_path.ps1'
+[14.683s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/hook/ament_prefix_path.dsv'
+[14.683s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/hook/ament_prefix_path.sh'
+[14.684s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.684s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.865s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/driver/servo_controller'
+[14.865s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.865s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[15.103s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[15.284s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[15.286s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/build --no-deps symlink_data
+[15.582s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_controller', 'pythonpath_develop')
+[15.582s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/share/servo_controller/hook/pythonpath_develop.ps1'
+[15.583s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller' returned '0': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/build --no-deps symlink_data
+[15.583s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/share/servo_controller/hook/pythonpath_develop.dsv'
+[15.583s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller/share/servo_controller/hook/pythonpath_develop.sh'
+[15.584s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller' for CMake module files
+[15.584s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller' for CMake config files
+[15.584s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib'
+[15.584s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/bin'
+[15.584s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/pkgconfig/servo_controller.pc'
+[15.584s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/lib/python3.10/site-packages'
+[15.585s] Level 1:colcon.colcon_core.shell:create_environment_hook('servo_controller', 'pythonpath')
+[15.585s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/hook/pythonpath.ps1'
+[15.585s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/hook/pythonpath.dsv'
+[15.585s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/hook/pythonpath.sh'
+[15.587s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/bin'
+[15.587s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(servo_controller)
+[15.587s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/package.ps1'
+[15.588s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/package.dsv'
+[15.588s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/package.sh'
+[15.588s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/package.bash'
+[15.588s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/servo_controller/package.zsh'
+[15.589s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/servo_controller/share/colcon-core/packages/servo_controller)
+[16.238s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[16.239s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces' for CMake module files
+[16.239s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces
+[16.239s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces' for CMake config files
+[16.241s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[16.241s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[16.242s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[16.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[16.243s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib'
+[16.243s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[16.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[16.243s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[16.243s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[16.244s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/bin'
+[16.244s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/pkgconfig/interfaces.pc'
+[16.244s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/python3.10/site-packages'
+[16.244s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/bin'
+[16.244s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.ps1'
+[16.245s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.dsv'
+[16.245s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.sh'
+[16.245s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.bash'
+[16.246s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.zsh'
+[16.246s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/colcon-core/packages/interfaces)
+[16.247s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(interfaces)
+[16.247s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces' for CMake module files
+[16.248s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces' for CMake config files
+[16.249s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'cmake_prefix_path')
+[16.249s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.ps1'
+[16.250s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.dsv'
+[16.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/cmake_prefix_path.sh'
+[16.250s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib'
+[16.250s] Level 1:colcon.colcon_core.shell:create_environment_hook('interfaces', 'ld_library_path_lib')
+[16.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.ps1'
+[16.251s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.dsv'
+[16.251s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/hook/ld_library_path_lib.sh'
+[16.251s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/bin'
+[16.251s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/pkgconfig/interfaces.pc'
+[16.251s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/python3.10/site-packages'
+[16.251s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/bin'
+[16.251s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.ps1'
+[16.252s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.dsv'
+[16.252s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.sh'
+[16.252s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.bash'
+[16.252s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.zsh'
+[16.252s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/colcon-core/packages/interfaces)
+[16.253s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/road_network' with build type 'ament_python'
+[16.253s] Level 1:colcon.colcon_core.shell:create_environment_hook('road_network', 'ament_prefix_path')
+[16.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/hook/ament_prefix_path.ps1'
+[16.253s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/hook/ament_prefix_path.dsv'
+[16.254s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/hook/ament_prefix_path.sh'
+[16.254s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.254s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.415s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/road_network'
+[16.416s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[16.416s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[16.633s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: sdist, check, upload, bdist_dumb, bdist, symlink_data, clean, easy_install, compile_catalog, install_scripts, install_lib, build_py, install, install_egg_info, build, alias, dist_info, rotate, setopt, upload_docs, saveopts, bdist_rpm, develop, test, update_catalog, register, build_scripts, init_catalog, install_data, extract_messages, build_clib, bdist_egg, bdist_wheel, egg_info, install_headers, build_ext
+[16.793s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --find-links, --record, --zip-ok, --multi-version, --quiet, --always-unzip, --no-user-cfg, --help, --uninstall, --site-dirs, --prefix, --user, --dry-run, --install-layout, --editable, --version, --always-copy, --build-directory, --script-dir, --egg-path, --verbose, --local-snapshots-ok, --index-url, --no-deps, --upgrade, --force-installation-into-system-dir, --no-find-links, --exclude-scripts, --install-dir, --optimize, --allow-hosts
+[16.798s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/build --no-deps symlink_data
+[17.056s] Level 1:colcon.colcon_core.shell:create_environment_hook('road_network', 'pythonpath_develop')
+[17.056s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/share/road_network/hook/pythonpath_develop.ps1'
+[17.057s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network' returned '0': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/build --no-deps symlink_data
+[17.057s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/share/road_network/hook/pythonpath_develop.dsv'
+[17.057s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/share/road_network/hook/pythonpath_develop.sh'
+[17.058s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network' for CMake module files
+[17.058s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network' for CMake config files
+[17.058s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib'
+[17.058s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/bin'
+[17.058s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/pkgconfig/road_network.pc'
+[17.058s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/python3.10/site-packages'
+[17.058s] Level 1:colcon.colcon_core.shell:create_environment_hook('road_network', 'pythonpath')
+[17.058s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/hook/pythonpath.ps1'
+[17.059s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/hook/pythonpath.dsv'
+[17.059s] INFO:colcon.colcon_core.shell:Creating environment hook '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/hook/pythonpath.sh'
+[17.060s] Level 1:colcon.colcon_core.environment:checking '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/bin'
+[17.060s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(road_network)
+[17.060s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/package.ps1'
+[17.060s] INFO:colcon.colcon_core.shell:Creating package descriptor '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/package.dsv'
+[17.060s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/package.sh'
+[17.061s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/package.bash'
+[17.061s] INFO:colcon.colcon_core.shell:Creating package script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/package.zsh'
+[17.061s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/colcon-core/packages/road_network)
+[17.061s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[17.062s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[17.062s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[17.062s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[17.065s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[17.065s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[17.065s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[17.072s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[17.072s] INFO:colcon.colcon_core.shell:Creating prefix script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/local_setup.ps1'
+[17.073s] INFO:colcon.colcon_core.shell:Creating prefix util module '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/_local_setup_util_ps1.py'
+[17.073s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/setup.ps1'
+[17.074s] INFO:colcon.colcon_core.shell:Creating prefix script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/local_setup.sh'
+[17.074s] INFO:colcon.colcon_core.shell:Creating prefix util module '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/_local_setup_util_sh.py'
+[17.075s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/setup.sh'
+[17.076s] INFO:colcon.colcon_core.shell:Creating prefix script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/local_setup.bash'
+[17.076s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/setup.bash'
+[17.077s] INFO:colcon.colcon_core.shell:Creating prefix script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/local_setup.zsh'
+[17.077s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/setup.zsh'

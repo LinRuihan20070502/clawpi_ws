@@ -1,0 +1,9 @@
+init_pose:
+  ros__parameters:
+    duration: 1.0
+    # Per-servo offsets; init_pose.py sends 1500 + offset to each id.
+    servo:
+      id1: 0
+      id2: 0
+      id3: 0
+      id4: 0

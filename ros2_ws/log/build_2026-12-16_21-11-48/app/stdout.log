@@ -1,0 +1,45 @@
+running develop
+running egg_info
+creating app.egg-info
+writing app.egg-info/PKG-INFO
+writing dependency_links to app.egg-info/dependency_links.txt
+writing entry points to app.egg-info/entry_points.txt
+writing requirements to app.egg-info/requires.txt
+writing top-level names to app.egg-info/top_level.txt
+writing manifest file 'app.egg-info/SOURCES.txt'
+reading manifest file 'app.egg-info/SOURCES.txt'
+writing manifest file 'app.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages/app.egg-link (link to .)
+Installing ar_app script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+Installing hand_gesture script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+Installing hand_trajectory script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+Installing lidar_controller script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+Installing line_following script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+Installing line_infrared_following script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+Installing object_tracking script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+
+Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app
+running symlink_data
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index/resource_index
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index/resource_index/packages
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/resource/app -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index/resource_index/packages
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/ar_app_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/hand_gesture_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/lidar_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/line_following_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/line_infrared_following_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/object_tracking_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/start_app.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/bicycle.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/chair.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/cow.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/fox.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/model.jpg -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/pirate-ship-fat.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/rat.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/wolf.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models

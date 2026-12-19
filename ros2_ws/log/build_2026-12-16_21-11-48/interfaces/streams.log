@@ -1,0 +1,845 @@
+[0.032s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces
+[1.712s] -- The C compiler identification is GNU 11.4.0
+[1.712s] -- The CXX compiler identification is GNU 11.4.0
+[1.712s] -- Detecting C compiler ABI info
+[1.712s] -- Detecting C compiler ABI info - done
+[1.712s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.712s] -- Detecting C compile features
+[1.712s] -- Detecting C compile features - done
+[1.712s] -- Detecting CXX compiler ABI info
+[1.712s] -- Detecting CXX compiler ABI info - done
+[1.712s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.712s] -- Detecting CXX compile features
+[1.712s] -- Detecting CXX compile features - done
+[1.712s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.712s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.712s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.712s] -- Found std_msgs: 4.9.2 (/opt/ros/humble/share/std_msgs/cmake)
+[1.712s] -- Found rosidl_generator_c: 3.1.10 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.712s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.712s] -- Found rosidl_generator_cpp: 3.1.10 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.712s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.712s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.712s] -- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+[1.712s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.712s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.712s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.712s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.712s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.712s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.712s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.712s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.712s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.712s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.712s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.712s] -- Found PythonExtra: .so  
+[1.712s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.712s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.713s] -- Added test 'lint_cmake' to check CMake code style
+[1.713s] -- Added test 'xmllint' to check XML markup files
+[1.713s] -- Configuring done
+[1.713s] -- Generating done
+[1.713s] -- Build files have been written to: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces
+[1.715s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/src/interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces
+[1.716s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces -- -j24 -l24
+[1.759s] [  1%] Generating C code for ROS interfaces
+[1.767s] [  2%] Generating Rust code for ROS interfaces
+[1.770s] [  2%] Generating C++ code for ROS interfaces
+[1.780s] [  2%] Built target ament_cmake_python_symlink_interfaces
+[2.136s] running egg_info
+[2.137s] creating interfaces.egg-info
+[2.140s] writing interfaces.egg-info/PKG-INFO
+[2.140s] writing dependency_links to interfaces.egg-info/dependency_links.txt
+[2.140s] writing top-level names to interfaces.egg-info/top_level.txt
+[2.140s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[2.144s] reading manifest file 'interfaces.egg-info/SOURCES.txt'
+[2.144s] writing manifest file 'interfaces.egg-info/SOURCES.txt'
+[2.176s] [  2%] Built target ament_cmake_python_build_interfaces_egg
+[2.746s] [  2%] Built target interfaces__rs
+[3.874s] [  2%] Built target interfaces__cpp
+[3.882s] [  2%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/object_info__functions.c.o
+[3.883s] [  2%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_detect__functions.c.o
+[3.883s] [  2%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/colors_info__functions.c.o
+[3.883s] [  3%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/color_info__functions.c.o
+[3.886s] [  5%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/objects_info__functions.c.o
+[3.886s] [  6%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/point2_d__functions.c.o
+[3.887s] [  4%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pose2_d__functions.c.o
+[3.888s] [  7%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/line_roi__functions.c.o
+[3.888s] [  7%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/pixel_position__functions.c.o
+[3.891s] [  7%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/points__functions.c.o
+[3.891s] [  7%] Generating C++ type support for eProsima Fast-RTPS
+[3.892s] [  7%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/get_pose__functions.c.o
+[3.895s] [  7%] Generating C++ introspection for ROS interfaces
+[3.895s] [  7%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/msg/detail/roi__functions.c.o
+[3.897s] [  9%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_line_roi__functions.c.o
+[3.897s] [  9%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_rgba__functions.c.o
+[3.898s] [  9%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64_list__functions.c.o
+[3.898s] [ 10%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_circle_roi__functions.c.o
+[3.898s] [ 10%] Generating C++ type support dispatch for ROS interfaces
+[3.899s] [ 10%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_color_detect_param__functions.c.o
+[3.899s] [ 11%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_float64__functions.c.o
+[3.905s] [ 11%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_int64__functions.c.o
+[3.930s] [ 11%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_point__functions.c.o
+[3.943s] [ 12%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose2_d__functions.c.o
+[3.959s] [ 12%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_pose__functions.c.o
+[3.970s] [ 13%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string_list__functions.c.o
+[3.975s] [ 13%] Building C object CMakeFiles/interfaces__rosidl_generator_c.dir/rosidl_generator_c/interfaces/srv/detail/set_string__functions.c.o
+[4.088s] [ 13%] Linking C shared library libinterfaces__rosidl_generator_c.so
+[4.166s] [ 13%] Built target interfaces__rosidl_generator_c
+[4.184s] [ 14%] Generating C type support for eProsima Fast-RTPS
+[4.191s] [ 15%] Generating C type support dispatch for ROS interfaces
+[4.192s] [ 16%] Generating C introspection for ROS interfaces
+[5.875s] [ 17%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/color_detect__type_support.cpp.o
+[5.883s] [ 18%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/object_info__type_support.cpp.o
+[5.890s] [ 18%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/objects_info__type_support.cpp.o
+[5.894s] [ 19%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/colors_info__type_support.cpp.o
+[5.897s] [ 19%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/color_info__type_support.cpp.o
+[5.904s] [ 19%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/line_roi__type_support.cpp.o
+[5.921s] [ 20%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/pose2_d__type_support.cpp.o
+[5.929s] [ 21%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/roi__type_support.cpp.o
+[5.930s] [ 20%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/pixel_position__type_support.cpp.o
+[5.949s] [ 21%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/get_pose__type_support.cpp.o
+[5.956s] [ 21%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/color_info__type_support.cpp.o
+[5.968s] [ 22%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/points__type_support.cpp.o
+[5.970s] [ 23%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/color_detect__type_support.cpp.o
+[5.979s] [ 23%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/msg/point2_d__type_support.cpp.o
+[5.985s] [ 23%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_color_rgba__type_support.cpp.o
+[6.011s] [ 24%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_float64_list__type_support.cpp.o
+[6.011s] [ 24%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_float64__type_support.cpp.o
+[6.016s] [ 24%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_circle_roi__type_support.cpp.o
+[6.023s] [ 25%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/colors_info__type_support.cpp.o
+[6.027s] [ 26%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_color_detect_param__type_support.cpp.o
+[6.128s] [ 26%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/color_detect__type_support.cpp.o
+[6.278s] [ 26%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/color_info__type_support.cpp.o
+[6.381s] [ 27%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/colors_info__type_support.cpp.o
+[6.500s] [ 27%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/line_roi__type_support.cpp.o
+[6.588s] [ 28%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/object_info__type_support.cpp.o
+[6.593s] [ 29%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_int64__type_support.cpp.o
+[6.605s] [ 29%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/line_roi__type_support.cpp.o
+[6.671s] [ 29%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/objects_info__type_support.cpp.o
+[6.720s] [ 30%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/pixel_position__type_support.cpp.o
+[6.731s] [ 30%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_line_roi__type_support.cpp.o
+[6.796s] [ 30%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/point2_d__type_support.cpp.o
+[6.864s] [ 31%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_point__type_support.cpp.o
+[6.865s] [ 32%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/points__type_support.cpp.o
+[6.892s] [ 32%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/pose2_d__type_support.cpp.o
+[6.920s] [ 33%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/object_info__type_support.cpp.o
+[6.957s] [ 33%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/objects_info__type_support.cpp.o
+[6.961s] [ 33%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_pose2_d__type_support.cpp.o
+[7.027s] [ 34%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_pose__type_support.cpp.o
+[7.034s] [ 34%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/get_pose__type_support.cpp.o
+[7.041s] [ 35%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/msg/roi__type_support.cpp.o
+[7.130s] [ 36%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_circle_roi__type_support.cpp.o
+[7.186s] [ 36%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_string_list__type_support.cpp.o
+[7.196s] [ 37%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/interfaces/srv/set_string__type_support.cpp.o
+[7.239s] [ 37%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_color_detect_param__type_support.cpp.o
+[7.322s] [ 38%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/pixel_position__type_support.cpp.o
+[7.341s] [ 38%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_color_rgba__type_support.cpp.o
+[7.351s] [ 39%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_float64_list__type_support.cpp.o
+[7.367s] [ 39%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/point2_d__type_support.cpp.o
+[7.416s] [ 39%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_float64__type_support.cpp.o
+[7.455s] [ 39%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_line_roi__type_support.cpp.o
+[7.461s] [ 40%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_int64__type_support.cpp.o
+[7.496s] [ 41%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_point__type_support.cpp.o
+[7.517s] [ 41%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_pose2_d__type_support.cpp.o
+[7.535s] [ 42%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_pose__type_support.cpp.o
+[7.589s] [ 42%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_string_list__type_support.cpp.o
+[7.610s] [ 43%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/interfaces/srv/set_string__type_support.cpp.o
+[7.632s] [ 44%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/points__type_support.cpp.o
+[7.686s] [ 44%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/pose2_d__type_support.cpp.o
+[7.709s] [ 45%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/msg/detail/roi__type_support.cpp.o
+[7.738s] [ 45%] Linking CXX shared library libinterfaces__rosidl_typesupport_c.so
+[7.738s] [ 45%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/get_pose__type_support.cpp.o
+[7.754s] [ 45%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_circle_roi__type_support.cpp.o
+[7.754s] [ 46%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/color_detect__type_support.cpp.o
+[7.769s] [ 46%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/color_info__type_support.cpp.o
+[7.777s] [ 47%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_color_detect_param__type_support.cpp.o
+[7.817s] [ 48%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/colors_info__type_support.cpp.o
+[7.833s] [ 48%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/color_detect__type_support.c.o
+[7.868s] [ 48%] Built target interfaces__rosidl_typesupport_c
+[7.897s] [ 48%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/color_info__type_support.c.o
+[7.905s] [ 48%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/line_roi__type_support.cpp.o
+[7.907s] [ 49%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/colors_info__type_support.c.o
+[7.943s] [ 50%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/object_info__type_support.cpp.o
+[8.023s] [ 50%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/line_roi__type_support.c.o
+[8.043s] [ 50%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/objects_info__type_support.cpp.o
+[8.075s] [ 50%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_color_rgba__type_support.cpp.o
+[8.123s] [ 51%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/object_info__type_support.c.o
+[8.152s] [ 51%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/objects_info__type_support.c.o
+[8.172s] [ 52%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_float64_list__type_support.cpp.o
+[8.189s] [ 53%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/pixel_position__type_support.cpp.o
+[8.272s] [ 53%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/point2_d__type_support.cpp.o
+[8.303s] [ 54%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/pixel_position__type_support.c.o
+[8.352s] [ 54%] Linking CXX shared library libinterfaces__rosidl_typesupport_cpp.so
+[8.417s] [ 54%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/point2_d__type_support.c.o
+[8.423s] [ 55%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/points__type_support.cpp.o
+[8.430s] [ 55%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_float64__type_support.cpp.o
+[8.484s] [ 55%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/pose2_d__type_support.cpp.o
+[8.499s] [ 56%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/points__type_support.c.o
+[8.499s] [ 56%] Built target interfaces__rosidl_typesupport_cpp
+[8.521s] [ 56%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/pose2_d__type_support.c.o
+[8.522s] [ 57%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/dds_fastrtps/roi__type_support.cpp.o
+[8.591s] [ 58%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/msg/detail/roi__type_support.c.o
+[8.591s] [ 58%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/get_pose__type_support.cpp.o
+[8.607s] [ 58%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_circle_roi__type_support.cpp.o
+[8.660s] [ 59%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_int64__type_support.cpp.o
+[8.679s] [ 59%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/get_pose__type_support.c.o
+[8.753s] [ 60%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_color_detect_param__type_support.cpp.o
+[8.772s] [ 61%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_circle_roi__type_support.c.o
+[8.826s] [ 61%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_color_detect_param__type_support.c.o
+[8.839s] [ 61%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_color_rgba__type_support.cpp.o
+[8.899s] [ 61%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_line_roi__type_support.cpp.o
+[8.908s] [ 62%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_float64_list__type_support.cpp.o
+[8.911s] [ 62%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_color_rgba__type_support.c.o
+[8.939s] [ 62%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_float64__type_support.cpp.o
+[8.943s] [ 63%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_int64__type_support.cpp.o
+[8.958s] [ 63%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_line_roi__type_support.cpp.o
+[9.007s] [ 64%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_float64_list__type_support.c.o
+[9.054s] [ 65%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_point__type_support.cpp.o
+[9.089s] [ 65%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_pose2_d__type_support.cpp.o
+[9.155s] [ 65%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_float64__type_support.c.o
+[9.227s] [ 66%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_int64__type_support.c.o
+[9.228s] [ 67%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_pose__type_support.cpp.o
+[9.243s] [ 67%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_string_list__type_support.cpp.o
+[9.300s] [ 68%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/interfaces/srv/detail/dds_fastrtps/set_string__type_support.cpp.o
+[9.305s] [ 69%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_point__type_support.cpp.o
+[9.319s] [ 69%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_line_roi__type_support.c.o
+[9.325s] [ 69%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_pose2_d__type_support.cpp.o
+[9.340s] [ 69%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_string_list__type_support.cpp.o
+[9.343s] [ 71%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_pose__type_support.cpp.o
+[9.343s] [ 71%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_point__type_support.c.o
+[9.354s] [ 71%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_pose2_d__type_support.c.o
+[9.359s] [ 72%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/interfaces/srv/detail/set_string__type_support.cpp.o
+[9.394s] [ 73%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_string_list__type_support.c.o
+[9.395s] [ 73%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_pose__type_support.c.o
+[9.395s] [ 74%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/interfaces/srv/detail/set_string__type_support.c.o
+[9.463s] [ 74%] Linking C shared library libinterfaces__rosidl_typesupport_introspection_c.so
+[9.528s] [ 74%] Built target interfaces__rosidl_typesupport_introspection_c
+[9.662s] [ 74%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/line_roi__type_support_c.cpp.o
+[9.664s] [ 74%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/color_info__type_support_c.cpp.o
+[9.667s] [ 75%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/object_info__type_support_c.cpp.o
+[9.668s] [ 75%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/color_detect__type_support_c.cpp.o
+[9.668s] [ 76%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/colors_info__type_support_c.cpp.o
+[9.672s] [ 77%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/pixel_position__type_support_c.cpp.o
+[9.672s] [ 78%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/points__type_support_c.cpp.o
+[9.674s] [ 78%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/objects_info__type_support_c.cpp.o
+[9.674s] [ 78%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/pose2_d__type_support_c.cpp.o
+[9.680s] [ 78%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/point2_d__type_support_c.cpp.o
+[9.685s] [ 78%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/get_pose__type_support_c.cpp.o
+[9.694s] [ 79%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/msg/detail/roi__type_support_c.cpp.o
+[9.707s] [ 80%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_circle_roi__type_support_c.cpp.o
+[9.740s] [ 80%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_color_detect_param__type_support_c.cpp.o
+[9.744s] [ 80%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_color_rgba__type_support_c.cpp.o
+[9.776s] [ 81%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_float64_list__type_support_c.cpp.o
+[9.823s] [ 81%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_float64__type_support_c.cpp.o
+[9.867s] [ 82%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_int64__type_support_c.cpp.o
+[9.903s] [ 82%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_line_roi__type_support_c.cpp.o
+[9.939s] [ 83%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_point__type_support_c.cpp.o
+[9.968s] [ 83%] Linking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_cpp.so
+[10.007s] [ 83%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_pose2_d__type_support_c.cpp.o
+[10.041s] [ 84%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_pose__type_support_c.cpp.o
+[10.140s] [ 84%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_string_list__type_support_c.cpp.o
+[10.189s] [ 85%] Building CXX object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/interfaces/srv/detail/set_string__type_support_c.cpp.o
+[10.196s] [ 85%] Linking CXX shared library libinterfaces__rosidl_typesupport_introspection_cpp.so
+[10.209s] [ 85%] Built target interfaces__rosidl_typesupport_fastrtps_cpp
+[10.321s] [ 85%] Built target interfaces__rosidl_typesupport_introspection_cpp
+[10.574s] [ 85%] Linking CXX shared library libinterfaces__rosidl_typesupport_fastrtps_c.so
+[10.642s] [ 85%] Built target interfaces__rosidl_typesupport_fastrtps_c
+[10.658s] [ 85%] Built target interfaces
+[10.675s] [ 85%] Generating Python code for ROS interfaces
+[12.440s] [ 85%] Built target interfaces__py
+[12.459s] [ 86%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_colors_info_s.c.o
+[12.459s] [ 86%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_line_roi_s.c.o
+[12.459s] [ 87%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_object_info_s.c.o
+[12.459s] [ 88%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_pose2_d_s.c.o
+[12.459s] [ 88%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_objects_info_s.c.o
+[12.459s] [ 88%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_color_detect_s.c.o
+[12.459s] [ 88%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_color_info_s.c.o
+[12.459s] [ 89%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_pixel_position_s.c.o
+[12.459s] [ 89%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_point2_d_s.c.o
+[12.460s] [ 91%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_points_s.c.o
+[12.460s] [ 91%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_get_pose_s.c.o
+[12.462s] [ 91%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/msg/_roi_s.c.o
+[12.466s] [ 92%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_float64_list_s.c.o
+[12.466s] [ 92%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_line_roi_s.c.o
+[12.470s] [ 93%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_float64_s.c.o
+[12.470s] [ 94%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_point_s.c.o
+[12.470s] [ 94%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_string_list_s.c.o
+[12.470s] [ 94%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_pose2_d_s.c.o
+[12.471s] [ 95%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_string_s.c.o
+[12.472s] [ 93%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_color_rgba_s.c.o
+[12.472s] [ 93%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_circle_roi_s.c.o
+[12.473s] [ 97%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_int64_s.c.o
+[12.473s] [ 96%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_color_detect_param_s.c.o
+[12.473s] [ 97%] Building C object CMakeFiles/interfaces__rosidl_generator_py.dir/rosidl_generator_py/interfaces/srv/_set_pose_s.c.o
+[12.679s] [ 97%] Linking C shared library rosidl_generator_py/interfaces/libinterfaces__rosidl_generator_py.so
+[12.715s] [ 97%] Built target interfaces__rosidl_generator_py
+[12.729s] [ 99%] Building C object CMakeFiles/interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o
+[12.729s] [ 99%] Building C object CMakeFiles/interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c.o
+[12.730s] [100%] Building C object CMakeFiles/interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[12.868s] [100%] Linking C shared library rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[12.877s] [100%] Linking C shared library rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[12.884s] [100%] Linking C shared library rosidl_generator_py/interfaces/interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[12.906s] [100%] Built target interfaces__rosidl_typesupport_fastrtps_c__pyext
+[12.914s] [100%] Built target interfaces__rosidl_typesupport_introspection_c__pyext
+[12.917s] [100%] Built target interfaces__rosidl_typesupport_c__pyext
+[12.926s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces -- -j24 -l24
+[12.927s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces
+[12.934s] -- Install configuration: ""
+[12.935s] -- Execute custom install script
+[12.937s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/ament_index/resource_index/rosidl_interfaces/interfaces
+[12.944s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/color_detect.h
+[12.949s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/color_info.h
+[12.954s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/colors_info.h
+[12.959s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__functions.h
+[12.965s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__struct.h
+[12.970s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__type_support.h
+[12.976s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__functions.h
+[12.982s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__struct.h
+[12.988s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__type_support.h
+[12.993s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__functions.h
+[12.998s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__struct.h
+[13.008s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__type_support.h
+[13.014s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__functions.h
+[13.020s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__struct.h
+[13.025s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__type_support.h
+[13.029s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__functions.h
+[13.034s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__struct.h
+[13.039s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__type_support.h
+[13.044s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__functions.h
+[13.050s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__struct.h
+[13.054s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__type_support.h
+[13.059s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__functions.h
+[13.064s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__struct.h
+[13.070s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__type_support.h
+[13.075s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__functions.h
+[13.081s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__struct.h
+[13.086s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__type_support.h
+[13.091s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__functions.h
+[13.095s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__struct.h
+[13.101s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__type_support.h
+[13.106s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__functions.h
+[13.112s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__struct.h
+[13.117s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__type_support.h
+[13.123s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__functions.h
+[13.129s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__struct.h
+[13.135s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__type_support.h
+[13.141s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/line_roi.h
+[13.146s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/object_info.h
+[13.151s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/objects_info.h
+[13.156s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/pixel_position.h
+[13.163s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/point2_d.h
+[13.169s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/points.h
+[13.175s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/pose2_d.h
+[13.180s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/roi.h
+[13.185s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_c__visibility_control.h
+[13.191s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__functions.h
+[13.196s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__struct.h
+[13.202s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__type_support.h
+[13.208s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__functions.h
+[13.213s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__struct.h
+[13.218s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__type_support.h
+[13.223s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__functions.h
+[13.228s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__struct.h
+[13.234s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__type_support.h
+[13.239s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__functions.h
+[13.245s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__struct.h
+[13.252s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__type_support.h
+[13.257s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__functions.h
+[13.263s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__struct.h
+[13.269s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__type_support.h
+[13.277s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__functions.h
+[13.280s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__struct.h
+[13.289s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__type_support.h
+[13.292s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__functions.h
+[13.297s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__struct.h
+[13.305s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__type_support.h
+[13.309s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__functions.h
+[13.314s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__struct.h
+[13.319s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__type_support.h
+[13.327s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__functions.h
+[13.330s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__struct.h
+[13.335s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__type_support.h
+[13.343s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__functions.h
+[13.346s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__struct.h
+[13.351s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__type_support.h
+[13.356s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__functions.h
+[13.362s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__struct.h
+[13.369s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__type_support.h
+[13.374s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__functions.h
+[13.379s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__struct.h
+[13.384s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__type_support.h
+[13.390s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__functions.h
+[13.395s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__struct.h
+[13.401s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__type_support.h
+[13.406s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/get_pose.h
+[13.412s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_circle_roi.h
+[13.417s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_color_detect_param.h
+[13.423s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_color_rgba.h
+[13.427s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_float64.h
+[13.433s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_float64_list.h
+[13.439s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_int64.h
+[13.445s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_line_roi.h
+[13.452s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_point.h
+[13.457s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_pose.h
+[13.462s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_pose2_d.h
+[13.469s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_string.h
+[13.476s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_string_list.h
+[13.481s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/library_path.sh
+[13.487s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/library_path.dsv
+[13.493s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_fastrtps_c.h
+[13.501s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_fastrtps_c.h
+[13.506s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_fastrtps_c.h
+[13.512s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_fastrtps_c.h
+[13.517s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_fastrtps_c.h
+[13.525s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_fastrtps_c.h
+[13.530s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_fastrtps_c.h
+[13.535s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_fastrtps_c.h
+[13.542s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_fastrtps_c.h
+[13.546s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_fastrtps_c.h
+[13.552s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_fastrtps_c.h
+[13.557s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[13.565s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_fastrtps_c.h
+[13.570s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_fastrtps_c.h
+[13.576s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_fastrtps_c.h
+[13.582s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_fastrtps_c.h
+[13.588s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_fastrtps_c.h
+[13.594s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_fastrtps_c.h
+[13.600s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_fastrtps_c.h
+[13.606s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_fastrtps_c.h
+[13.612s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_fastrtps_c.h
+[13.619s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_fastrtps_c.h
+[13.625s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_fastrtps_c.h
+[13.631s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_fastrtps_c.h
+[13.638s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_fastrtps_c.h
+[13.644s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/color_detect.hpp
+[13.649s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/color_info.hpp
+[13.656s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/colors_info.hpp
+[13.662s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__builder.hpp
+[13.669s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__struct.hpp
+[13.674s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__traits.hpp
+[13.681s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__type_support.hpp
+[13.687s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__builder.hpp
+[13.694s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__struct.hpp
+[13.701s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__traits.hpp
+[13.707s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__type_support.hpp
+[13.714s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__builder.hpp
+[13.720s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__struct.hpp
+[13.725s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__traits.hpp
+[13.732s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__type_support.hpp
+[13.741s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__builder.hpp
+[13.747s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__struct.hpp
+[13.753s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__traits.hpp
+[13.761s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__type_support.hpp
+[13.767s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__builder.hpp
+[13.773s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__struct.hpp
+[13.779s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__traits.hpp
+[13.785s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__type_support.hpp
+[13.791s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__builder.hpp
+[13.797s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__struct.hpp
+[13.804s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__traits.hpp
+[13.811s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__type_support.hpp
+[13.817s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__builder.hpp
+[13.823s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__struct.hpp
+[13.829s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__traits.hpp
+[13.836s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__type_support.hpp
+[13.842s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__builder.hpp
+[13.847s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__struct.hpp
+[13.853s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__traits.hpp
+[13.859s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__type_support.hpp
+[13.865s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__builder.hpp
+[13.873s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__struct.hpp
+[13.879s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__traits.hpp
+[13.885s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__type_support.hpp
+[13.892s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__builder.hpp
+[13.899s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__struct.hpp
+[13.905s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__traits.hpp
+[13.911s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__type_support.hpp
+[13.916s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__builder.hpp
+[13.923s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__struct.hpp
+[13.929s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__traits.hpp
+[13.934s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__type_support.hpp
+[13.939s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/line_roi.hpp
+[13.945s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/object_info.hpp
+[13.952s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/objects_info.hpp
+[13.957s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/pixel_position.hpp
+[13.963s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/point2_d.hpp
+[13.969s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/points.hpp
+[13.975s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/pose2_d.hpp
+[13.983s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/roi.hpp
+[13.987s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[13.993s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__builder.hpp
+[13.998s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__struct.hpp
+[14.004s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__traits.hpp
+[14.012s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__type_support.hpp
+[14.019s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__builder.hpp
+[14.030s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__struct.hpp
+[14.033s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__traits.hpp
+[14.038s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__type_support.hpp
+[14.045s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__builder.hpp
+[14.052s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__struct.hpp
+[14.058s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__traits.hpp
+[14.064s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__type_support.hpp
+[14.071s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__builder.hpp
+[14.079s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__struct.hpp
+[14.085s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__traits.hpp
+[14.092s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__type_support.hpp
+[14.098s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__builder.hpp
+[14.105s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__struct.hpp
+[14.111s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__traits.hpp
+[14.117s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__type_support.hpp
+[14.123s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__builder.hpp
+[14.129s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__struct.hpp
+[14.135s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__traits.hpp
+[14.142s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__type_support.hpp
+[14.148s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__builder.hpp
+[14.155s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__struct.hpp
+[14.162s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__traits.hpp
+[14.166s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__type_support.hpp
+[14.172s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__builder.hpp
+[14.179s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__struct.hpp
+[14.185s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__traits.hpp
+[14.191s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__type_support.hpp
+[14.198s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__builder.hpp
+[14.205s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__struct.hpp
+[14.211s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__traits.hpp
+[14.217s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__type_support.hpp
+[14.223s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__builder.hpp
+[14.233s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__struct.hpp
+[14.238s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__traits.hpp
+[14.249s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__type_support.hpp
+[14.254s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__builder.hpp
+[14.263s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__struct.hpp
+[14.267s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__traits.hpp
+[14.274s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__type_support.hpp
+[14.279s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__builder.hpp
+[14.285s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__struct.hpp
+[14.292s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__traits.hpp
+[14.298s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__type_support.hpp
+[14.303s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__builder.hpp
+[14.308s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__struct.hpp
+[14.314s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__traits.hpp
+[14.320s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__type_support.hpp
+[14.326s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/get_pose.hpp
+[14.331s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_circle_roi.hpp
+[14.339s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_color_detect_param.hpp
+[14.345s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_color_rgba.hpp
+[14.351s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_float64.hpp
+[14.357s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_float64_list.hpp
+[14.363s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_int64.hpp
+[14.369s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_line_roi.hpp
+[14.375s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_point.hpp
+[14.383s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_pose.hpp
+[14.388s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_pose2_d.hpp
+[14.394s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_string.hpp
+[14.400s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/set_string_list.hpp
+[14.408s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_fastrtps_cpp.hpp
+[14.413s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_fastrtps_cpp.hpp
+[14.419s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_fastrtps_cpp.hpp
+[14.425s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_fastrtps_cpp.hpp
+[14.431s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_fastrtps_cpp.hpp
+[14.438s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_fastrtps_cpp.hpp
+[14.443s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_fastrtps_cpp.hpp
+[14.449s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[14.457s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_fastrtps_cpp.hpp
+[14.461s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[14.468s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_fastrtps_cpp.hpp
+[14.475s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[14.495s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[14.495s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_fastrtps_cpp.hpp
+[14.495s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_fastrtps_cpp.hpp
+[14.676s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_fastrtps_cpp.hpp
+[14.676s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_fastrtps_cpp.hpp
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_introspection_c.h
+[14.677s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_introspection_c.h
+[14.683s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_introspection_c.h
+[14.690s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_introspection_c.h
+[14.696s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_introspection_c.h
+[14.702s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_introspection_c.h
+[14.708s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_introspection_c.h
+[14.715s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_introspection_c.h
+[14.722s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_introspection_c.h
+[14.729s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_introspection_c.h
+[14.736s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_introspection_c.h
+[14.743s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_detect__rosidl_typesupport_introspection_cpp.hpp
+[14.749s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/color_info__rosidl_typesupport_introspection_cpp.hpp
+[14.756s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/colors_info__rosidl_typesupport_introspection_cpp.hpp
+[14.763s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/line_roi__rosidl_typesupport_introspection_cpp.hpp
+[14.770s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/object_info__rosidl_typesupport_introspection_cpp.hpp
+[14.776s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/objects_info__rosidl_typesupport_introspection_cpp.hpp
+[14.784s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pixel_position__rosidl_typesupport_introspection_cpp.hpp
+[14.791s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/point2_d__rosidl_typesupport_introspection_cpp.hpp
+[14.804s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/points__rosidl_typesupport_introspection_cpp.hpp
+[14.811s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/pose2_d__rosidl_typesupport_introspection_cpp.hpp
+[14.818s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/msg/detail/roi__rosidl_typesupport_introspection_cpp.hpp
+[14.826s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/get_pose__rosidl_typesupport_introspection_cpp.hpp
+[14.833s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_circle_roi__rosidl_typesupport_introspection_cpp.hpp
+[14.840s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_detect_param__rosidl_typesupport_introspection_cpp.hpp
+[14.849s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_color_rgba__rosidl_typesupport_introspection_cpp.hpp
+[14.856s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64__rosidl_typesupport_introspection_cpp.hpp
+[14.862s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_float64_list__rosidl_typesupport_introspection_cpp.hpp
+[14.871s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_int64__rosidl_typesupport_introspection_cpp.hpp
+[14.878s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_line_roi__rosidl_typesupport_introspection_cpp.hpp
+[14.885s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_point__rosidl_typesupport_introspection_cpp.hpp
+[14.892s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose2_d__rosidl_typesupport_introspection_cpp.hpp
+[14.900s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_pose__rosidl_typesupport_introspection_cpp.hpp
+[14.909s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string__rosidl_typesupport_introspection_cpp.hpp
+[14.915s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/include/interfaces/interfaces/srv/detail/set_string_list__rosidl_typesupport_introspection_cpp.hpp
+[14.921s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/pythonpath.sh
+[14.928s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/pythonpath.dsv
+[14.935s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/PKG-INFO
+[14.941s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/SOURCES.txt
+[14.947s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/dependency_links.txt
+[14.954s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces-0.0.0-py3.10.egg-info/top_level.txt
+[14.961s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/__init__.py
+[14.967s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_c.c
+[14.974s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[14.980s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[14.985s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[14.991s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[14.997s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[15.004s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/libinterfaces__rosidl_generator_py.so
+[15.010s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/__init__.py
+[15.016s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_color_detect.py
+[15.023s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_color_detect_s.c
+[15.029s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_color_info.py
+[15.035s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_color_info_s.c
+[15.041s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_colors_info.py
+[15.047s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_colors_info_s.c
+[15.054s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_line_roi.py
+[15.060s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_line_roi_s.c
+[15.067s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_object_info.py
+[15.077s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_object_info_s.c
+[15.085s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_objects_info.py
+[15.092s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_objects_info_s.c
+[15.097s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_pixel_position.py
+[15.103s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_pixel_position_s.c
+[15.109s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_point2_d.py
+[15.115s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_point2_d_s.c
+[15.121s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_points.py
+[15.128s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_points_s.c
+[15.135s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_pose2_d.py
+[15.141s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_pose2_d_s.c
+[15.147s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_roi.py
+[15.153s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_roi_s.c
+[15.159s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/__init__.py
+[15.166s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_get_pose.py
+[15.172s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_get_pose_s.c
+[15.179s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_circle_roi.py
+[15.186s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_circle_roi_s.c
+[15.192s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_color_detect_param.py
+[15.201s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_color_detect_param_s.c
+[15.209s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_color_rgba.py
+[15.215s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_color_rgba_s.c
+[15.222s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_float64.py
+[15.229s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_float64_list.py
+[15.238s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_float64_list_s.c
+[15.245s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_float64_s.c
+[15.253s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_int64.py
+[15.259s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_int64_s.c
+[15.265s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_line_roi.py
+[15.270s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_line_roi_s.c
+[15.279s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_point.py
+[15.285s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_point_s.c
+[15.291s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_pose.py
+[15.301s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_pose2_d.py
+[15.309s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_pose2_d_s.c
+[15.315s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_pose_s.c
+[15.322s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_string.py
+[15.330s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_string_list.py
+[15.337s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_string_list_s.c
+[15.344s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_string_s.c
+[15.350s] -- Up-to-date symlink: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[15.350s] -- Up-to-date symlink: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[15.350s] -- Up-to-date symlink: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[15.350s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/rust/Cargo.toml
+[15.357s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/rust/build.rs
+[15.368s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/rust/src/lib.rs
+[15.375s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/rust/src/msg.rs
+[15.382s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/rust/src/msg/rmw.rs
+[15.388s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/rust/src/srv.rs
+[15.399s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/rust/src/srv/rmw.rs
+[15.402s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ColorDetect.idl
+[15.408s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ColorInfo.idl
+[15.414s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ColorsInfo.idl
+[15.421s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/LineROI.idl
+[15.427s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ObjectInfo.idl
+[15.433s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ObjectsInfo.idl
+[15.439s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/PixelPosition.idl
+[15.445s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/Point2D.idl
+[15.453s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/Points.idl
+[15.458s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/Pose2D.idl
+[15.466s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ROI.idl
+[15.472s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/GetPose.idl
+[15.478s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetCircleROI.idl
+[15.484s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorDetectParam.idl
+[15.490s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorRGBA.idl
+[15.495s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64List.idl
+[15.501s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64.idl
+[15.506s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetInt64.idl
+[15.512s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetLineROI.idl
+[15.517s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPoint.idl
+[15.523s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose2D.idl
+[15.528s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose.idl
+[15.534s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetStringList.idl
+[15.541s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetString.idl
+[15.546s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ColorDetect.msg
+[15.553s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ColorInfo.msg
+[15.558s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ColorsInfo.msg
+[15.564s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/LineROI.msg
+[15.570s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ObjectInfo.msg
+[15.575s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ObjectsInfo.msg
+[15.581s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/PixelPosition.msg
+[15.587s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/Point2D.msg
+[15.594s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/Points.msg
+[15.599s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/Pose2D.msg
+[15.605s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/msg/ROI.msg
+[15.611s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/GetPose.srv
+[15.617s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/GetPose_Request.msg
+[15.623s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/GetPose_Response.msg
+[15.629s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetCircleROI.srv
+[15.635s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetCircleROI_Request.msg
+[15.641s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetCircleROI_Response.msg
+[15.647s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorDetectParam.srv
+[15.653s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorDetectParam_Request.msg
+[15.659s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorDetectParam_Response.msg
+[15.665s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorRGBA.srv
+[15.671s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorRGBA_Request.msg
+[15.678s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetColorRGBA_Response.msg
+[15.683s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64List.srv
+[15.689s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64List_Request.msg
+[15.695s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64List_Response.msg
+[15.702s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64.srv
+[15.708s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64_Request.msg
+[15.715s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetFloat64_Response.msg
+[15.721s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetInt64.srv
+[15.727s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetInt64_Request.msg
+[15.734s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetInt64_Response.msg
+[15.740s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetLineROI.srv
+[15.747s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetLineROI_Request.msg
+[15.753s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetLineROI_Response.msg
+[15.759s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPoint.srv
+[15.765s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPoint_Request.msg
+[15.770s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPoint_Response.msg
+[15.776s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose2D.srv
+[15.781s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose2D_Request.msg
+[15.788s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose2D_Response.msg
+[15.794s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose.srv
+[15.799s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose_Request.msg
+[15.805s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetPose_Response.msg
+[15.810s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetStringList.srv
+[15.815s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetStringList_Request.msg
+[15.822s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetStringList_Response.msg
+[15.828s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetString.srv
+[15.833s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetString_Request.msg
+[15.838s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/srv/SetString_Response.msg
+[15.844s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/mapping_rules.yaml
+[15.851s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/ament_index/resource_index/package_run_dependencies/interfaces
+[15.856s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/ament_index/resource_index/parent_prefix_path/interfaces
+[15.864s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.sh
+[15.870s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/ament_prefix_path.dsv
+[15.876s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/path.sh
+[15.882s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/environment/path.dsv
+[15.888s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/local_setup.bash
+[15.895s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/local_setup.sh
+[15.902s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/local_setup.zsh
+[15.907s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/local_setup.dsv
+[15.915s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.dsv
+[15.922s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/ament_index/resource_index/packages/interfaces
+[15.927s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake-extras.cmake
+[15.934s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[15.939s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[15.944s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[15.951s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[15.957s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[15.964s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[15.970s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[15.975s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfacesConfig.cmake
+[15.981s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfacesConfig-version.cmake
+[15.987s] -- Symlinking: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/package.xml
+[15.993s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_generator_c.so
+[15.993s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_generator_c.so" to ""
+[15.993s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so
+[15.995s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[15.995s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so
+[15.995s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[15.995s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so
+[15.995s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_c.so" to ""
+[15.995s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so
+[15.995s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_c.so" to ""
+[15.995s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so
+[15.995s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[15.995s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so
+[15.995s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_typesupport_cpp.so" to ""
+[16.040s] Listing '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces'...
+[16.040s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/__init__.py'...
+[16.040s] Listing '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg'...
+[16.040s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/__init__.py'...
+[16.040s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_color_detect.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_color_info.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_colors_info.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_line_roi.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_object_info.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_objects_info.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_pixel_position.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_point2_d.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_points.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_pose2_d.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/msg/_roi.py'...
+[16.041s] Listing '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/__init__.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_get_pose.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_circle_roi.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_color_detect_param.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_color_rgba.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_float64.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_float64_list.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_int64.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_line_roi.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_point.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_pose.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_pose2_d.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_string.py'...
+[16.041s] Compiling '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages/interfaces/srv/_set_string_list.py'...
+[16.044s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_generator_py.so
+[16.044s] -- Set runtime path of "/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib/libinterfaces__rosidl_generator_py.so" to ""
+[16.044s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport.cmake
+[16.044s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cExport-noconfig.cmake
+[16.044s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[16.044s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[16.044s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_cppExport.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[16.045s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport.cmake
+[16.046s] -- Installing: /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/share/interfaces/cmake/export_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[16.048s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces

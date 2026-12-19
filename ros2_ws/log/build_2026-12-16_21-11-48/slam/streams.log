@@ -1,0 +1,45 @@
+[2.474s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/build --no-deps symlink_data
+[2.739s] running develop
+[2.905s] running egg_info
+[2.906s] creating slam.egg-info
+[2.906s] writing slam.egg-info/PKG-INFO
+[2.912s] writing dependency_links to slam.egg-info/dependency_links.txt
+[2.912s] writing entry points to slam.egg-info/entry_points.txt
+[2.912s] writing requirements to slam.egg-info/requires.txt
+[2.912s] writing top-level names to slam.egg-info/top_level.txt
+[2.913s] writing manifest file 'slam.egg-info/SOURCES.txt'
+[2.913s] reading manifest file 'slam.egg-info/SOURCES.txt'
+[2.913s] writing manifest file 'slam.egg-info/SOURCES.txt'
+[2.913s] running build_ext
+[2.913s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/python3.10/site-packages/slam.egg-link (link to .)
+[2.913s] Installing map_save script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/slam
+[2.914s] 
+[2.914s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam
+[2.914s] running symlink_data
+[2.914s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/ament_index
+[2.914s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/ament_index/resource_index
+[2.915s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/ament_index/resource_index/packages
+[2.915s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/resource/slam -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/ament_index/resource_index/packages
+[2.915s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam
+[2.916s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch
+[2.916s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/rtabmap_slam.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch
+[2.916s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/rtabmap_slam0.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch
+[2.916s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/rviz_rtabmap.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/rviz_slam.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/slam.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch
+[2.917s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch/include
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/include/robot.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch/include
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/include/rtabmap.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch/include
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/launch/include/slam_base.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/launch/include
+[2.917s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/config
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/config/slam.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/config
+[2.917s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/rviz
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/rviz/rtabmap.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/rviz
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/rviz/slam.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/rviz
+[2.917s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/rviz/slam_desktop.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/rviz
+[2.918s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/maps
+[2.918s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/maps/map_01.pgm -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/maps
+[2.918s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/maps/map_01.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/maps
+[2.918s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/maps/map_02.pgm -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/maps
+[2.918s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/maps/map_02.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/share/slam/maps
+[2.944s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/slam/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/slam/build --no-deps symlink_data

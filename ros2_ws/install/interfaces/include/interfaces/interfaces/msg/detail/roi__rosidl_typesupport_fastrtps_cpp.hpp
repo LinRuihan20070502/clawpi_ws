@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/interfaces/rosidl_typesupport_fastrtps_cpp/interfaces/msg/detail/roi__rosidl_typesupport_fastrtps_cpp.hpp

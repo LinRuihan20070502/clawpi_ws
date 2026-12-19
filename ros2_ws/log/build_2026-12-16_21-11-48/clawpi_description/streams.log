@@ -1,0 +1,42 @@
+[2.928s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/build --no-deps symlink_data
+[3.340s] running develop
+[3.499s] running egg_info
+[3.500s] creating clawpi_description.egg-info
+[3.501s] writing clawpi_description.egg-info/PKG-INFO
+[3.501s] writing dependency_links to clawpi_description.egg-info/dependency_links.txt
+[3.501s] writing entry points to clawpi_description.egg-info/entry_points.txt
+[3.502s] writing requirements to clawpi_description.egg-info/requires.txt
+[3.502s] writing top-level names to clawpi_description.egg-info/top_level.txt
+[3.502s] writing manifest file 'clawpi_description.egg-info/SOURCES.txt'
+[3.502s] reading manifest file 'clawpi_description.egg-info/SOURCES.txt'
+[3.502s] writing manifest file 'clawpi_description.egg-info/SOURCES.txt'
+[3.503s] running build_ext
+[3.504s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages/clawpi-description.egg-link (link to .)
+[3.504s] 
+[3.505s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description
+[3.505s] running symlink_data
+[3.505s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/ament_index
+[3.505s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/ament_index/resource_index
+[3.505s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/ament_index/resource_index/packages
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/resource/clawpi_description -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/ament_index/resource_index/packages
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description
+[3.505s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/launch
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/launch/display.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/launch
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/launch/robot_description.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/launch
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/launch/rviz.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/launch
+[3.505s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/urdf
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/urdf/clawpi.xacro -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/urdf
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/urdf/imu.urdf.xacro -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/urdf
+[3.505s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/urdf/inertial_matrix.xacro -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/urdf
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/urdf/lidar.urdf.xacro -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/urdf
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/urdf/materials.xacro -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/urdf
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/urdf/mecanum.xacro -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/urdf
+[3.506s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/rviz
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/rviz/view.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/rviz
+[3.506s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/docs
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/docs/link_frames.csv -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/docs
+[3.506s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/meshes
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/meshes/base_link.STL -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/meshes
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/meshes/claw_link.STL -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/meshes
+[3.506s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/meshes/lidar_link.STL -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/share/clawpi_description/meshes
+[3.533s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/build --no-deps symlink_data

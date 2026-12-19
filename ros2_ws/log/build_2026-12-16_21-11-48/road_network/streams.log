@@ -1,0 +1,43 @@
+[0.544s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/build --no-deps symlink_data
+[0.683s] running develop
+[0.782s] running egg_info
+[0.782s] creating road_network.egg-info
+[0.782s] writing road_network.egg-info/PKG-INFO
+[0.783s] writing dependency_links to road_network.egg-info/dependency_links.txt
+[0.783s] writing entry points to road_network.egg-info/entry_points.txt
+[0.783s] writing requirements to road_network.egg-info/requires.txt
+[0.783s] writing top-level names to road_network.egg-info/top_level.txt
+[0.783s] writing manifest file 'road_network.egg-info/SOURCES.txt'
+[0.784s] reading manifest file 'road_network.egg-info/SOURCES.txt'
+[0.785s] writing manifest file 'road_network.egg-info/SOURCES.txt'
+[0.785s] running build_ext
+[0.785s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/python3.10/site-packages/road-network.egg-link (link to .)
+[0.786s] Installing nav2_execution_node script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+[0.786s] Installing road_network_builder script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+[0.786s] Installing road_network_navigator script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+[0.786s] Installing road_network_ui script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+[0.786s] 
+[0.786s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network
+[0.786s] running symlink_data
+[0.786s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/ament_index
+[0.786s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/ament_index/resource_index
+[0.786s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/ament_index/resource_index/packages
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/resource/road_network -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/ament_index/resource_index/packages
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network
+[0.787s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/launch
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/launch/road_network.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/launch
+[0.787s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/launch/include
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/launch/include/bringup.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/launch/include
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/launch/include/localization.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/launch/include
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/launch/include/navigation.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/launch/include
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/launch/include/navigation_base.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/launch/include
+[0.787s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/nav2_controller_rpp.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/nav2_params.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/navigation_road_network.rviz -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/road_network.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/road_network_community.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/road_network_factory.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/road_network_logistics.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.787s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/config/self_driving_network.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/share/road_network/config
+[0.804s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network' returned '0': AMENT_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces LD_LIBRARY_PATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/python3.10/site-packages:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network/build --no-deps symlink_data

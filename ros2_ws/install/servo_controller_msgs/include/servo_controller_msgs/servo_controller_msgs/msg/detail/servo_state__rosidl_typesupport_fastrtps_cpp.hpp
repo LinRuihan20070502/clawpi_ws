@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/servo_controller_msgs/rosidl_typesupport_fastrtps_cpp/servo_controller_msgs/msg/detail/servo_state__rosidl_typesupport_fastrtps_cpp.hpp

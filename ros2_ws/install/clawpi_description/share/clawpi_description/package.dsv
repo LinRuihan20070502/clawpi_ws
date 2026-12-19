@@ -1,0 +1,9 @@
+source;share/clawpi_description/hook/pythonpath.ps1
+source;share/clawpi_description/hook/pythonpath.dsv
+source;share/clawpi_description/hook/pythonpath.sh
+source;share/clawpi_description/hook/ament_prefix_path.ps1
+source;share/clawpi_description/hook/ament_prefix_path.dsv
+source;share/clawpi_description/hook/ament_prefix_path.sh
+source;../../build/clawpi_description/share/clawpi_description/hook/pythonpath_develop.ps1
+source;../../build/clawpi_description/share/clawpi_description/hook/pythonpath_develop.dsv
+source;../../build/clawpi_description/share/clawpi_description/hook/pythonpath_develop.sh

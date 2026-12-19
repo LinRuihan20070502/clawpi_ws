@@ -1,0 +1,47 @@
+[2.466s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/build --no-deps symlink_data
+[3.013s] running develop
+[3.178s] running egg_info
+[3.178s] creating app.egg-info
+[3.178s] writing app.egg-info/PKG-INFO
+[3.178s] writing dependency_links to app.egg-info/dependency_links.txt
+[3.178s] writing entry points to app.egg-info/entry_points.txt
+[3.184s] writing requirements to app.egg-info/requires.txt
+[3.185s] writing top-level names to app.egg-info/top_level.txt
+[3.185s] writing manifest file 'app.egg-info/SOURCES.txt'
+[3.185s] reading manifest file 'app.egg-info/SOURCES.txt'
+[3.185s] writing manifest file 'app.egg-info/SOURCES.txt'
+[3.185s] running build_ext
+[3.185s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages/app.egg-link (link to .)
+[3.185s] Installing ar_app script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[3.185s] Installing hand_gesture script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[3.185s] Installing hand_trajectory script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[3.185s] Installing lidar_controller script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[3.185s] Installing line_following script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[3.186s] Installing line_infrared_following script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[3.186s] Installing object_tracking script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/app
+[3.186s] 
+[3.186s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app
+[3.186s] running symlink_data
+[3.186s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index
+[3.186s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index/resource_index
+[3.186s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index/resource_index/packages
+[3.186s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/resource/app -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/ament_index/resource_index/packages
+[3.186s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app
+[3.186s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.186s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/ar_app_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.187s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/hand_gesture_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.187s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/lidar_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.187s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/line_following_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.187s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/line_infrared_following_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.187s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/object_tracking_node.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.194s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/launch/start_app.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/launch
+[3.194s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.194s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/bicycle.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.195s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/chair.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.195s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/cow.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.198s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/fox.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.199s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/model.jpg -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.199s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/pirate-ship-fat.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.199s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/rat.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.199s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/models/wolf.obj -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/share/app/models
+[3.242s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/app/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/app/build --no-deps symlink_data

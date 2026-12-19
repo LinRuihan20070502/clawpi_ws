@@ -1,0 +1,18 @@
+[2.417s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/build --no-deps symlink_data
+[2.771s] running develop
+[2.971s] running egg_info
+[2.971s] writing calibration.egg-info/PKG-INFO
+[2.971s] writing dependency_links to calibration.egg-info/dependency_links.txt
+[2.971s] writing entry points to calibration.egg-info/entry_points.txt
+[2.971s] writing requirements to calibration.egg-info/requires.txt
+[2.971s] writing top-level names to calibration.egg-info/top_level.txt
+[2.973s] reading manifest file 'calibration.egg-info/SOURCES.txt'
+[2.973s] writing manifest file 'calibration.egg-info/SOURCES.txt'
+[2.974s] running build_ext
+[2.974s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/python3.10/site-packages/calibration.egg-link (link to .)
+[2.975s] Installing calibrate_angular script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/calibration
+[2.975s] Installing calibrate_linear script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/calibration
+[2.975s] 
+[2.975s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration
+[2.975s] running symlink_data
+[2.997s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration/build --no-deps symlink_data

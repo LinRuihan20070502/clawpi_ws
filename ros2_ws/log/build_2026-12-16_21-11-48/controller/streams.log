@@ -1,0 +1,34 @@
+[2.552s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/build --no-deps symlink_data
+[2.836s] running develop
+[3.032s] running egg_info
+[3.032s] creating controller.egg-info
+[3.032s] writing controller.egg-info/PKG-INFO
+[3.033s] writing dependency_links to controller.egg-info/dependency_links.txt
+[3.033s] writing entry points to controller.egg-info/entry_points.txt
+[3.033s] writing requirements to controller.egg-info/requires.txt
+[3.033s] writing top-level names to controller.egg-info/top_level.txt
+[3.033s] writing manifest file 'controller.egg-info/SOURCES.txt'
+[3.035s] reading manifest file 'controller.egg-info/SOURCES.txt'
+[3.036s] writing manifest file 'controller.egg-info/SOURCES.txt'
+[3.037s] running build_ext
+[3.037s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages/controller.egg-link (link to .)
+[3.038s] Installing init_pose script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/controller
+[3.039s] Installing odom_publisher script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/controller
+[3.039s] 
+[3.039s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller
+[3.039s] running symlink_data
+[3.039s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/ament_index
+[3.039s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/ament_index/resource_index
+[3.039s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/ament_index/resource_index/packages
+[3.039s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/resource/controller -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/ament_index/resource_index/packages
+[3.039s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/package.xml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller
+[3.039s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/launch
+[3.040s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/launch/controller.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/launch
+[3.040s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/launch/init_pose.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/launch
+[3.040s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/launch/odom_publisher.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/launch
+[3.041s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/launch/rf2o_laser_odometry.launch.py -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/launch
+[3.041s] creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/config
+[3.041s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/config/calibrate_params.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/config
+[3.041s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/config/ekf.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/config
+[3.041s] symbolically linking /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/config/init_pose.yaml -> /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/share/controller/config
+[3.068s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/build --no-deps symlink_data

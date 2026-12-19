@@ -1,0 +1,20 @@
+[2.452s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/build --no-deps symlink_data
+[2.722s] running develop
+[2.895s] running egg_info
+[2.896s] writing peripherals.egg-info/PKG-INFO
+[2.896s] writing dependency_links to peripherals.egg-info/dependency_links.txt
+[2.896s] writing entry points to peripherals.egg-info/entry_points.txt
+[2.896s] writing requirements to peripherals.egg-info/requires.txt
+[2.896s] writing top-level names to peripherals.egg-info/top_level.txt
+[2.896s] reading manifest file 'peripherals.egg-info/SOURCES.txt'
+[2.896s] writing manifest file 'peripherals.egg-info/SOURCES.txt'
+[2.908s] running build_ext
+[2.908s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages/peripherals.egg-link (link to .)
+[2.908s] Installing image_to_lcd script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[2.909s] Installing joystick_control script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[2.909s] Installing teleop_key_control script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[2.909s] Installing tf_broadcaster_imu script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/peripherals
+[2.909s] 
+[2.909s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals
+[2.909s] running symlink_data
+[2.926s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/peripherals/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/peripherals/build --no-deps symlink_data

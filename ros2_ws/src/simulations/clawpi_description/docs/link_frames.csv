@@ -1,0 +1,4 @@
+link,parent,joint,xyz_m,rpy,notes
+base_link,,,"0 0 0","0 0 0","origin at chassis bottom-center; +X front; +Y left; +Z up"
+lidar_link,base_link,lidar_joint,"0.0214121 0.0090984 0.141105","0 0 0","fixed joint from STEP product origin"
+claw_link,base_link,claw_joint,"0.13154 -0.0358431 -0.051397","0 0 0","claw exported as one fixed rigid body"

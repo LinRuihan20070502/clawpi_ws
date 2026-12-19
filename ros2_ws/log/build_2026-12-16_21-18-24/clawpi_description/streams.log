@@ -1,0 +1,16 @@
+[2.408s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/build --no-deps symlink_data
+[2.660s] running develop
+[2.816s] running egg_info
+[2.816s] writing clawpi_description.egg-info/PKG-INFO
+[2.817s] writing dependency_links to clawpi_description.egg-info/dependency_links.txt
+[2.817s] writing entry points to clawpi_description.egg-info/entry_points.txt
+[2.817s] writing requirements to clawpi_description.egg-info/requires.txt
+[2.817s] writing top-level names to clawpi_description.egg-info/top_level.txt
+[2.818s] reading manifest file 'clawpi_description.egg-info/SOURCES.txt'
+[2.819s] writing manifest file 'clawpi_description.egg-info/SOURCES.txt'
+[2.820s] running build_ext
+[2.820s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages/clawpi-description.egg-link (link to .)
+[2.821s] 
+[2.821s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description
+[2.821s] running symlink_data
+[2.851s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description/build --no-deps symlink_data

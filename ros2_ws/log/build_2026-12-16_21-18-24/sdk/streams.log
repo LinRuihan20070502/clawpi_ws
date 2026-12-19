@@ -1,0 +1,16 @@
+[2.502s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/build --no-deps symlink_data
+[2.879s] running develop
+[3.025s] running egg_info
+[3.025s] writing sdk.egg-info/PKG-INFO
+[3.025s] writing dependency_links to sdk.egg-info/dependency_links.txt
+[3.025s] writing entry points to sdk.egg-info/entry_points.txt
+[3.025s] writing requirements to sdk.egg-info/requires.txt
+[3.025s] writing top-level names to sdk.egg-info/top_level.txt
+[3.028s] reading manifest file 'sdk.egg-info/SOURCES.txt'
+[3.029s] writing manifest file 'sdk.egg-info/SOURCES.txt'
+[3.029s] running build_ext
+[3.029s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib/python3.10/site-packages/sdk.egg-link (link to .)
+[3.029s] 
+[3.029s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk
+[3.029s] running symlink_data
+[3.050s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/sdk/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/sdk/build --no-deps symlink_data
