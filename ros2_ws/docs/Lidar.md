@@ -27,6 +27,7 @@
 > 工作区 `/home/ubuntu/ros2_ws`）。本工作区的适配在 **Ubuntu 22.04 + ROS 2 Humble** 下编译通过。
 > 若改用 **Ubuntu 24.04 Server**：官方未验证、不支持，需自行装 **ROS 2 Jazzy** 并全仓重编，
 > 但本文的 `/scan_raw` + `lidar_frame` 契约与 X3 Pro 参数**完全不变**。
+> 当前树莓派就是裸 **Ubuntu 24.04 Server** 方案，环境安装见 [Pi环境安装.md](Pi环境安装.md)。
 
 ---
 
@@ -318,6 +319,8 @@ base_link → lidar_link → lidar_frame  ── URDF 提供，robot_state_publi
 
 ## 8. 未验证 / 待实车确认
 
+> 下面每一项对应的上机命令见 [真机验证命令.md](./真机验证命令.md)；树莓派就绪后直接按那份清单跑即可。
+
 | # | 事项 | 说明 |
 | --- | --- | --- |
 | 1 | 驱动能否正常打开雷达 | 本机无雷达硬件，只验证了“分派 + 缺包守卫 + 参数注入”链路 |
@@ -337,3 +340,4 @@ base_link → lidar_link → lidar_frame  ── URDF 提供，robot_state_publi
 - YDLidar ROS 2 驱动：https://github.com/YDLIDAR/ydlidar_ros2_driver
 - YDLidar-SDK（型号参数表 `doc/Dataset.md`）：本地 `ClawPi_dev_ws/YDLidar-SDK`
 - 本工作区切割/改动总览：[ClawPi_裁剪工作区说明.md](./ClawPi_裁剪工作区说明.md)
+- 上机验证步骤：[真机验证命令.md](./真机验证命令.md)

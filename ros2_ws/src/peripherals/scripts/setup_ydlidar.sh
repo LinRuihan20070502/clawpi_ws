@@ -23,12 +23,18 @@ DRIVER_REPO="https://github.com/YDLIDAR/ydlidar_ros2_driver.git"
 echo "工作空间：$WS_DIR"
 
 # --- 0. 检查 ROS 环境 -------------------------------------------------------
-if [ -z "$ROS_DISTRO" ]; then
-    if [ -f /opt/ros/humble/setup.bash ]; then
-        # shellcheck disable=SC1091
-        source /opt/ros/humble/setup.bash
-    else
-        echo "!! 找不到 /opt/ros/humble/setup.bash，请先 source ROS 2 环境" >&2
+if [ -z "${ROS_DISTRO:-}" ]; then
+    # 不写死发行版：Humble / Jazzy ... 都从 /opt/ros/* 里挑一个
+    for setup in /opt/ros/*/setup.bash; do
+        if [ -f "$setup" ]; then
+            # shellcheck disable=SC1090
+            source "$setup"
+            break
+        fi
+    done
+    if [ -z "${ROS_DISTRO:-}" ]; then
+        echo "!! 没找到 ROS 2（/opt/ros/*/setup.bash 都不存在）。" >&2
+        echo "   若你用的是官方镜像，ROS 装在 Docker 容器里：先 docker exec 进容器再跑本脚本。" >&2
         exit 1
     fi
 fi
