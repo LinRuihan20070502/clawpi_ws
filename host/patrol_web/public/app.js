@@ -742,7 +742,7 @@ async function setInitialPose() {
   await busyRun(async () => {
     await api('POST', '/localization/initial', { x, y, yaw: (yawDeg * Math.PI) / 180 });
     toast('初始位姿已下发，等待定位就绪', 'ok');
-    pushLog('info', `下发初始位姿 x=${x.toFixed(2)} y=${y.toFixed(2)} yaw=${yawDeg}°`);
+    pushLog({ level: 'info', message: `下发初始位姿 x=${x.toFixed(2)} y=${y.toFixed(2)} yaw=${yawDeg}°`, at: new Date().toISOString() });
     await fetchState();
   });
 }
@@ -1832,6 +1832,7 @@ function bindUi() {
   $('#btnAutoCheck').addEventListener('click', () => autoCheck());
   $('#btnAutoStart').addEventListener('click', () => autoStart());
   $('#btnAutoStop').addEventListener('click', () => autoStop());
+  $('#btnRetryPhoto').addEventListener('click', () => retryPhoto());
 
   // 报告
   $('#btnGenerateReport').addEventListener('click', () => generateReport());
