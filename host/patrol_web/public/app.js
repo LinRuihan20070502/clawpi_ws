@@ -94,11 +94,16 @@ const MISSION_TEXT = {
 // Toast / Modal
 // ---------------------------------------------------------------------------
 
+const TOAST_MAX = 3;
+
 function toast(message, kind = 'info', timeoutMs = 4200) {
+  const box = $('#toasts');
   const node = el('div', { class: `toast ${kind}` },
     el('span', { class: 't-msg', text: message }),
     el('button', { class: 't-close', text: '✕', onclick: () => node.remove() }));
-  $('#toasts').append(node);
+  box.append(node);
+  // 巡检过程中提示会连续到达，堆积起来会盖住右侧控制面板，只保留最近几条。
+  while (box.children.length > TOAST_MAX) box.firstElementChild.remove();
   if (timeoutMs > 0) setTimeout(() => node.remove(), timeoutMs);
   return node;
 }
