@@ -1,0 +1,14 @@
+running develop
+running egg_info
+writing clawpi_description.egg-info/PKG-INFO
+writing dependency_links to clawpi_description.egg-info/dependency_links.txt
+writing entry points to clawpi_description.egg-info/entry_points.txt
+writing requirements to clawpi_description.egg-info/requires.txt
+writing top-level names to clawpi_description.egg-info/top_level.txt
+reading manifest file 'clawpi_description.egg-info/SOURCES.txt'
+writing manifest file 'clawpi_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/clawpi_description/lib/python3.10/site-packages/clawpi-description.egg-link (link to .)
+
+Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/clawpi_description
+running symlink_data

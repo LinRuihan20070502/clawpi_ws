@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/large_models_msgs/rosidl_generator_py/large_models_msgs/_large_models_msgs_s.ep.rosidl_typesupport_introspection_c.c

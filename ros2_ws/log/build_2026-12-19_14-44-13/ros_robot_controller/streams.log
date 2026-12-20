@@ -1,0 +1,17 @@
+[2.643s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/build --no-deps symlink_data
+[2.935s] running develop
+[3.118s] running egg_info
+[3.118s] writing ros_robot_controller.egg-info/PKG-INFO
+[3.118s] writing dependency_links to ros_robot_controller.egg-info/dependency_links.txt
+[3.119s] writing entry points to ros_robot_controller.egg-info/entry_points.txt
+[3.119s] writing requirements to ros_robot_controller.egg-info/requires.txt
+[3.119s] writing top-level names to ros_robot_controller.egg-info/top_level.txt
+[3.120s] reading manifest file 'ros_robot_controller.egg-info/SOURCES.txt'
+[3.121s] writing manifest file 'ros_robot_controller.egg-info/SOURCES.txt'
+[3.123s] running build_ext
+[3.124s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages/ros-robot-controller.egg-link (link to .)
+[3.124s] Installing ros_robot_controller script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/ros_robot_controller
+[3.124s] 
+[3.124s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller
+[3.124s] running symlink_data
+[3.157s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/ros_robot_controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/ros_robot_controller/build --no-deps symlink_data

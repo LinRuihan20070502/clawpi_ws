@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/large_models_msgs/rosidl_typesupport_introspection_c/large_models_msgs/srv/detail/set_model__rosidl_typesupport_introspection_c.h

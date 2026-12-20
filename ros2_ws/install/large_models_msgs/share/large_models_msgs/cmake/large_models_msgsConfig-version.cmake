@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/large_models_msgs/ament_cmake_core/large_models_msgsConfig-version.cmake

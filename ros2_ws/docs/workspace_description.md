@@ -1,12 +1,13 @@
 # 工作区说明（workspace_description）
 
-> 适用硬件：ClawPi 无夹爪 / 无机械臂 / 无语音模块 / 无屏幕 + 第三方 **YDLidar X3 Pro**（USB 转串口，Type-C 转接）+ 摄像头云台。
+> 适用硬件：ClawPi 无夹爪 / 无机械臂 / 无语音模块，带 1.9 英寸 LCD + 第三方 **YDLidar X3 Pro**（USB 转串口，Type-C 转接）+ 摄像头云台。
 >
 > 当前验证状态：
 >
-> - **x86 主机**（Ubuntu 22.04 + ROS 2 Humble）：14 个 ClawPi 包编译通过；
+> - **x86 主机**（Ubuntu 22.04 + ROS 2 Humble）：16 个 ClawPi 包编译通过；
 > - **树莓派 5**（Ubuntu 24.04 + ROS 2 Jazzy）：已安装 `ros-jazzy-ros-base` 并通过环境冒烟测试，**工作区尚未部署/移植，Jazzy 下的全仓编译和真机底盘/建图尚未验收**；
-> - 第三方雷达的源码适配与安装脚本已完成，真机出数/方向/建图待验证。
+> - 第三方雷达的源码适配与安装脚本已完成，真机出数/方向/建图待验证；
+> - LCD 显示链路（`lcd_display_pkg` + `large_models_msgs`）已恢复并接入 bringup；官方 LCD Display Service 不在本仓库源码中，真机还需另行准备 8765 服务。
 >
 > 相关文档：
 > [树莓派环境](raspberry_pi_env.md) ·
@@ -33,6 +34,8 @@
 │   │   │   ├── sdk/                  # 角度工具、QMI8658 IMU、主控板 SDK
 │   │   │   └── servo_controller/     # 精简版 PWM 云台控制器
 │   │   ├── interfaces/               # 自定义 msg / srv
+│   │   ├── large_models_msgs/        # LCD gameplay 依赖（只恢复消息包）
+│   │   ├── lcd_display_pkg/          # LCD 图片/表情/功能菜单客户端与服务端
 │   │   ├── navigation/               # Nav2 导航
 │   │   ├── peripherals/              # 雷达 / 相机 / IMU / 手柄 / 键盘遥控
 │   │   ├── road_network/             # 路网导航（部分可选功能依赖已删的 example）
@@ -49,7 +52,7 @@
 
 ### 1.1 包清单
 
-`ros2_ws/src` 当前有 **15 个包**：
+`ros2_ws/src` 当前有 **17 个包**：
 
 | 包 | 作用 | 备注 |
 | --- | --- | --- |
@@ -62,6 +65,8 @@
 | `sdk` | 公共工具、QMI8658 IMU、主控板 SDK | 注意与本地的 `YDLidar-SDK` 不是同一个东西 |
 | `servo_controller` | 精简版 PWM 云台控制器 | 仅保留云台舵机通路 |
 | `interfaces` | 自定义 msg / srv | 替代被删包里的同名消息 |
+| `large_models_msgs` | LCD 游戏菜单服务所需消息（`SetApiKey` 等） | 只恢复消息包；`large_models` / `large_models_examples` 仍删除 |
+| `lcd_display_pkg` | LCD 图片、表情、功能菜单与 `gameplay_command_server` | 已从备份恢复并接入 bringup |
 | `navigation` | Nav2 导航 | 需要已有地图 |
 | `peripherals` | 雷达 / 深度相机 / USB 相机 / IMU / 手柄 / 遥控 | X3 Pro 适配在这里 |
 | `road_network` | 路网导航（可选） | `yolo_node` 需恢复 `example` 包 |
@@ -69,7 +74,7 @@
 | `slam` | `slam_toolbox`、地图保存 | 消费 `/scan_raw` |
 | `ydlidar_ros2_driver` | YDLidar ROS 2 驱动（第三方） | 源码已放入 `src/`，需要先安装 YDLidar-SDK |
 
-验证状态：主机最近一次 `colcon build --symlink-install` 编译通过的是上表中的 **14 个 ClawPi 包**；`ydlidar_ros2_driver` 当时尚未编译进主机 `install/`（主机 `install/` 里还没有它的目录）。在树莓派上部署后需要连同它一起编译。
+验证状态：主机最近一次 `colcon build --symlink-install --packages-skip ydlidar_ros2_driver` 编译通过的是上表中的 **16 个 ClawPi 包**（含恢复的 `lcd_display_pkg`、`large_models_msgs`）；`ydlidar_ros2_driver` 当时尚未编译进主机 `install/`（主机 `install/` 里还没有它的目录）。在树莓派上部署后需要连同它一起编译。
 
 更详细的一键重建命令见 [host_docker_and_build.md](host_docker_and_build.md)。
 
@@ -84,12 +89,13 @@
 | `example` | 机械臂 / 夹爪示例集（`arm_control`、`hand_track`、`hand_trajectory`、`self_driving`、`smart_logistics`、`yolo_node` 等） | 绝大多数是机械臂 / 夹爪业务；`yolo_node` 仅供路网导航的可选分支 |
 | `large_models` | LLM / Agent 节点 | 没有语音模块，也不使用云端大模型 |
 | `large_models_examples` | LLM 示例 | 同上 |
-| `lcd_display_pkg` | OLED / LCD 表情显示 | 没有屏幕 |
 | `xf_mic_asr_offline` | 讯飞离线语音唤醒 / 识别 | 没有语音模块 |
 | `xf_mic_asr_offline_msgs` | 语音模块消息包 | 同上；删除后无包依赖 |
 | `driver/servo_controller_msgs` | `ServosPosition` / `ServoState` / `ServoStateList` / `ServoPosition` | 原供机械臂 / 夹爪的 `/servo_controller` 话题；删除后无依赖 |
 
 另外删除了 `ros2_ws/src/app/launch/llm_app.launch.py`。
+
+> 2026-12-19 更新：为恢复 LCD 功能，`lcd_display_pkg` 已从裁剪前备份恢复到 `ros2_ws/src/`；其依赖 `large_models_msgs` 也作为**仅消息包**恢复。完整的 `large_models` / `large_models_examples` 仍删除。
 
 > **`servo_controller_msgs` 与云台无关（易混淆）**：摄像头云台相关节点（`app/app/lidar_controller.py`、`startup_check`、`init_pose`、`peripherals/joystick_control.py`）都是直接向 `/ros_robot_controller/pwm_servo/set_state` 发 `ros_robot_controller_msgs/SetPWMServoState`。因此删掉 `servo_controller_msgs` 不影响云台。
 
@@ -97,11 +103,11 @@
 
 ### 2.2 `bringup`（最小启动）
 
-`ros2_ws/src/bringup/launch/bringup.launch.py` 只拉起：
+`ros2_ws/src/bringup/launch/bringup.launch.py` 拉起：
 
-**底盘 controller + 相机 depth_camera + 雷达 lidar + 可选 joystick / rosbridge / web_video_server**。
+**底盘 controller + 相机 depth_camera + 雷达 lidar + LCD（gameplay_command_server / image_to_lcd / emotion_to_lcd）+ 可选 joystick / rosbridge / web_video_server**。
 
-移除的 include（对应包已删）：`arm_hand_control`、`body_control`、`face_track`、`color_track_pick`、`vocal_detect`、`agent_process`、`tts_node`、`lm_app`、`image_to_lcd`、`emotion_to_lcd`、`gameplay_command_server`、`startup_check`、`start_app`。
+移除的 include（对应包已删）：`arm_hand_control`、`body_control`、`face_track`、`color_track_pick`、`vocal_detect`、`agent_process`、`tts_node`、`lm_app`、`startup_check`、`start_app`。
 
 新增可选 launch 参数：
 
@@ -120,7 +126,7 @@
 - `app/app/line_following.py`、`app/app/object_tracking.py`：
   `from large_models_msgs.srv import SetString` → `from interfaces.srv import SetPoint, SetFloat64, SetString`。
   （`SetString` 的字段定义一致：`string data` / `bool success` / `string message`。）
-- `app/package.xml`：移除对已删包 `large_models_examples`、`lcd_display_pkg` 的依赖。
+- `app/package.xml`：移除对已删包 `large_models_examples` 的依赖；为恢复 LCD，重新加入 `lcd_display_pkg` 的 `exec_depend`。
 - `app/launch/start_app.launch.py` 中的 `hand_gesture_node_launch` 保持注释；
 
 ### 2.4 `servo_controller`（云台专用）
@@ -156,6 +162,27 @@ servo_yaw:   {id: 2, init: 1500, min: 800,  max: 1900, angle_range: 180}
 | `driver/controller/config/init_pose.yaml` | YAML 把 `id1..id4` 直接写在 `ros__parameters` 下，而 `init_pose.py` 读取 `get_parameters_by_prefix('servo')` 后再取 `pulse['duration']` / `pulse['id1']`，启动即 `KeyError` | 改为 `duration:` + 嵌套 `servo: {id1..id4}` |
 | `driver/servo_controller/config/servo_controller.yaml` | 原厂是 6 轴 `joint1..joint6` + `arm_controller` / `gripper_controller`，本车没有机械臂 | 改为 `servo_pitch`（id 1）+ `servo_yaw`（id 2） |
 
+### 2.7 LCD 显示链路（已恢复）
+
+实物带 1.9 英寸、170×320 的 LCD。官方 LCD 软件是 C/S 结构：本仓库中的 ROS 节点通过 TCP JSON 连接 `127.0.0.1:8765` 的 **LCD Display Service**；该服务本身不在 GitHub 源码仓库中，而是随官方镜像/容器提供。
+
+本次恢复的内容：
+
+- `ros2_ws/src/lcd_display_pkg`：从裁剪前备份恢复，包含 `image_to_lcd`、`emotion_to_lcd`、`lcd_display_bridge`、`gameplay_command_server`、功能菜单及三个 launch 文件；
+- `ros2_ws/src/large_models_msgs`：只恢复消息包。`lcd_display_pkg/lcd_display_pkg/gameplay_services.py` 依赖 `large_models_msgs.srv.SetApiKey`；完整的 `large_models` / `large_models_examples` 仍删除；
+- `ros2_ws/src/bringup/launch/bringup.launch.py`：恢复 `gameplay_command_server` 节点，以及 `image_to_lcd.launch.py`、`emotion_to_lcd.launch.py` 两个 include；`image_to_lcd` 增加 `debug:=false`（避免重复启动 depth_camera），其余沿用原厂参数；
+- `ros2_ws/src/app/package.xml`、`ros2_ws/src/bringup/package.xml`：恢复 `lcd_display_pkg` 的 `exec_depend`。
+
+启动语义与限制：
+
+- `image_to_lcd.launch.py` 默认 `image_topic=/image_raw`、`image_type=raw`、`start=false`，直接显示相机画面；`start=true`（bringup 采用）会先等待 `/image_to_lcd/set_running`，并由启动应用通过 `/image_to_lcd/set_image_topic` 指定画面 topic。
+- 原厂 bringup 的图片 topic 是 `/image_result/compressed`（compressed），该 topic 原本由已删除的 `example` / `large_models_examples` 中节点发布；当前保留的 app 节点只发布各自命名空间下的 raw `~/image_result`。所以**不加适配时 LCD 不会自动显示 app 的处理结果**；可用 `set_image_topic` 指向 raw 话题，或直接显示 `/image_raw`。
+- `gameplay_command_server` 监听 `127.0.0.1:8766`；功能菜单项（face/arm/body/LLM/exit）依赖已删除的包。语音模块缺失，`emotion_to_lcd` 仍可启动，但没有语音输入时不会产生语音情绪。
+- `lcd_display_bridge` 仍在包内，但原厂 bringup 也不启动它。
+- 树莓派裸装 Ubuntu 24.04 时，官方 8765 服务不在工作区，需要另行准备（例如从官方镜像提取服务端或自行实现）；只在客户端节点时日志会连接失败，不阻塞底盘/雷达/SLAM。
+- `peripherals/peripherals/image_to_lcd.py`（旧版节点，`peripherals/setup.py` 仍注册其入口）目前没有任何 bringup 启动它；当前使用 `lcd_display_pkg` 版本。
+- LCD 节点需要 `cv_bridge`，安装见 4.1；`large_models_msgs` 是自建消息包，需要与工作区一起编译。
+
 ---
 
 ## 3. 硬件接口与运行契约（设计说明）
@@ -168,6 +195,7 @@ servo_yaw:   {id: 2, init: 1500, min: 800,  max: 1900, angle_range: 180}
 | 激光雷达 | CP210x，VID:PID `10c4:ea60`（实际值以 `lsusb` 为准） | **`/dev/lidar`** | 115200 bps；规则见 `peripherals/scripts/lidar.rules` |
 | IMU | QMI8658，I2C bus 1 | `/dev/i2c-1` | 节点参数 `qmi8658_bus: 1`；初始化失败会回退，见 `driver/sdk/sdk` |
 | 相机 | USB（`DEPTH_CAMERA_TYPE=none` 时走 `usb_cam`） | `/dev/video0` | 实测另有 `/dev/video1` 和 Pi 编解码节点 |
+| LCD | 官方 LCD Display Service（TCP JSON） | `127.0.0.1:8765` | 1.9 英寸 170×320；`303a:4001 CH32V307 USB Display` 疑似控制器；服务端不在本仓库 |
 | 云台 | 主控板 PWM 通道 1/2 | 通过 `/ros_robot_controller/pwm_servo/set_state` | 通道分配仍待实车确认 |
 | 手柄 | 可选 | `/dev/input/js0` | 当前基线无手柄；启动时用 `use_joystick:=false` |
 
@@ -194,6 +222,7 @@ base_footprint ──► base_link ──► lidar_link ──► lidar_frame   
 - 里程计：`/odom_raw` 由 `odom_publisher` 发布；EKF 融合 `/odom_raw`、`/imu`、`/odom_rf2o` 得到 `/odom`。`ekf.yaml` 里配置了 `odom1: odom_rf2o`，但 `rf2o_laser_odometry.launch.py` **没有**被 controller 默认拉起；如要使用需安装 `rf2o_laser_odometry` 后手动启动。
 - `laser_filters` 节点在 `lidar.launch.py` 中构造但**未启用**（最后一行被注释）；`/scan` 链目前不存在。启用滤波的细节见 [feat_lidar.md](feat_lidar.md)。
 - app 对 `/vocal_detect/wakeup` 的等待已无发布者，这是静默等待，不影响启动。
+- LCD：`lcd_display_pkg` 的 `image_to_lcd` / `emotion_to_lcd` 通过 TCP JSON 连接 `127.0.0.1:8765` 的 LCD Display Service；`gameplay_command_server` 监听 `127.0.0.1:8766`。原厂 `/image_result/compressed` 的发布者已随 example / large_models_examples 删除（见 2.7）。
 
 ### 3.3 必须导出的环境变量
 
@@ -233,6 +262,7 @@ sudo apt install -y \
   ros-$ROS_DISTRO-navigation2 \
   ros-$ROS_DISTRO-joy \
   ros-$ROS_DISTRO-nav2-map-server \
+  ros-$ROS_DISTRO-cv-bridge \
   ros-$ROS_DISTRO-imu-complementary-filter
 ```
 
@@ -240,6 +270,7 @@ sudo apt install -y \
 - `rf2o_laser_odometry` 为可选：`sudo apt install ros-$ROS_DISTRO-rf2o-laser-odometry`。**Jazzy arm64 主源无此包**，当前也不默认启动，不影响底盘 + SLAM。
 - **Jazzy 缺口（重要）**：`controller.launch.py` 会 include `peripherals/launch/imu_filter.launch.py`，后者启动 `imu_calib/apply_calib` 和 `imu_complementary_filter/complementary_filter_node`，并读取 `calibration/config/imu_calib.yaml`（文件存在）。已核对 Jazzy arm64 主源：`ros-jazzy-imu-calib` **不存在**，`ros-jazzy-imu-complementary-filter` **可安装**；在树莓派上跑底盘前需源码编译 `imu_calib`，或临时改写 `controller.launch.py` 绕过这条 IMU 滤波链。
 - 树莓派系统级 Python/串口依赖（`python3-serial`、`python3-smbus2`、`python3-numpy`、`python3-yaml`、`python3-opencv`、`joystick`）见 [raspberry_pi_env.md](raspberry_pi_env.md)。
+- LCD 节点依赖 `ros-$ROS_DISTRO-cv-bridge`（已列入上面清单）；官方 LCD Display Service 不在 ROS 包内，见 2.7。
 
 ### 4.2 udev 规则
 
@@ -463,6 +494,53 @@ ros2 topic pub --once /joint_controller sensor_msgs/msg/JointState \
 
 见 [feat_lidar.md](feat_lidar.md)（包含 SDK/驱动安装、udev、`ros2 launch peripherals lidar.launch.py`、数据点探针和方向校正）。
 
+### 5.7 LCD 显示
+
+官方 LCD Display Service 不在本仓库（见 2.7），先确认它在 `127.0.0.1:8765` 运行；通过 bringup 启动的 `gameplay_command_server` 会在 8766 监听，单独测试时不要重复启动它：
+
+```bash
+python3 - <<'PY'
+import socket
+for port in (8765, 8766):
+    try:
+        socket.create_connection(("127.0.0.1", port), timeout=1).close()
+        print(port, "OK")
+    except OSError as exc:
+        print(port, "FAIL", exc)
+PY
+```
+
+单独测试三个节点（先执行 `source /opt/ros/jazzy/setup.bash` 和 `source ~/ros2_ws/install/setup.bash`）：
+
+```bash
+# 图片转发：默认 debug:=true 会顺带启动 depth_camera，订阅 /image_raw，start=false 立即运行
+ros2 launch lcd_display_pkg image_to_lcd.launch.py
+
+# 仅测试图片节点而不重复启动相机（bringup 已启动相机时使用）
+ros2 launch lcd_display_pkg image_to_lcd.launch.py debug:=false
+
+# 表情节点（无语音模块时不会收到语音事件）
+ros2 launch lcd_display_pkg emotion_to_lcd.launch.py
+
+# 游戏菜单命令服务（TCP 8766）
+ros2 run lcd_display_pkg gameplay_command_server
+```
+
+在 bringup 中 `image_to_lcd` 以 `start=true` 等待，图片源默认是已删除节点发布的 `/image_result/compressed`。要显示当前 app 的原始图像（例如巡线结果），在 bringup 运行时执行：
+
+```bash
+# 切换图片 topic（raw）
+ros2 service call /image_to_lcd/set_image_topic interfaces/srv/SetString \
+  "{data: /line_following/image_result}"
+
+# 开始发送
+ros2 service call /image_to_lcd/set_running std_srvs/srv/SetBool "{data: true}"
+```
+
+`/object_tracking/image_result` 同理；也可以切回相机原始画面 `/image_raw`。若改用 `start=false` 的独立 launch，需直接用 `image_topic:=/line_following/image_result image_type:=raw` 启动。当前 app 的节点名就是 `line_following` / `object_tracking`，因此其相对话题分别是 `/line_following/image_result`、`/object_tracking/image_result`。
+
+> 没有 8765 服务时，`image_to_lcd` / `emotion_to_lcd` 会持续打印连接失败，但不会影响底盘、雷达和 SLAM。功能菜单依赖的 example / large_models 节点已删除，选中菜单项会报服务不可用。
+
 ---
 
 ## 6. 真机验证清单
@@ -484,7 +562,8 @@ ros2 topic pub --once /joint_controller sensor_msgs/msg/JointState \
 | 11 | 建图 | 第 5.2 节 `/map` | 有数据，移动后地图更新 |
 | 12 | 供电 | `vcgencmd get_throttled` | `0x0`；bit 0 = 当前欠压，bit 16 = 曾经欠压 |
 | 13 | 主控板 | `lsusb`、`ls -l /dev/rrc` | 出现 `1a86:55d4` 且 `/dev/rrc` 存在 |
-| 14 | 容器可见设备（仅官方镜像路线） | 容器内 `ls -l /dev/lidar /dev/rrc` | 可见（见 [host_docker_and_build.md](host_docker_and_build.md)） |
+| 14 | LCD 服务 / 显示 | 5.7 节端口探测；单独启动 `image_to_lcd` | 8765 可达，屏幕有画面（需另备官方服务） |
+| 15 | 容器可见设备（仅官方镜像路线） | 容器内 `ls -l /dev/lidar /dev/rrc` | 可见（见 [host_docker_and_build.md](host_docker_and_build.md)） |
 
 温度 / 功耗监控：
 
@@ -512,6 +591,9 @@ cat /sys/class/thermal/thermal_zone0/temp   # 毫摄氏度（vcgencmd 不可用�
 10. **主控板基线缺失**：最初事实采集时没有检测到 `1a86:55d4` / `/dev/ttyACM0`，之后需要先解决主控板识别问题。
 11. **雷达真机数据 / 方向 / SLAM 联调** 尚未完成，必须按 [feat_lidar.md](feat_lidar.md) 验证。
 12. **`ROS_DISTRO` 与路径**：主机为 Humble（22.04），树莓派为 Jazzy（24.04）。不要把主机的 `build/`、`install/` 直接拷贝到树莓派。
+13. **LCD 显示服务不在本仓库**：官方 8765 的 LCD Display Service 随官方镜像/容器提供；本工作区恢复的 `lcd_display_pkg` 是客户端侧。裸 Ubuntu 24.04 上只有客户端节点时日志会连接失败，不阻塞其他节点。
+14. **LCD 图像源默认无发布者**：bringup 的 `image_to_lcd` 仍使用 `/image_result/compressed`（compressed），该 topic 原本由已删除的 example / large_models_examples 节点发布；当前 app 只发布各自命名空间下的 raw `~/image_result`。可用 `/image_to_lcd/set_image_topic` 指向 `/line_following/image_result`、`/object_tracking/image_result` 或 `/image_raw`。
+15. **LCD 菜单功能 / 语音不完整**：功能菜单依赖已删除的 example / large_models 节点，语音模块缺失；`lcd_display_bridge` 仍保留但未被 bringup 启动；`peripherals/peripherals/image_to_lcd.py` 是未使用的旧节点。
 
 ---
 

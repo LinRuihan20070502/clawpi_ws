@@ -1,0 +1,118 @@
+emotions:
+  - id: 1
+    zh: wink开口笑
+    en: wink
+  - id: 2
+    zh: 得意
+    en: proud
+  - id: 3
+    zh: 邪恶
+    en: evil
+  - id: 4
+    zh: 不满
+    en: dissatisfied
+  - id: 5
+    zh: 淘气
+    en: playful
+  - id: 6
+    zh: 财迷
+    en: money
+  - id: 7
+    zh: 开心
+    en: happy
+  - id: 8
+    zh: 难过
+    en: sad
+  - id: 9
+    zh: 傲娇
+    en: tsundere
+  - id: 10
+    zh: 可爱
+    en: cute
+  - id: 11
+    zh: 委屈
+    en: wronged
+  - id: 12
+    zh: 尴尬
+    en: awkward
+  - id: 13
+    zh: 痛哭
+    en: crying
+  - id: 14
+    zh: 震惊
+    en: shocked
+  - id: 15
+    zh: 不服气
+    en: defiant
+  - id: 16
+    zh: 疑惑
+    en: confused
+  - id: 17
+    zh: 呆滞
+    en: blank
+  - id: 18
+    zh: 兴奋
+    en: excited
+  - id: 19
+    zh: 晕
+    en: dizzy
+  - id: 20
+    zh: 可怕
+    en: scared
+  - id: 21
+    zh: 哇
+    en: wow
+  - id: 22
+    zh: 哼
+    en: humph
+  - id: 23
+    zh: 得瑟
+    en: showoff
+  - id: 24
+    zh: 无语
+    en: speechless
+  - id: 25
+    zh: 犯困
+    en: sleepy
+  - id: 26
+    zh: 愤怒
+    en: angry
+  - id: 27
+    zh: 闭嘴
+    en: shutup
+  - id: 28
+    zh: 飞吻
+    en: kiss
+  - id: 29
+    zh: 充满爱意
+    en: love
+  - id: 30
+    zh: 笑哭了
+    en: laughcry
+  - id: 31
+    zh: 充电中
+    en: charging
+  - id: 32
+    zh: 美味
+    en: delicious
+  - id: 33
+    zh: 说话
+    en: talking
+  - id: 34
+    zh: 聆听
+    en: listening
+  - id: 35
+    zh: 思考
+    en: thinking
+  - id: 36
+    zh: 搞怪
+    en: funny
+  - id: 37
+    zh: 自信
+    en: confident
+  - id: 38
+    zh: 空闲状态
+    en: idle
+  - id: 0
+    zh: 启动
+    en: boot

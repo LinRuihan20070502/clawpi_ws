@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/large_models_msgs/rosidl_cmake/srv/SetTools_Response.msg

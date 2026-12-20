@@ -1,0 +1,18 @@
+[2.640s] Invoking command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/build --no-deps symlink_data
+[3.018s] running develop
+[3.247s] running egg_info
+[3.247s] writing controller.egg-info/PKG-INFO
+[3.247s] writing dependency_links to controller.egg-info/dependency_links.txt
+[3.248s] writing entry points to controller.egg-info/entry_points.txt
+[3.248s] writing requirements to controller.egg-info/requires.txt
+[3.248s] writing top-level names to controller.egg-info/top_level.txt
+[3.248s] reading manifest file 'controller.egg-info/SOURCES.txt'
+[3.248s] writing manifest file 'controller.egg-info/SOURCES.txt'
+[3.249s] running build_ext
+[3.250s] Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages/controller.egg-link (link to .)
+[3.250s] Installing init_pose script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/controller
+[3.250s] Installing odom_publisher script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/controller
+[3.250s] 
+[3.250s] Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller
+[3.250s] running symlink_data
+[3.281s] Invoked command in '/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller' returned '0': PYTHONPATH=/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/controller/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/controller/build --no-deps symlink_data

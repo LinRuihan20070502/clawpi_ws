@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing lcd_display_pkg.egg-info/PKG-INFO
+writing dependency_links to lcd_display_pkg.egg-info/dependency_links.txt
+writing entry points to lcd_display_pkg.egg-info/entry_points.txt
+writing requirements to lcd_display_pkg.egg-info/requires.txt
+writing top-level names to lcd_display_pkg.egg-info/top_level.txt
+reading manifest file 'lcd_display_pkg.egg-info/SOURCES.txt'
+writing manifest file 'lcd_display_pkg.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/lcd_display_pkg/lib/python3.10/site-packages/lcd-display-pkg.egg-link (link to .)
+Installing emotion_to_lcd script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/lcd_display_pkg/lib/lcd_display_pkg
+Installing gameplay_command_server script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/lcd_display_pkg/lib/lcd_display_pkg
+Installing image_to_lcd script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/lcd_display_pkg/lib/lcd_display_pkg
+Installing lcd_display_bridge script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/lcd_display_pkg/lib/lcd_display_pkg
+
+Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/lcd_display_pkg
+running symlink_data

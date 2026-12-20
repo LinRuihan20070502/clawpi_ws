@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing calibration.egg-info/PKG-INFO
+writing dependency_links to calibration.egg-info/dependency_links.txt
+writing entry points to calibration.egg-info/entry_points.txt
+writing requirements to calibration.egg-info/requires.txt
+writing top-level names to calibration.egg-info/top_level.txt
+reading manifest file 'calibration.egg-info/SOURCES.txt'
+writing manifest file 'calibration.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/python3.10/site-packages/calibration.egg-link (link to .)
+Installing calibrate_angular script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/calibration
+Installing calibrate_linear script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/calibration/lib/calibration
+
+Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/calibration
+running symlink_data

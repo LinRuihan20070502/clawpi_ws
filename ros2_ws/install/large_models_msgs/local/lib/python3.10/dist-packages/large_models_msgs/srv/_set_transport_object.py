@@ -1,0 +1,1 @@
+/media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/large_models_msgs/rosidl_generator_py/large_models_msgs/srv/_set_transport_object.py

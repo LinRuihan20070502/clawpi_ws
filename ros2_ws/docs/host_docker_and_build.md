@@ -12,7 +12,7 @@
 
 | 环境 | 现状 |
 | --- | --- |
-| 主机（x86） | Ubuntu 22.04，原生 ROS 2 Humble，有 colcon、Docker；无免密 sudo。裁剪后的 14 个 ClawPi 包已全部编译通过；运行时依赖有缺口（见 1.2） |
+| 主机（x86） | Ubuntu 22.04，原生 ROS 2 Humble，有 colcon、Docker；无免密 sudo。裁剪并恢复 LCD 后的 16 个 ClawPi 包已全部编译通过；运行时依赖有缺口（见 1.2） |
 | 主机 Docker | 本地有 `ros:jazzy-ros-base` 等镜像；仅用于 ROS 2 Jazzy 的编译兼容性检查，尚未验证完整 Jazzy 移植 |
 | 树莓派（Pi 5） | Ubuntu 24.04.5 Server，ROS 2 Jazzy 的 `ros-base` 已装，环境与通信冒烟测试已通过；**工作区尚未同步到树莓派，也尚未在树莓派上编译** |
 | 官方 SD 镜像 | 厂商唯一支持的形态：整套软件运行在 Docker 容器中；镜像不在 GitHub，无法用 `docker pull` 复现；本工作区未使用该路线 |
@@ -29,7 +29,7 @@
 | 系统 / ROS | Ubuntu 22.04 / ROS 2 Humble（`/opt/ros/humble`） |
 | 工具 | colcon、Docker 可用 |
 | 权限 | 无免密 sudo，apt 安装需管理员配合 |
-| 现有构建 | `build/ install/ log/` 存在；`install/` 里是 14 个 ClawPi 包，**不含** `ydlidar_ros2_driver` |
+| 现有构建 | `build/ install/ log/` 存在；`install/` 里是 16 个 ClawPi 包（含 `lcd_display_pkg`、`large_models_msgs`），**不含** `ydlidar_ros2_driver` |
 | YDLidar-SDK | 主机 `/usr/local` 已有 SDK（`/usr/local/lib/libydlidar_sdk.a`、`/usr/local/lib/cmake/ydlidar_sdk`）；这些是 x86 产物，**不能拷到树莓派** |
 
 主机能做：
@@ -122,7 +122,7 @@ sudo apt install -y \
 
 ### 1.4 主机编译
 
-推荐先跳过雷达驱动，复现已验证的 14 包构建：
+推荐先跳过雷达驱动，复现已验证的 16 包构建：
 
 ```bash
 cd /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws
@@ -133,8 +133,10 @@ colcon build --symlink-install --packages-skip ydlidar_ros2_driver
 结果正常时应看到：
 
 ```text
-Summary: 14 packages finished [..]
+Summary: 16 packages finished [..]
 ```
+
+> LCD 相关包（`lcd_display_pkg`、`large_models_msgs`）已包含在这 16 包内；主机上 `image_to_lcd`、`emotion_to_lcd`、`gameplay_command_server` 可以启动，但主机没有 8765 的官方 LCD Display Service，屏幕侧链路只能在真机验证。
 
 若已经按 [feat_lidar.md](feat_lidar.md) 在主机装好 SDK，并想连 `ydlidar_ros2_driver` 一起编译，可单独执行：
 
@@ -352,7 +354,7 @@ docker exec -it -u ubuntu -w /home/ubuntu "$CID" bash -lc '
 
 | 环境 | 系统 | ROS | 用途 | 当前状态 |
 | --- | --- | --- | --- | --- |
-| 主机原生（x86） | Ubuntu 22.04 | Humble | 开发、裁剪、编译检查、无硬件冒烟 | 14 包编译通过 |
+| 主机原生（x86） | Ubuntu 22.04 | Humble | 开发、裁剪、编译检查、无硬件冒烟 | 16 包编译通过 |
 | 主机 Docker | Ubuntu 24.04（`ros:jazzy-ros-base` 镜像） | Jazzy | 检查 Jazzy 编译兼容性 | 未完整验证 |
 | 树莓派原生（arm64） | Ubuntu 24.04.5 | Jazzy | 最终运行、雷达/底盘真机 | 环境已装；工作区未同步、未编译 |
 | 官方 SD 镜像 | 手册未写 | 未公开 | 厂商支持的回退路线 | 未使用 |
@@ -499,7 +501,7 @@ docker run --rm -it \
 | 想把本工作区的 `bringup.launch.py` 覆盖到官方镜像 | 不要：工作区版是裁剪最小版，官方镜像含机械臂/语音。官方镜像路线只覆盖雷达相关文件 |
 | 容器内编译后宿主外仍不生效 | 修改在容器层，宿主机看不到；`docker cp` 回宿主机或重新构建镜像/启动容器；官方镜像内源码位置见 2.6 |
 | `docker run` 提示镜像平台不匹配 | 本地 `ros:jazzy-ros-base` 可能是 arm64；在 x86 上用 `--platform linux/amd64` 或重新拉取对应架构镜像，慢是因为模拟 |
-| `colcon build` 结果和预期包数不符 | `colcon list` 对照；当前工作区是 15 个包（14 个 ClawPi + `ydlidar_ros2_driver`）。主机复现 14 包时加 `--packages-skip ydlidar_ros2_driver` |
+| `colcon build` 结果和预期包数不符 | `colcon list` 对照；当前工作区是 17 个包（16 个 ClawPi + `ydlidar_ros2_driver`）。主机复现 16 包时加 `--packages-skip ydlidar_ros2_driver` |
 | 树莓派编译成功但 launch 缺驱动 | `ydlidar_ros2_driver` 要在树莓派先编译；且要 source 含该包的 `install/setup.bash`；见 [feat_lidar.md](feat_lidar.md) |
 | 同步后 launch 报旧路径/旧文件 | dry-run 没核对相对路径导致多一层 `ros2_ws/ros2_ws`；按 4.1/4.2 重同步，目标路径应落在 `~/ros2_ws/src/...` |
 | 主机与树莓派互相看不到话题 | 两端 ROS 发行版不同（Humble/Jazzy）或 DDS/网络配置不一致；先两机同版本并确认 ROS_DOMAIN_ID、网络互通；不要用跨发行版做正式联调 |
@@ -511,7 +513,7 @@ docker run --rm -it \
 主机（开发侧）：
 
 - [ ] `bash scripts/host_env_check.sh` 已运行并记录缺包/工具状态
-- [ ] `colcon build --symlink-install --packages-skip ydlidar_ros2_driver` → 14 包全部完成
+- [ ] `colcon build --symlink-install --packages-skip ydlidar_ros2_driver` → 16 包全部完成
 - [ ] `source install/setup.bash` 后能 `ros2 pkg list` 看到 `peripherals`、`slam`、`navigation`
 - [ ] `ros2 launch servo_controller servo_controller.launch.py` 输出两个关节 + ready 日志
 - [ ] 源码修改需部署时，按 4.1 同步到树莓派；未把主机 `build/install` 拷往树莓派

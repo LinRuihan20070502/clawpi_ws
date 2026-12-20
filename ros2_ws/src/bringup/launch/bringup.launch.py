@@ -1,13 +1,16 @@
-"""Minimal ClawPi bringup: chassis + lidar + depth/usb camera + joystick.
+"""Minimal ClawPi bringup: chassis + lidar + depth/usb camera + LCD + joystick.
 
 Trimmed for a ClawPi **without** the arm/gripper and **without** the voice
 module. Everything that used to be launched here and is now gone:
 
   * arm_hand_control / body_control / face_track / color_track_pick  (example pkg, removed)
   * vocal_detect / agent_process / tts_node / lm_app                 (large_models*, removed)
-  * image_to_lcd / emotion_to_lcd / gameplay_command_server          (lcd_display_pkg, removed)
   * startup_check (blocks up to 120 s waiting on /llm_control/init_finish)
   * start_app     (app-level behaviours; start them yourself if needed)
+
+The LCD chain (lcd_display_pkg: image_to_lcd, emotion_to_lcd,
+gameplay_command_server) is restored. Its menu actions that need the removed
+example/large_models nodes will report those services as unavailable.
 
 Environment variables (they are read as os.environ[...] by the included
 launch files, so they must exist):
@@ -39,9 +42,11 @@ def launch_setup(context):
     if compiled:
         controller_package_path = get_package_share_directory('controller')
         peripherals_package_path = get_package_share_directory('peripherals')
+        lcd_display_package_path = get_package_share_directory('lcd_display_pkg')
     else:
         controller_package_path = '/home/ubuntu/ros2_ws/src/driver/controller'
         peripherals_package_path = '/home/ubuntu/ros2_ws/src/peripherals'
+        lcd_display_package_path = '/home/ubuntu/ros2_ws/src/lcd_display_pkg'
 
     use_rosbridge = LaunchConfiguration('use_rosbridge')
     use_web_video = LaunchConfiguration('use_web_video')
@@ -81,6 +86,35 @@ def launch_setup(context):
         condition=IfCondition(use_web_video),
     )
 
+    gameplay_command_server_node = Node(
+        package='lcd_display_pkg',
+        executable='gameplay_command_server',
+        output='screen',
+    )
+
+    # image_to_lcd.launch.py would otherwise start its own depth_camera launch
+    # (debug := true), duplicating the one started above.
+    image_to_lcd_launch = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(
+            os.path.join(lcd_display_package_path, 'launch/image_to_lcd.launch.py')),
+        launch_arguments={
+            'debug': 'false',
+            'start': 'true',
+            'image_topic': '/image_result/compressed',
+            'image_type': 'compressed',
+            'send_fps': '60.0',
+            'jpeg_quality': '60',
+            'fit_mode': 'cover',
+            'stale_timeout': '5.0',
+            'return_to_functions_on_exit': 'true',
+        }.items(),
+    )
+
+    emotion_to_lcd_launch = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(
+            os.path.join(lcd_display_package_path, 'launch/emotion_to_lcd.launch.py')),
+    )
+
     return [
         controller_launch,
         depth_camera_launch,
@@ -88,6 +122,9 @@ def launch_setup(context):
         joystick_control_launch,
         rosbridge_websocket_launch,
         web_video_server_node,
+        gameplay_command_server_node,
+        image_to_lcd_launch,
+        emotion_to_lcd_launch,
     ]
 
 

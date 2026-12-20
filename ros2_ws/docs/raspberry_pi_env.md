@@ -18,7 +18,7 @@
 | 原生 `ros-base` 可行吗 | 可行，且是官方推荐的最小安装方式（`ros-jazzy-ros-base`，无 GUI、无 RViz）。 |
 | 24.04 Server 是官方支持配置吗 | **不是**。官方只交付预装 SD 镜像，软件跑在镜像内的 Docker 容器里；官方文档没有 Ubuntu 24.04 Server 的安装或验证记录，仓库中也没有对应 Dockerfile/公开镜像。 |
 | 后续工程依赖 Jazzy 有吗 | 已核对 `packages.ros.org` noble/arm64 主仓库：`robot-localization`、`slam-toolbox`、`navigation2`、`nav2-bringup`、`nav2-map-server`、`nav2-common`、`laser-filters`、`usb-cam`、`rosbridge-server`、`web-video-server`、`robot-state-publisher`、`xacro`、`joint-state-publisher`、`joy`、`teleop-twist-joy`、`tf2-tools`、`rmw-cyclonedds-cpp`、`imu-complementary-filter` **都有**。 |
-| 已知缺口 | ① **`imu_calib` 不在** Jazzy apt 主仓库（`controller.launch.py` 的 IMU 滤波链需要它；`imu_complementary_filter` 可以 apt 安装）；② **`rf2o_laser_odometry` 不在** Jazzy apt 主仓库；③ `ydlidar_ros2_driver` 与 `YDLidar-SDK` 本来就要源码编译；④ 工作区代码是在 22.04 + Humble 上验证的，Jazzy 下需重编/适配。 |
+| 已知缺口 | ① **`imu_calib` 不在** Jazzy apt 主仓库（`controller.launch.py` 的 IMU 滤波链需要它；`imu_complementary_filter` 可以 apt 安装）；② **`rf2o_laser_odometry` 不在** Jazzy apt 主仓库；③ `ydlidar_ros2_driver` 与 `YDLidar-SDK` 本来就要源码编译；④ 工作区代码是在 22.04 + Humble 上验证的，Jazzy 下需重编/适配；⑤ LCD 显示服务（8765）不在源码仓库，原生路线需另行准备。 |
 | 桌面 / RViz / VNC | 当前不装。可在安装后按需加 `ros-jazzy-rviz2`（有桌面/VNC 时），可视化也可以在兼容的主机上做。 |
 
 ---
@@ -40,11 +40,13 @@
 
 ### 1.2 换成 24.04 Server 会失去什么
 
-1. **没有桌面**：官方流程依赖 VNC 桌面、桌面配置工具/建图工具和 LCD 首次启动流程；
+1. **没有桌面**：官方流程依赖 VNC 桌面、桌面配置工具/建图工具和 LCD 显示服务；
 2. **没有热点/网络脚本**：`hiwonder-toolbox`、AP 模式（192.168.149.1）都是镜像自带的；
 3. **没有 Docker 自启与容器**：容器镜像没有公开；
-4. **没有设备初始化配置**：串口权限、UART、I2C/SPI、摄像头、udev 规则、LCD/蜂鸣器/电池 ADC 等都要自己补；
+4. **没有设备初始化配置**：串口权限、UART、I2C/SPI、摄像头、udev 规则、LCD 显示服务/蜂鸣器/电池 ADC 等都要自己补；
 5. **ROS 版本要重选**：24.04 对应 Jazzy；源码按哪版开发官方未说明，C++ 包和厂商预编译库都需要在目标机重编。
+
+> **LCD 特别说明**：小车实物带 1.9 英寸 LCD（170×320）。官方 LCD Display Service（TCP `127.0.0.1:8765`）只在官方 Docker 容器/镜像中，不在 GitHub 源码里。换成裸 Ubuntu 24.04 后，即使源码恢复了 `lcd_display_pkg`，也还需要另行提供该服务，否则 LCD 客户端节点会一直连接失败。详见 [workspace_description.md](workspace_description.md) 第 2.7 节。
 
 ### 1.3 三条路线（供参考）
 
@@ -153,7 +155,7 @@ mkdir -p ~/pi-facts
 | 网络/时间 | 时间已同步；`packages.ros.org` 解析到 IPv6 | 装之前可 `curl -sI http://packages.ros.org/ros2/ubuntu/dists/noble/Release \| head -1` 确认；不通时加 `-4` 或改用镜像 |
 | 用户组 | kevin 不在 `dialout` | ⚠️ `sudo usermod -aG dialout $USER` 并**重新登录 SSH**，否则打不开 `/dev/ttyUSB0` |
 | 雷达 | `/dev/ttyUSB0`，`lsusb` = `10c4:ea60 Silicon Labs CP210x UART Bridge` | ✅ 命中 `lidar.rules` 的 CP210x 规则（→ `/dev/lidar`） |
-| 主控板 | **没有 `1a86:55d4`，也没有 `/dev/ttyACM0`** | ⚠️ 采集时主控板未被识别；底盘联调前检查 USB 线/供电。另有 `303a:4001 CH32V307 USB Display`，疑似屏幕，待确认 |
+| 主控板 | **没有 `1a86:55d4`，也没有 `/dev/ttyACM0`** | ⚠️ 采集时主控板未被识别；底盘联调前检查 USB 线/供电。另有 `303a:4001 CH32V307 USB Display`：LCD 实物已确认（1.9 英寸），该设备疑似 LCD 控制器，待对照官方服务验证 |
 | I2C | `/dev/i2c-1` 存在 | ✅ QMI8658 可用 |
 | 摄像头 | `/dev/video0`、`/dev/video1`（另有 video19–37 的 Pi 编解码节点） | ✅ 后续 `usb_cam` 使用 |
 | 手柄 | 无 `/dev/input/js*` | 当前无手柄，正常 |
@@ -335,6 +337,7 @@ sudo apt install -y \
   ros-jazzy-nav2-bringup \
   ros-jazzy-nav2-map-server \
   ros-jazzy-nav2-common \
+  ros-jazzy-cv-bridge \
   ros-jazzy-laser-filters \
   ros-jazzy-usb-cam \
   ros-jazzy-rosbridge-server \

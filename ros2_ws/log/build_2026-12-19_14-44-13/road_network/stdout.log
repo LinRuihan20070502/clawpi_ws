@@ -1,0 +1,18 @@
+running develop
+running egg_info
+writing road_network.egg-info/PKG-INFO
+writing dependency_links to road_network.egg-info/dependency_links.txt
+writing entry points to road_network.egg-info/entry_points.txt
+writing requirements to road_network.egg-info/requires.txt
+writing top-level names to road_network.egg-info/top_level.txt
+reading manifest file 'road_network.egg-info/SOURCES.txt'
+writing manifest file 'road_network.egg-info/SOURCES.txt'
+running build_ext
+Creating /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/python3.10/site-packages/road-network.egg-link (link to .)
+Installing nav2_execution_node script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+Installing road_network_builder script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+Installing road_network_navigator script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+Installing road_network_ui script to /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/install/road_network/lib/road_network
+
+Installed /media/kevin/Data_2/Code/ClawPi_dev_ws/ros2_ws/build/road_network
+running symlink_data

@@ -1,0 +1,9 @@
+source;share/lcd_display_pkg/hook/pythonpath.ps1
+source;share/lcd_display_pkg/hook/pythonpath.dsv
+source;share/lcd_display_pkg/hook/pythonpath.sh
+source;share/lcd_display_pkg/hook/ament_prefix_path.ps1
+source;share/lcd_display_pkg/hook/ament_prefix_path.dsv
+source;share/lcd_display_pkg/hook/ament_prefix_path.sh
+source;../../build/lcd_display_pkg/share/lcd_display_pkg/hook/pythonpath_develop.ps1
+source;../../build/lcd_display_pkg/share/lcd_display_pkg/hook/pythonpath_develop.dsv
+source;../../build/lcd_display_pkg/share/lcd_display_pkg/hook/pythonpath_develop.sh
