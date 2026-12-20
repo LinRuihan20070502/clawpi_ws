@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClawPi 巡检上位机</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header id="topbar">
+  <div class="brand">
+    <span class="logo">◈</span>
+    <span class="brand-text">ClawPi 巡检</span>
+    <span class="ver" id="version">v0.2.0</span>
+    <span class="mock-badge hidden" id="mockBadge">模拟模式</span>
+  </div>
+
+  <div class="conn-group">
+    <span class="conn" id="connBackend"><i class="dot"></i>后端</span>
+    <span class="conn" id="connRosbridge"><i class="dot"></i>rosbridge</span>
+    <span class="conn" id="connVideo"><i class="dot"></i>图传</span>
+  </div>
+
+  <div class="mode-group">
+    <span class="chip" id="chipSession">无会话</span>
+    <span class="chip" id="chipVehicleMode">车辆 —</span>
+    <span class="quality-badge" id="qualityBadge" title="建图质量">质量 —</span>
+  </div>
+
+  <div class="clock" id="clock">--:--:--</div>
+</header>
+
+<main id="layout">
+
+  <!-- ================= 地图区 ================= -->
+  <section id="mapPanel" class="panel">
+    <div class="panel-head">
+      <h2>地图</h2>
+      <div class="map-tools">
+        <span class="map-meta" id="mapMeta">无地图</span>
+        <button class="btn small" id="btnFitMap" title="双击地图也可适配">适配</button>
+        <button class="btn small" id="btnResetView">复位</button>
+      </div>
+    </div>
+    <div id="mapWrap">
+      <canvas id="mapCanvas"></canvas>
+      <div id="mapHint" class="map-hint">等待地图数据…</div>
+      <div id="mapLegend" class="legend">
+        <span><i class="sw free"></i>空闲</span>
+        <span><i class="sw occ"></i>占用</span>
+        <span><i class="sw unk"></i>未知</span>
+        <span><i class="sw dot normal"></i>正常</span>
+        <span><i class="sw dot abnormal"></i>异常</span>
+        <span><i class="sw dot pending"></i>待检</span>
+      </div>
+      <div id="robotHud" class="robot-hud">
+        <span id="hudPose">位姿 —</span>
+        <span id="hudGimbal">云台 —</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 右侧控制区 ================= -->
+  <aside id="sidePanel">
+
+    <section class="card" id="cardSession">
+      <h3>会话</h3>
+      <div class="row">
+        <button class="btn primary" id="btnStartSession">开始建图（模式1）</button>
+      </div>
+      <div class="row">
+        <button class="btn" id="btnStartFree">自由建图（模式2）</button>
+      </div>
+      <div class="row">
+        <button class="btn" id="btnFinishMap">保存地图并进入定位</button>
+      </div>
+      <div class="row">
+        <button class="btn" id="btnEndSession">结束会话</button>
+      </div>
+      <p class="hint" id="sessionHint">无进行中的会话</p>
+      <div id="initPoseBox" class="init-pose" hidden>
+        <div class="init-pose-title">设置初始位姿（AMCL 纯定位）</div>
+        <div class="init-pose-row">
+          <label>x <input id="initX" type="number" step="0.01" /></label>
+          <label>y <input id="initY" type="number" step="0.01" /></label>
+          <label>yaw° <input id="initYaw" type="number" step="1" /></label>
+        </div>
+        <div class="row">
+          <button class="btn" id="btnUseCurrentPose">用当前位姿</button>
+          <button class="btn primary" id="btnSetInitialPose">下发初始位姿</button>
+        </div>
+        <p class="hint" id="initPoseHint">地图坐标（米/度）。定位就绪前自动巡检不可开始。</p>
+      </div>
+    </section>
+
+    <section class="card" id="cardControl">
+      <h3>手动控制 <span class="sub">W/S 前后 · A/D 转向</span></h3>
+      <div class="dpad">
+        <button class="key" data-move="forward">W</button>
+        <div class="dpad-mid">
+          <button class="key" data-move="left">A</button>
+          <button class="key" data-move="back">S</button>
+          <button class="key" data-move="right">D</button>
+        </div>
+      </div>
+      <div class="speed-row">
+        <label for="speedSel">速度</label>
+        <select id="speedSel">
+          <option value="0.4">慢</option>
+          <option value="0.7" selected>中</option>
+          <option value="1.0">快</option>
+        </select>
+        <button class="btn danger small" id="btnStopAll">停止 (空格)</button>
+      </div>
+      <div class="gimbal-row">
+        <span class="gimbal-label">云台 ↑↓←→</span>
+        <button class="key tiny" data-gimbal="up">↑</button>
+        <button class="key tiny" data-gimbal="down">↓</button>
+        <button class="key tiny" data-gimbal="left">←</button>
+        <button class="key tiny" data-gimbal="right">→</button>
+      </div>
+      <div class="action-row">
+        <button class="btn" id="btnPhoto">拍照 (X)</button>
+        <button class="btn" id="btnMarkPoint">标点 (Q)</button>
+        <button class="btn" id="btnDeletePoint">删除点 (E)</button>
+      </div>
+      <p class="hint" id="freeModeHint" hidden>自由巡检不标点（模式 2 已隐藏标点/删点）。</p>
+    </section>
+
+    <section class="card" id="cardVideo">
+      <h3>图传 <span class="sub">默认关闭，按需开启</span></h3>
+      <div class="row">
+        <button class="btn" id="btnVideoToggle">开启图传</button>
+        <button class="btn small" id="btnVideoProbe">连通性测试</button>
+      </div>
+      <div id="videoBox" class="video-box hidden">
+        <img id="videoImg" alt="车头图传">
+      </div>
+    </section>
+
+    <section class="card" id="cardQuality">
+      <h3>建图质量 <span class="quality-inline" id="qualityInline"></span></h3>
+      <div id="qualityMetrics" class="metrics"><p class="hint">尚未评估</p></div>
+      <div id="qualityReasons" class="reasons"></div>
+    </section>
+
+    <section class="card" id="cardAuto">
+      <h3>自动巡检</h3>
+      <div class="row">
+        <button class="btn primary" id="btnAutoCheck">前检查</button>
+        <button class="btn primary" id="btnAutoStart">开始自动巡检</button>
+      </div>
+      <div class="row">
+        <button class="btn danger" id="btnAutoStop">停止巡检</button>
+      </div>
+      <div id="precheck" class="precheck"></div>
+      <div id="progressBox" class="progress-box hidden">
+        <div class="progress-bar"><div id="progressFill"></div></div>
+        <div class="progress-text" id="progressText">—</div>
+      </div>
+    </section>
+
+    <section class="card" id="cardReport">
+      <h3>复核与报告</h3>
+      <div class="row">
+        <button class="btn" id="btnOpenReport" disabled>打开报告</button>
+        <button class="btn" id="btnGenerateReport">归档并生成报告</button>
+      </div>
+      <p class="hint" id="reportHint">暂无报告</p>
+    </section>
+
+    <section class="card collapsed" id="cardSettings">
+      <h3 class="clickable" id="settingsToggle">设置 <span class="sub">小车地址等</span></h3>
+      <div class="settings-body" id="settingsBody" hidden>
+        <label>小车 IP <input id="cfgHost" type="text" placeholder="192.168.149.1"></label>
+        <label>rosbridge 端口 <input id="cfgRosPort" type="number" min="1" max="65535"></label>
+        <label>图传端口 <input id="cfgVideoPort" type="number" min="1" max="65535"></label>
+        <div class="row">
+          <button class="btn small" id="btnSaveCfg">保存并重连</button>
+          <button class="btn small" id="btnLoadSessions">历史会话</button>
+        </div>
+        <div id="sessionList" class="session-list"></div>
+      </div>
+    </section>
+
+  </aside>
+
+  <!-- ================= 底部列表 ================= -->
+  <section id="bottomPanel" class="panel">
+    <div class="tabs">
+      <button class="tab active" data-tab="points">点位 <span id="pointCount" class="badge">0</span></button>
+      <button class="tab" data-tab="review">复核 <span id="reviewCount" class="badge warn">0</span></button>
+      <button class="tab" data-tab="log">日志</button>
+    </div>
+    <div class="tab-body">
+      <div id="tabPoints" class="tab-pane active">
+        <table class="table" id="pointsTable">
+          <thead>
+            <tr><th>#</th><th>标签</th><th>坐标</th><th>云台</th><th>状态</th><th>操作</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <p class="hint" id="pointsEmpty">还没有点位。建图模式下把车开到目标位置，按 Q 标点。</p>
+      </div>
+      <div id="tabReview" class="tab-pane">
+        <div id="reviewList" class="review-list"></div>
+        <p class="hint" id="reviewEmpty">自动巡检完成后在这里逐个确认正常/异常。</p>
+      </div>
+      <div id="tabLog" class="tab-pane">
+        <div id="logList" class="log-list"></div>
+      </div>
+    </div>
+    <div class="order-strip" id="orderStrip" hidden>
+      <span class="order-title">巡检顺序</span>
+      <div id="orderItems" class="order-items"></div>
+    </div>
+  </section>
+
+</main>
+
+<div id="toasts" class="toasts"></div>
+
+<div id="modal" class="modal hidden">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div id="modalExtra" class="modal-extra"></div>
+    <div class="modal-actions">
+      <button class="btn" id="modalCancel">取消</button>
+      <button class="btn primary" id="modalOk">确定</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js" type="module"></script>
+</body>
+</html>
