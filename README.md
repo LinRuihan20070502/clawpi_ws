@@ -21,8 +21,8 @@
 | 主机编译 | 最近一次已验证：**16 个 ClawPi 包全部编译通过**（Ubuntu 22.04 + ROS 2 Humble）；`ydlidar_ros2_driver` 当时尚未编译进主机 `install/` |
 | 树莓派环境 | 已装 `ros-jazzy-ros-base`、完成 ROS 2 冒烟测试（CLI + `pi_smoke_test.py` 通过）；**工作区尚未部署到树莓派，Jazzy 下全仓编译/移植待做** |
 | 激光雷达 | 源码适配、udev 规则、Driver/SDK 安装脚本已完成；真机雷达出数、方向、底盘联调尚待上电验证 |
-| LCD 显示 | 源码、依赖与 bringup 启动项已恢复；单独的 `image_to_lcd` / `emotion_to_lcd` / `gameplay_command_server` 节点已在主机启动验证。**官方 LCD Display Service（TCP `127.0.0.1:8765`）不在本仓库源码中**，树莓派原生环境还需另行准备该服务 |
-| 已知硬件基线 | 树莓派 5 2GB、无 swap；雷达为 CP210x `10c4:ea60`（`/dev/ttyUSB0`）；基线采集时**未识别到主控板 `1a86:55d4` / `/dev/ttyACM0`**，底盘联调前需检查主控板 USB 线与供电 |
+| LCD 显示 | 本车 Ubuntu 原生 clawpi-lcd 服务已启用，127.0.0.1:8765 动态显示及摄像头直显已验证。团队 Jazzy 客户端待联调，服务端不在仓库内。 |
+| 已知硬件基线 | 树莓派 5 2GB、无 swap；雷达为 CP210x `10c4:ea60`（`/dev/ttyUSB0`）；本车通过 /dev/ttyAMA0 控制底盘，未见轮速主动回传，详见 [实测](ros2_ws/docs/raspberry_pi_env.md#clawpi-test)。 |
 
 ## 文档导航
 

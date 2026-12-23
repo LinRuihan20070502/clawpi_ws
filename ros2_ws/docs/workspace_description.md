@@ -7,7 +7,7 @@
 > - **x86 主机**（Ubuntu 22.04 + ROS 2 Humble）：16 个 ClawPi 包编译通过；
 > - **树莓派 5**（Ubuntu 24.04 + ROS 2 Jazzy）：已安装 `ros-jazzy-ros-base` 并通过环境冒烟测试，**工作区尚未部署/移植，Jazzy 下的全仓编译和真机底盘/建图尚未验收**；
 > - 第三方雷达的源码适配与安装脚本已完成，真机出数/方向/建图待验证；
-> - LCD 显示链路（`lcd_display_pkg` + `large_models_msgs`）已恢复并接入 bringup；官方 LCD Display Service 不在本仓库源码中，真机还需另行准备 8765 服务。
+> - LCD 显示链路（`lcd_display_pkg` + `large_models_msgs`）已恢复并接入 bringup；官方 LCD Display Service 不在本仓库源码中，本车已独立部署 8765 服务。
 >
 > 相关文档：
 > [树莓派环境](raspberry_pi_env.md) ·
@@ -164,7 +164,7 @@ servo_yaw:   {id: 2, init: 1500, min: 800,  max: 1900, angle_range: 180}
 
 ### 2.7 LCD 显示链路（已恢复）
 
-实物带 1.9 英寸、170×320 的 LCD。官方 LCD 软件是 C/S 结构：本仓库中的 ROS 节点通过 TCP JSON 连接 `127.0.0.1:8765` 的 **LCD Display Service**；该服务本身不在 GitHub 源码仓库中，而是随官方镜像/容器提供。
+实物带 1.9 英寸、170×320 的 LCD。官方 LCD 软件是 C/S 结构：本仓库中的 ROS 节点通过 TCP JSON 连接 `127.0.0.1:8765` 的 **LCD Display Service**；该服务本身不在 GitHub 源码仓库中，而是随官方镜像的宿主机系统提供。
 
 本次恢复的内容：
 
@@ -179,7 +179,7 @@ servo_yaw:   {id: 2, init: 1500, min: 800,  max: 1900, angle_range: 180}
 - 原厂 bringup 的图片 topic 是 `/image_result/compressed`（compressed），该 topic 原本由已删除的 `example` / `large_models_examples` 中节点发布；当前保留的 app 节点只发布各自命名空间下的 raw `~/image_result`。所以**不加适配时 LCD 不会自动显示 app 的处理结果**；可用 `set_image_topic` 指向 raw 话题，或直接显示 `/image_raw`。
 - `gameplay_command_server` 监听 `127.0.0.1:8766`；功能菜单项（face/arm/body/LLM/exit）依赖已删除的包。语音模块缺失，`emotion_to_lcd` 仍可启动，但没有语音输入时不会产生语音情绪。
 - `lcd_display_bridge` 仍在包内，但原厂 bringup 也不启动它。
-- 树莓派裸装 Ubuntu 24.04 时，官方 8765 服务不在工作区，需要另行准备（例如从官方镜像提取服务端或自行实现）；只在客户端节点时日志会连接失败，不阻塞底盘/雷达/SLAM。
+- 树莓派裸装 Ubuntu 24.04 时，官方 8765 服务不在工作区，需要另行准备（例如从官方镜像提取服务端或自行实现）；仅有客户端节点时日志会连接失败，不阻塞底盘/雷达/SLAM。
 - `peripherals/peripherals/image_to_lcd.py`（旧版节点，`peripherals/setup.py` 仍注册其入口）目前没有任何 bringup 启动它；当前使用 `lcd_display_pkg` 版本。
 - LCD 节点需要 `cv_bridge`，安装见 4.1；`large_models_msgs` 是自建消息包，需要与工作区一起编译。
 
@@ -195,13 +195,13 @@ servo_yaw:   {id: 2, init: 1500, min: 800,  max: 1900, angle_range: 180}
 | 激光雷达 | CP210x，VID:PID `10c4:ea60`（实际值以 `lsusb` 为准） | **`/dev/lidar`** | 115200 bps；规则见 `peripherals/scripts/lidar.rules` |
 | IMU | QMI8658，I2C bus 1 | `/dev/i2c-1` | 节点参数 `qmi8658_bus: 1`；初始化失败会回退，见 `driver/sdk/sdk` |
 | 相机 | USB（`DEPTH_CAMERA_TYPE=none` 时走 `usb_cam`） | `/dev/video0` | 实测另有 `/dev/video1` 和 Pi 编解码节点 |
-| LCD | 官方 LCD Display Service（TCP JSON） | `127.0.0.1:8765` | 1.9 英寸 170×320；`303a:4001 CH32V307 USB Display` 疑似控制器；服务端不在本仓库 |
+| LCD | 官方 LCD Display Service（TCP JSON） | `127.0.0.1:8765` | 1.9 英寸 170×320；`303a:4001 CH32V307 USB Display` 已实测确认；服务端不在本仓库 |
 | 云台 | 主控板 PWM 通道 1/2 | 通过 `/ros_robot_controller/pwm_servo/set_state` | 通道分配仍待实车确认 |
 | 手柄 | 可选 | `/dev/input/js0` | 当前基线无手柄；启动时用 `use_joystick:=false` |
 
 树莓派 5 的 USB-C 口是供电口，雷达 USB 转串口数据线必须插在 USB-A 口（或经过有源 Hub）。实测雷达已经以 `/dev/ttyUSB0` 被系统识别。
 
-> 基线采集（2026-12-19）时主控板 `1a86:55d4` 没有出现，也没有 `/dev/ttyACM0`。在做底盘联调前先检查主控板那根 USB 线、供电和 hub；没有它，`/dev/rrc` 不会出现，底盘节点也不会启动。
+> 本车使用 ttyAMA0，USB 串口缺失不代表底盘离线。部署前核对 /dev/rrc 和串口控制台，见[实测记录](raspberry_pi_env.md#clawpi-test)。
 
 ### 3.2 话题 / TF 契约
 
@@ -562,7 +562,7 @@ ros2 service call /image_to_lcd/set_running std_srvs/srv/SetBool "{data: true}"
 | 11 | 建图 | 第 5.2 节 `/map` | 有数据，移动后地图更新 |
 | 12 | 供电 | `vcgencmd get_throttled` | `0x0`；bit 0 = 当前欠压，bit 16 = 曾经欠压 |
 | 13 | 主控板 | `lsusb`、`ls -l /dev/rrc` | 出现 `1a86:55d4` 且 `/dev/rrc` 存在 |
-| 14 | LCD 服务 / 显示 | 5.7 节端口探测；单独启动 `image_to_lcd` | 8765 可达，屏幕有画面（需另备官方服务） |
+| 14 | LCD 服务 / 显示 | 5.7 节端口探测；单独启动 `image_to_lcd` | 8765 可达，屏幕有画面（本车已部署，Jazzy 客户端待测） |
 | 15 | 容器可见设备（仅官方镜像路线） | 容器内 `ls -l /dev/lidar /dev/rrc` | 可见（见 [host_docker_and_build.md](host_docker_and_build.md)） |
 
 温度 / 功耗监控：
@@ -588,10 +588,10 @@ cat /sys/class/thermal/thermal_zone0/temp   # 毫摄氏度（vcgencmd 不可用�
 7. **`DEFAULT_BOARD_DEVICE = /dev/rrc`**：`ros_robot_controller` 启动时反复等待该串口；未插主控板会一直打印 `waiting for board serial device to be released: /dev/rrc`。
 8. **`imu_filter` 在 Jazzy 上缺包**：已核对 Jazzy arm64 主源，`imu_calib` 缺包（会阻塞 `controller.launch.py` / bringup，需源码编译或绕过 IMU 滤波链）；`imu_complementary_filter` 可用 apt 安装。
 9. **云台通道映射**：1 = 俯仰、2 = 左右是暂定约定，尚未实车确认。
-10. **主控板基线缺失**：最初事实采集时没有检测到 `1a86:55d4` / `/dev/ttyACM0`，之后需要先解决主控板识别问题。
+10. 本车使用 ttyAMA0，USB 串口缺失不代表底盘离线。部署前核对 /dev/rrc 和串口控制台，见[实测记录](raspberry_pi_env.md#clawpi-test)。
 11. **雷达真机数据 / 方向 / SLAM 联调** 尚未完成，必须按 [feat_lidar.md](feat_lidar.md) 验证。
 12. **`ROS_DISTRO` 与路径**：主机为 Humble（22.04），树莓派为 Jazzy（24.04）。不要把主机的 `build/`、`install/` 直接拷贝到树莓派。
-13. **LCD 显示服务不在本仓库**：官方 8765 的 LCD Display Service 随官方镜像/容器提供；本工作区恢复的 `lcd_display_pkg` 是客户端侧。裸 Ubuntu 24.04 上只有客户端节点时日志会连接失败，不阻塞其他节点。
+13. **LCD 显示服务不在本仓库**：官方 8765 的 LCD Display Service 随官方镜像的宿主机系统提供；本工作区恢复的 `lcd_display_pkg` 是客户端侧。裸 Ubuntu 24.04 上只有客户端节点时日志会连接失败，不阻塞其他节点。
 14. **LCD 图像源默认无发布者**：bringup 的 `image_to_lcd` 仍使用 `/image_result/compressed`（compressed），该 topic 原本由已删除的 example / large_models_examples 节点发布；当前 app 只发布各自命名空间下的 raw `~/image_result`。可用 `/image_to_lcd/set_image_topic` 指向 `/line_following/image_result`、`/object_tracking/image_result` 或 `/image_raw`。
 15. **LCD 菜单功能 / 语音不完整**：功能菜单依赖已删除的 example / large_models 节点，语音模块缺失；`lcd_display_bridge` 仍保留但未被 bringup 启动；`peripherals/peripherals/image_to_lcd.py` 是未使用的旧节点。
 
